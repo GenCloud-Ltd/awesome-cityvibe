@@ -1,0 +1,200 @@
+# CityVibe data-source standard, v1
+
+This document is the contract between a data source in this repository and the CityVibe core.
+JSON Schemas: [`schema/manifest.v1.json`](schema/manifest.v1.json),
+[`schema/item.v1.json`](schema/item.v1.json) (draft 2020-12). The package's `validateManifest` and
+`validateItem` implement the same rules in plain JavaScript.
+
+## 1. Layout
+
+```
+sources/<region>/<id>/
+  source.yaml          manifest v1
+  README.md            what it is, feeds, licence note, known quirks
+  fixtures/            real recorded responses + fixtures.yaml (URL → file, fixed "now")
+  expected.json        the items the fixtures must give
+  plugin.js            only for a code plugin (phase 2)
+```
+
+`<region>` is the country part of `region` (`bg` for `bg` and `bg-sofia`); the folder name equals `id`.
+
+## 2. Manifest v1 (`source.yaml`)
+
+```yaml
+id: api-bg-roadworks            # unique, kebab-case, 3–64 characters
+version: 1.0.0                  # semver, bumped on every change of the source
+name: { en: Road works and closures (АПИ), bg: Ремонти и затворени пътища (АПИ) }   # en required, ≤ 120
+description: { en: …, bg: … }   # en required, ≤ 500
+region: bg                      # ISO 3166-1 alpha-2, lower case (or narrowed: bg-sofia)
+maintainer: github-handle       # answers for the source
+official: true                  # the publisher is the authority itself
+status: active                  # optional: active (default) | unmaintained | deprecated
+timeZone: Europe/Sofia          # optional IANA zone of the publisher
+homepage: https://…             # optional, the data set's page for people
+licence:
+  name: …                       # SPDX id or a short name
+  url: https://…
+  attribution: Агенция „Пътна инфраструктура“   # shown next to every record
+  publicApi: false              # may CityVibe's public API and MCP pass the records on
+hosts: [datasheet.api.bg]       # the only hosts the source may read (exact names)
+schedule: { everyMinutes: 15 }  # minimum 5
+produces: { kind: incident, categories: [road_block] }
+adapter: datex2                 # or `plugin: plugin.js` (code plugin, phase 2) – exactly one
+config: { … }                   # the adapter's settings
+```
+
+- `kind` is `incident`, `event` or `signal`; `categories` are CityVibe category keys of that kind
+  (the server's `GET /catalog`). An unknown key becomes `other` in the core. New categories are added
+  to CityVibe together with the first source that needs them – ask in the pull request.
+- `schedule.everyMinutes` should not be more often than the publisher updates.
+- `catalog.json` adds `path` (the folder) to each manifest; never write `path` in `source.yaml`.
+
+## 3. Item v1
+
+```ts
+interface ItemV1 {
+  id: string;                    // stable within the source
+  version?: string;              // changes when the record changes
+  kind: 'incident' | 'event' | 'signal';
+  category: string;              // a CityVibe category key of that kind
+  title: string;                 // ≤ 120 characters
+  text?: string;                 // ≤ 2000
+  lang?: string;                 // BCP 47, e.g. bg
+  geometry?: { type: 'Point'; coordinates: [number, number] }        // [lng, lat]
+           | { type: 'MultiPoint'; coordinates: [number, number][] }; // 1–100 positions
+  address?: string;              // when there is no geometry: the core geocodes it
+  startAt?: string; endAt?: string; // ISO 8601 date-time with an offset
+  url?: string;                  // the record on the publisher's site
+  severity?: 'low' | 'medium' | 'high';
+  authority?: string;            // who is responsible, e.g. "ОПУ Смолян"
+}
+```
+
+- Every item has `geometry` or `address`. No other fields are allowed.
+- Lengths count Unicode code points.
+- A run returns **the full current set** of the source's records. A record that disappears from the
+  set is resolved by the core, and so is one whose `endAt` has passed. Do not return ended records.
+- `id` must stay the same for the same record across runs; `version` must change when its content
+  changes (the core updates the post then).
+
+What the core does with each item: check (Item v1) → normalise (trim, length caps, unknown category
+→ `other`) → geocode (address only) → dedupe (per install and item id) → moderate (official → shown
+at once, others → queue) → expire (`endAt`, or gone from the feed → resolved).
+
+## 4. Running a source: `runSource` and `ctx`
+
+```js
+const items = await runSource(manifest, ctx, configOverrides);
+```
+
+`ctx` is provided by the caller:
+
+| Field | |
+| :--- | :--- |
+| `fetch(url, opts?)` | `→ Promise<{ status, headers, text }>`. The **only** way to read the network. The caller enforces the host allowlist, a 20 s time limit and a 5 MB size limit, sends the user agent `CityVibe-sources/1 (+https://cityvibe.now/sources)`, and decodes the body as UTF-8 unless a byte order mark says otherwise (`SDK.decodeText`; declared XML encodings are ignored on purpose). `headers` names are lower case. |
+| `now` | `Date` – the run's "now". Use it, never `new Date()`, so runs are reproducible. |
+| `timeZone` | IANA zone. `manifest.timeZone` wins over it; UTC when neither is set. |
+| `log(msg)` | Optional; short lines for the admin's run summary. |
+
+`runSource` refuses code plugins ("code plugins run in the sandbox runner (phase 2)"), validates the
+manifest and the merged config (`{ ...manifest.config, ...configOverrides }`, shallow), wraps
+`ctx.fetch` so that hosts outside `manifest.hosts` are refused, and calls the adapter.
+`SDK.createHttpFetch({ hosts })` is a reference `ctx.fetch` with all the limits above.
+
+A run is **all or nothing**: when a feed cannot be read, the run throws, so the core never resolves
+records just because one file was briefly missing.
+
+## 5. Adapters
+
+An adapter is a module in `adapters/` registered in `adapters/index.js`:
+
+```js
+module.exports = defineAdapter({
+  name: 'datex2',
+  description: '…',
+  validateConfig(config, manifest) { return [/* error strings */]; },
+  urls(config) { return [/* URL templates it reads – tools check them against hosts */]; },
+  async run({ manifest, config, ctx }) { return [/* ItemV1 */]; },
+});
+```
+
+Adapters are generic: nothing publisher-specific in code, everything in `config`. They never call
+global `fetch`, never read files or the environment, and keep no state between runs.
+
+### `datex2` – DATEX II 2.x SituationPublication
+
+```yaml
+config:
+  feeds:                                  # read in order; all must succeed
+    - url: https://host/files/{yyyyMMdd}_roadworks_r01.xml   # {…} = date pattern (yyyy MM dd HH mm ss) in the time zone
+      category: road_block                # in produces.categories (or config.category for all)
+      link: https://host/?c=r01           # optional item url (or config.link for all)
+  fallbackDays: 1                         # 0–7: a dated URL that is 404/410 is tried for earlier days
+  lang: bg                                # comment values in this language; also the item's lang
+  commentRoles: [title, text, authority]  # how to read the comment values in order (title | text | authority | skip); default [text]
+  kind: incident                          # optional, must equal produces.kind
+  defaultTitle: Road works                # optional; else the text, else the record type
+```
+
+One item per `situation`: `id` = `situation@id` (de-duplicated across the feeds of a run, the first
+wins), `version` = `situation@version` + the record versions (`2.1`); start = earliest
+`overallStartTime`, end = latest `overallEndTime` (none when a record is open-ended); every
+coordinate under `groupOfLocations` (`pointCoordinates`, `locationForDisplay`; several points in
+one `Point` are accepted) → `Point` or `MultiPoint`; `overallSeverity` highest/high → high,
+medium → medium, low/lowest → low. Skipped: ended, suspended, `informationStatus` test, no
+coordinates. Offsets like `+0200` are parsed.
+
+## 6. Code plugins (phase 2)
+
+When no adapter fits, a source may ship `plugin.js`:
+
+```js
+const { defineSource } = require('awesome-cityvibe').SDK;
+module.exports = defineSource({
+  async run(ctx, config) { return [/* ItemV1 */]; },
+});
+```
+
+Rules:
+- Runs **only in the sandbox runner** (phase 2), never in the API process; `runSource` refuses it.
+- No database, no file system, no environment, no child processes, no timers beyond the run.
+- Network only through `ctx.fetch`, only the manifest's `hosts`.
+- Plain CommonJS, no dependencies beyond this package.
+- **Every change is reviewed by a person** before it is merged; a plugin that obscures what it does
+  is rejected.
+
+## 7. Versioning
+
+- Each source has its own semver `version`. Bump it on every change of `source.yaml`, the plugin
+  or anything that changes the items (patch: fixes; minor: new fields or feeds; major: different
+  ids or meaning). An installed source with a new version waits for an admin's **Update**.
+- The package (`package.json`) follows semver too. The standard is `v1`; a breaking change of the
+  manifest or Item becomes `v2` with new schemas, and the core supports both while sources move.
+- Only release tags (`vX.Y.Z`) reach CityVibe.
+
+## 8. Licence and attribution
+
+- Every source states the data's licence: `licence.name` (SPDX id where there is one), `licence.url`
+  where it is stated, and `licence.attribution` – CityVibe shows it with every record and links back.
+- No licence on the site? Say so in the source's README and explain the legal basis (e.g. an EU
+  open-data obligation). Keep `publicApi: false` unless the licence clearly allows passing the data
+  on.
+- Respect `robots.txt` and the publisher's terms. No scraping behind logins, no API keys in this
+  repository, no personal data.
+- The code (manifest, plugin, fixtures as test material) is contributed under Apache-2.0.
+
+## 9. When a source breaks
+
+- The maintainer fixes their source. CityVibe opens an issue (mentioning the maintainer) when a
+  source keeps failing.
+- **14 days broken without an answer → the source is stopped** and marked `status: unmaintained`.
+  Anyone may then take it over with a fix (and becomes its maintainer).
+- A source whose publisher stops the data is marked `deprecated` and later removed.
+
+## 10. Moderation
+
+- `official: true` – the publisher is the authority itself (a ministry, agency, municipality,
+  utility). Its records are published directly. A reviewer checks the claim (the host belongs to
+  the authority).
+- Everything else goes through the moderation queue: hidden until a CityVibe admin approves.
+- Admins can stop any install at any time.

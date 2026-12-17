@@ -1,0 +1,48 @@
+# Road works and closures from the Bulgarian Road Infrastructure Agency (АПИ),
+# national access point for safety-related traffic information (EU DR 886/2013).
+id: api-bg-roadworks
+version: 1.0.0
+name:
+  en: Road works and closures (АПИ)
+  bg: Ремонти и затворени пътища (АПИ)
+description:
+  en: >-
+    Closed roads, closed roadways and short-term road construction on the national road network
+    of Bulgaria, published by the Road Infrastructure Agency every 15 minutes.
+  bg: >-
+    Затворени пътища, затворени пътни платна и краткосрочни ремонти по републиканската пътна
+    мрежа, публикувани от Агенция „Пътна инфраструктура“ на всеки 15 минути.
+region: bg
+maintainer: GenCloud-Ltd
+official: true
+timeZone: Europe/Sofia
+homepage: https://datasheet.api.bg/?lang=bg
+licence:
+  name: Public sector information (EU DR 886/2013)
+  url: https://datasheet.api.bg/
+  attribution: Агенция „Пътна инфраструктура“
+  publicApi: false
+hosts: [datasheet.api.bg]
+schedule: { everyMinutes: 15 }
+produces: { kind: incident, categories: [road_block] }
+adapter: datex2
+config:
+  kind: incident
+  lang: bg
+  # АПИ writes the comment values in this order: title, description, the responsible ОПУ.
+  commentRoles: [title, text, authority]
+  # One file per day; just after midnight today's file may not exist yet.
+  fallbackDays: 1
+  feeds:
+    # Closed roads
+    - url: https://datasheet.api.bg/files/{yyyyMMdd}_roadworks_r01.xml
+      category: road_block
+      link: https://datasheet.api.bg/?lang=bg&g=roadworks&c=r01
+    # Closed roadways
+    - url: https://datasheet.api.bg/files/{yyyyMMdd}_roadworks_r02.xml
+      category: road_block
+      link: https://datasheet.api.bg/?lang=bg&g=roadworks&c=r02
+    # Short-term road construction
+    - url: https://datasheet.api.bg/files/{yyyyMMdd}_roadworks_r03.xml
+      category: road_block
+      link: https://datasheet.api.bg/?lang=bg&g=roadworks&c=r03

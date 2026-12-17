@@ -1,0 +1,7 @@
+# Real files from https://datasheet.api.bg/ downloaded on 2026-12-17 (publication time 15:16).
+# The run uses a fixed "now"; every URL not listed answers 404.
+now: "2026-12-17T14:00:00+02:00"
+responses:
+  https://datasheet.api.bg/files/20261217_roadworks_r01.xml: 20261217_roadworks_r01.xml
+  https://datasheet.api.bg/files/20261217_roadworks_r02.xml: 20261217_roadworks_r02.xml
+  https://datasheet.api.bg/files/20261217_roadworks_r03.xml: 20261217_roadworks_r03.xml

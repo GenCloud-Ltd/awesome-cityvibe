@@ -1,0 +1,70 @@
+{
+  "version": "0.1.0",
+  "generatedAt": "2026-12-17T13:31:47.393Z",
+  "sources": [
+    {
+      "id": "api-bg-roadworks",
+      "version": "1.0.0",
+      "name": {
+        "en": "Road works and closures (АПИ)",
+        "bg": "Ремонти и затворени пътища (АПИ)"
+      },
+      "description": {
+        "en": "Closed roads, closed roadways and short-term road construction on the national road network of Bulgaria, published by the Road Infrastructure Agency every 15 minutes.",
+        "bg": "Затворени пътища, затворени пътни платна и краткосрочни ремонти по републиканската пътна мрежа, публикувани от Агенция „Пътна инфраструктура“ на всеки 15 минути."
+      },
+      "region": "bg",
+      "maintainer": "GenCloud-Ltd",
+      "official": true,
+      "timeZone": "Europe/Sofia",
+      "homepage": "https://datasheet.api.bg/?lang=bg",
+      "licence": {
+        "name": "Public sector information (EU DR 886/2013)",
+        "url": "https://datasheet.api.bg/",
+        "attribution": "Агенция „Пътна инфраструктура“",
+        "publicApi": false
+      },
+      "hosts": [
+        "datasheet.api.bg"
+      ],
+      "schedule": {
+        "everyMinutes": 15
+      },
+      "produces": {
+        "kind": "incident",
+        "categories": [
+          "road_block"
+        ]
+      },
+      "adapter": "datex2",
+      "config": {
+        "kind": "incident",
+        "lang": "bg",
+        "commentRoles": [
+          "title",
+          "text",
+          "authority"
+        ],
+        "fallbackDays": 1,
+        "feeds": [
+          {
+            "url": "https://datasheet.api.bg/files/{yyyyMMdd}_roadworks_r01.xml",
+            "category": "road_block",
+            "link": "https://datasheet.api.bg/?lang=bg&g=roadworks&c=r01"
+          },
+          {
+            "url": "https://datasheet.api.bg/files/{yyyyMMdd}_roadworks_r02.xml",
+            "category": "road_block",
+            "link": "https://datasheet.api.bg/?lang=bg&g=roadworks&c=r02"
+          },
+          {
+            "url": "https://datasheet.api.bg/files/{yyyyMMdd}_roadworks_r03.xml",
+            "category": "road_block",
+            "link": "https://datasheet.api.bg/?lang=bg&g=roadworks&c=r03"
+          }
+        ]
+      },
+      "path": "sources/bg/api-bg-roadworks"
+    }
+  ]
+}

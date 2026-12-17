@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/GenCloud-Ltd/awesome-cityvibe/blob/main/schema/manifest.v1.json",
+  "title": "CityVibe source manifest v1",
+  "description": "sources/<region>/<id>/source.yaml. A source uses either a built-in adapter (`adapter` + `config`) or a code plugin (`plugin`, phase 2).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "version",
+    "name",
+    "description",
+    "region",
+    "maintainer",
+    "official",
+    "licence",
+    "hosts",
+    "schedule",
+    "produces"
+  ],
+  "oneOf": [
+    {
+      "required": [
+        "adapter"
+      ],
+      "not": {
+        "required": [
+          "plugin"
+        ]
+      }
+    },
+    {
+      "required": [
+        "plugin"
+      ],
+      "not": {
+        "required": [
+          "adapter"
+        ]
+      }
+    }
+  ],
+  "properties": {
+    "id": {
+      "description": "Unique in the repository, kebab-case.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "minLength": 3,
+      "maxLength": 64
+    },
+    "version": {
+      "description": "Semantic version, bumped on every change of the source.",
+      "type": "string",
+      "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(-[0-9A-Za-z.-]+)?$"
+    },
+    "name": {
+      "$ref": "#/$defs/localizedName",
+      "description": "Per language, `en` required, each at most 120 characters."
+    },
+    "description": {
+      "$ref": "#/$defs/localizedText",
+      "description": "Per language, `en` required, each at most 500 characters."
+    },
+    "region": {
+      "description": "ISO 3166-1 alpha-2 in lower case, optionally narrowed: bg, bg-sofia.",
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[a-z0-9]+)*$"
+    },
+    "maintainer": {
+      "description": "GitHub handle of the person or organisation that answers for the source.",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$"
+    },
+    "official": {
+      "description": "True when the publisher is the authority itself (published without the moderation queue).",
+      "type": "boolean"
+    },
+    "status": {
+      "description": "`unmaintained` after 14 days broken without an answer from the maintainer. Defaults to active.",
+      "enum": [
+        "active",
+        "unmaintained",
+        "deprecated"
+      ]
+    },
+    "timeZone": {
+      "description": "IANA time zone of the publisher, used for dated URLs and local times without an offset. Defaults to the caller's ctx.timeZone.",
+      "type": "string",
+      "pattern": "^[A-Za-z_]+(/[A-Za-z0-9_+-]+)*$"
+    },
+    "homepage": {
+      "description": "Human-facing page of the data set.",
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "licence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url",
+        "attribution",
+        "publicApi"
+      ],
+      "properties": {
+        "name": {
+          "description": "SPDX id or a short name.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "attribution": {
+          "description": "Shown next to every imported record.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "publicApi": {
+          "description": "May the CityVibe public API and MCP pass the records on.",
+          "type": "boolean"
+        }
+      }
+    },
+    "hosts": {
+      "description": "The only hosts the source may read (exact host names, no scheme, no port).",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^(?=.{1,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}$"
+      }
+    },
+    "schedule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "everyMinutes"
+      ],
+      "properties": {
+        "everyMinutes": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 10080
+        }
+      }
+    },
+    "produces": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "categories"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "incident",
+            "event",
+            "signal"
+          ]
+        },
+        "categories": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          }
+        }
+      }
+    },
+    "adapter": {
+      "description": "Name of a built-in adapter (adapters/<name>.js).",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "plugin": {
+      "description": "Code plugin file next to source.yaml (phase 2, sandbox runner only).",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]+\\.js$"
+    },
+    "config": {
+      "description": "The adapter's or plugin's settings.",
+      "type": "object"
+    },
+    "path": {
+      "description": "Set by tools/build-catalog.js in catalog.json (e.g. sources/bg/api-bg-roadworks). Never written in source.yaml.",
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "localizedName": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      }
+    },
+    "localizedText": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500
+      }
+    }
+  }
+}

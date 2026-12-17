@@ -1,0 +1,50 @@
+{
+  "name": "awesome-cityvibe",
+  "version": "0.1.0",
+  "description": "Data sources for CityVibe: the source standard, adapters, SDK and the catalog of community and official sources.",
+  "license": "Apache-2.0",
+  "author": "GenCloud Ltd. and contributors",
+  "homepage": "https://github.com/GenCloud-Ltd/awesome-cityvibe#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GenCloud-Ltd/awesome-cityvibe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GenCloud-Ltd/awesome-cityvibe/issues"
+  },
+  "keywords": [
+    "cityvibe",
+    "open-data",
+    "datex2",
+    "traffic",
+    "plugins"
+  ],
+  "main": "index.js",
+  "types": "index.d.ts",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "sdk/",
+    "adapters/",
+    "sources/**/source.yaml",
+    "sources/**/*.js",
+    "catalog.json",
+    "schema/"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "validate": "node tools/validate.js",
+    "catalog": "node tools/build-catalog.js",
+    "new": "node tools/new.js",
+    "preview": "node tools/preview.js",
+    "test-source": "node tools/test-source.js"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "yaml": "^2.9.1"
+  }
+}
