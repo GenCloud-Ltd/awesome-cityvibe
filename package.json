@@ -1,6 +1,6 @@
 {
   "name": "awesome-cityvibe",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Data sources for CityVibe: the source standard, adapters, SDK and the catalog of community and official sources.",
   "license": "Apache-2.0",
   "author": "GenCloud Ltd. and contributors",
@@ -18,7 +18,9 @@
     "datex2",
     "geojson",
     "traffic",
-    "plugins"
+    "plugins",
+    "json",
+    "events"
   ],
   "main": "index.js",
   "types": "index.d.ts",
