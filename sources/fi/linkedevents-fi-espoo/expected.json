@@ -1,0 +1,669 @@
+[
+  {
+    "id": "espooevents:agnqerl45a",
+    "version": "2026-09-01T08:48:07.018240Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Howard Smith: Retrospektiivi 1965–2010",
+    "text": "Howard Smithin (1928–2021) retrospektiivinäyttely esittelee rakastetun ja omaleimaisen taiteilijan monipuolista uraa.\n20/10 €, alle 18-vuotiaille vapaa pääsy.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.796156,
+        60.178574
+      ]
+    },
+    "address": "EMMA - Espoon modernin taiteen museo, Ahertajantie 5, Espoo",
+    "startAt": "2026-09-05T08:00:00Z",
+    "endAt": "2027-02-07T15:00:00Z",
+    "url": "https://emmamuseum.fi/nayttely/howard-smith/"
+  },
+  {
+    "id": "espooevents:agqxgbhbsi",
+    "version": "2026-10-25T12:24:22.185191Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Elina Koskimies, Uoma -freskomaalauksia",
+    "text": "Freskot taittavat valoa niin, että historiassa kuvat ovat näkyneet hämärissäkin tiloissa vuosisatojen ajan.",
+    "lang": "fi",
+    "address": "Galleria Aarni, Viaporintori, Leppävaarankatu 9, Leppävaarankatu 9",
+    "startAt": "2026-11-25T10:00:00Z",
+    "endAt": "2026-12-20T14:00:00Z",
+    "url": "https://www.espoonkuvataiteilijat.fi/nayttelyt/elina-koskimies/"
+  },
+  {
+    "id": "espooevents:agp7vdsqw4",
+    "version": "2026-12-01T11:27:56.022284Z",
+    "kind": "event",
+    "category": "concert",
+    "title": "Connectoria - yhdistää kulttuurit ja sukupolvet",
+    "text": "Connectoriassa jaetaan tarinoita eri kulttuureista vaihtuvin teemoin.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.740192,
+        60.160072
+      ]
+    },
+    "address": "Ison Omenan kirjasto, Suomenlahdentie 1, Espoo",
+    "startAt": "2026-12-18T15:00:00Z",
+    "endAt": "2026-12-18T17:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa",
+    "authority": "Connectoria"
+  },
+  {
+    "id": "espooevents:agqym2x4wi",
+    "version": "2026-10-29T06:48:40.910428Z",
+    "kind": "event",
+    "category": "other",
+    "title": "JUMPPI Jalkapallo-7-9-vuotiaat",
+    "text": "Ryhmä on alakouluikäisille suunnattu maksuton ryhmä LePa-areenalla sunnuntaisin klo 16:00-17:00, tervetuloa mukaan!",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.806746,
+        60.224712
+      ]
+    },
+    "address": "LEPA-Areena / Jalkapallohalli, Veräjänpieli 1, Espoo",
+    "startAt": "2026-10-25T14:00:00Z",
+    "endAt": "2026-12-20T15:00:00Z",
+    "url": "https://www.leppavaaranpallo.com/joukkuetoiminta/futiskerho-2/"
+  },
+  {
+    "id": "espooevents:agrfu6tsdy",
+    "version": "2026-12-09T11:05:03.797183Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Suomalainen mytologia Toisen vuoden kelloseppäopiskelijoiden jalometallityöt",
+    "text": "Toisen vuoden kelloseppäopiskelijoiden jalometallityöt\n7 € Alennuslippu",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.796738,
+        60.178764
+      ]
+    },
+    "address": "Suomen kello- ja korumuseo Kruunu, Ahertajantie 3, Espoo",
+    "startAt": "2026-11-26T09:00:00Z",
+    "endAt": "2027-02-28T15:00:00Z",
+    "url": "https://www.museokruunu.fi/nayttelyt/vuoden-koru-2027-finalistit"
+  },
+  {
+    "id": "espooevents:agrb3wkh74",
+    "version": "2026-11-27T16:31:48.757169Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Lahja Kumpula: Valon ja värin juhlaa (taidenäyttely)",
+    "text": "Espoolaisen itseoppineen abstraktin taiteen tekijän Lahja Kumpulan näyttely, joka kutsuu pysähtymään hetkeen ja taiteen äärelle.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.657864,
+        60.203636
+      ]
+    },
+    "address": "Entressen kirjasto, Siltakatu 11, Espoo",
+    "startAt": "2026-12-07T08:00:00Z",
+    "endAt": "2026-12-29T16:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa",
+    "authority": "Lahja Kumpula"
+  },
+  {
+    "id": "espooevents:agpkw523za",
+    "version": "2026-12-01T08:44:20.180729Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Kuukauden taiteilija: Nadja Häggblom",
+    "text": "Kuukeuden taiteilijan näyttely.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.799746,
+        60.17073
+      ]
+    },
+    "address": "Vindängensali / Vindängen, Tuulikuja 6, Espoo",
+    "startAt": "2026-12-15T15:30:00Z",
+    "endAt": "2027-01-14T14:00:00Z",
+    "url": "https://www.espoo.fi/sv/vindangen-vindangensalen",
+    "authority": "Espoon kaupunki / Vindängensali"
+  },
+  {
+    "id": "espooevents:agprpwzemm",
+    "version": "2026-08-13T07:01:23.655168Z",
+    "kind": "event",
+    "category": "kids",
+    "title": "Lasten perjantaileffa",
+    "text": "Kirjaston nuortentila Kulmassa järjestetään perjantaisin klo 17 avoin elokuvanäytös lapsille ja perheille. Ota mukaan omat juomat ja naposteltavat!",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.804646,
+        60.178085
+      ]
+    },
+    "address": "Tapiolan kirjasto, Espoon kulttuurikeskus, Kulttuuriaukio 2, Espoo",
+    "startAt": "2026-12-18T15:00:00Z",
+    "endAt": "2026-12-18T17:30:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa"
+  },
+  {
+    "id": "espooevents:agqimgu6z4",
+    "version": "2026-10-28T12:42:42.593654Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Jumppi - Jalkapallo",
+    "text": "Jumppi - Vapaa vuoro harrastukseen",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.835045,
+        60.184418
+      ]
+    },
+    "address": "Otahalli / Monitoimihalli, Otaranta 6, Espoo",
+    "startAt": "2026-12-19T08:00:00Z",
+    "endAt": "2026-12-19T09:00:00Z",
+    "url": "https://heimo.fi/",
+    "authority": "Heimo"
+  },
+  {
+    "id": "espooevents:agqwpolfuu",
+    "version": "2026-12-09T09:29:30.320437Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Joulutunnelmaa Glimsissä lauantaina 19.12.2026",
+    "text": "Talomuseo Glimsissä vietetään joulunaikaan vanhanajan maalaisjoulua. Glimsin tupa on koristeltu perinteiseen jouluasuunsa ensimmäisestä adventista lähtien.\nOsallistuminen museon pääsylipulla. 6 € / 3 €. Alle 18-v. vapaa pääsy. Keskiviikkoisin vapaa pääsy. Kaikukorttikohde. Museokorttikohde.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.680546,
+        60.2213
+      ]
+    },
+    "address": "Talomuseo Glims, Glimsintie 1, Espoo",
+    "startAt": "2026-12-19T08:00:00Z",
+    "endAt": "2026-12-19T14:00:00Z",
+    "url": "https://www.espoo.fi/fi/talomuseo-glims",
+    "authority": "Talomuseo Glims"
+  },
+  {
+    "id": "espooevents:agqb4yfgea",
+    "version": "2026-12-08T11:25:42.533354Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Paja Coach",
+    "text": "Tule tutustumaan Pajan laitteisiin vapaaehtoisen coachin kanssa.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.740192,
+        60.160072
+      ]
+    },
+    "address": "Ison Omenan kirjasto, Suomenlahdentie 1, Espoo",
+    "startAt": "2026-12-19T08:30:00Z",
+    "endAt": "2026-12-19T11:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa"
+  },
+  {
+    "id": "espooevents:agp5ny5t64",
+    "version": "2026-10-03T07:43:58.878183Z",
+    "kind": "event",
+    "category": "kids",
+    "title": "Lasten elokuva",
+    "text": "Lasten elokuva joka lauantai kirjastossa.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.740192,
+        60.160072
+      ]
+    },
+    "address": "Ison Omenan kirjasto, Suomenlahdentie 1, Espoo",
+    "startAt": "2026-12-19T13:30:00Z",
+    "endAt": "2026-12-19T15:30:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa"
+  },
+  {
+    "id": "espooevents:agqwpmzuqq",
+    "version": "2026-12-08T09:36:07.359898Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Joulutunnelmaa Glimsissä sunnuntaina 20.12.2026",
+    "text": "Talomuseo Glimsissä vietetään joulunaikaan vanhanajan maalaisjoulua. Glimsin tupa on koristeltu perinteiseen jouluasuunsa ensimmäisestä adventista lähtien.\nOsallistuminen museon pääsylipulla. 6 € / 3 €. Alle 18-v. vapaa pääsy. Keskiviikkoisin vapaa pääsy. Kaikukorttikohde. Museokorttikohde.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.680546,
+        60.2213
+      ]
+    },
+    "address": "Talomuseo Glims, Glimsintie 1, Espoo",
+    "startAt": "2026-12-20T08:00:00Z",
+    "endAt": "2026-12-20T14:00:00Z",
+    "url": "https://www.espoo.fi/fi/talomuseo-glims",
+    "authority": "Talomuseo Glims"
+  },
+  {
+    "id": "espooevents:agpm7hfqg4",
+    "version": "2026-09-01T12:43:00.862472Z",
+    "kind": "event",
+    "category": "theatre",
+    "title": "Kani Untuvakerä",
+    "text": "Kani Untuvakerä on nukketeatteriesitys, joka on suunnattu kaikkein pienimmille lapsille. Tämä hellyttävä satu kertoo, kuinka tärkeää on auttaa toisia.\n18 € + toimitusmaksu alk. 1,50 €",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.755314,
+        60.185146
+      ]
+    },
+    "address": "Teatteri Hevosenkenkä, Juhannusmäki 2, Espoo",
+    "startAt": "2026-12-19T08:00:00Z",
+    "endAt": "2026-12-19T08:35:00Z",
+    "url": "https://www.lippu.fi/artist/teatteri-hevosenkenka/kani-untuvakerae-2643664/"
+  },
+  {
+    "id": "espooevents:agplcun64u",
+    "version": "2026-08-24T10:50:06.502567Z",
+    "kind": "event",
+    "category": "kids",
+    "title": "Venäjänkielinen satuhetki",
+    "text": "Tule sukeltamaan satujen maailmaan Entressen kirjastoon. Satuhetket ovat lapsiperheille suunnattuja.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.657864,
+        60.203636
+      ]
+    },
+    "address": "Entressen kirjasto, Siltakatu 11, Espoo",
+    "startAt": "2026-12-19T08:30:00Z",
+    "endAt": "2026-12-19T09:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa"
+  },
+  {
+    "id": "espooevents:agqegwbspy",
+    "version": "2026-08-27T13:10:48.718568Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Tee-se-itse askartelupaja vaihtuvalla teemalla",
+    "text": "KAMU WeeGeellä ollaan lauantaisin itse tekemisen meiningin äärellä. Helpot askartelupajat sopivat kaiken ikäisille.\nTapahtuma sisältyy Näyttelykeskus WeeGeen pääsylipun hintaan 20/10 €, vapaa pääsy alle 18-vuotiaille.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.796156,
+        60.178574
+      ]
+    },
+    "address": "KAMU Espoon kaupunginmuseo, Ahertajantie 5, Espoo",
+    "startAt": "2026-12-19T09:30:00Z",
+    "endAt": "2026-12-19T11:30:00Z",
+    "url": "https://www.espoo.fi/fi/kamu-espoon-kaupunginmuseo/kamun-tapahtumat"
+  },
+  {
+    "id": "espooevents:agqikuazee",
+    "version": "2026-10-15T12:19:05.088145Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Yleisöopastus museon näyttelyihin",
+    "text": "Avoin opastus museon ajankohtaisiin näyttelyihin.\nPääsylippu 15 €",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.796738,
+        60.178764
+      ]
+    },
+    "address": "Suomen kello- ja korumuseo Kruunu, Ahertajantie 3, Espoo",
+    "startAt": "2026-12-19T11:30:00Z",
+    "endAt": "2026-12-19T12:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa"
+  },
+  {
+    "id": "espooevents:agrdea3hcq",
+    "version": "2026-12-09T14:15:30.365248Z",
+    "kind": "event",
+    "category": "concert",
+    "title": "Jouluinen musavisa ja yhteislaulua KAMU WeeGeellä",
+    "text": "Joulumusiikkia ja musavisailua KAMU WeeGeellä.\nTapahtuma sisältyy Näyttelykeskus WeeGeen pääsylipun hintaan 20/10 €, vapaa pääsy alle 18-vuotiaille.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.796156,
+        60.178574
+      ]
+    },
+    "address": "KAMU Espoon kaupunginmuseo, Ahertajantie 5, Espoo",
+    "startAt": "2026-12-19T12:00:00Z",
+    "endAt": "2026-12-19T13:30:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa"
+  },
+  {
+    "id": "espooevents:agpd7gp2hy",
+    "version": "2026-12-18T14:37:08.573614Z",
+    "kind": "event",
+    "category": "concert",
+    "title": "Mikko Harju - Tulkoon joulu (LOPPUUNMYYTY)",
+    "text": "Voimaannuttavista kappaleistaan tunnetun Mikko Harjun koskettavaa tulkintaa kuullaan pitkästä aikaa joulukonsertissa.\n26,90 € + tilausmaksu (alk. 1,50 € + 0,65 % tilauksesta) Lippu.fi / 30 € ovelta mikäli jäljellä",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.6528,
+        60.206043
+      ]
+    },
+    "address": "Kannusali, Kannusillankatu 4, Espoon kaupunki",
+    "startAt": "2026-12-19T17:00:00Z",
+    "endAt": "2026-12-19T19:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa",
+    "authority": "Kannusali"
+  },
+  {
+    "id": "espooevents:agqdrbdzza",
+    "version": "2026-08-25T10:43:21.173104Z",
+    "kind": "event",
+    "category": "kids",
+    "title": "Lukukoira Cindy",
+    "text": "Tervetuloa tapaamaan lukukoira Cindy kirjastoon",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.80934,
+        60.217506
+      ]
+    },
+    "address": "Sellon kirjasto, Leppävaarankatu 9, Espoo",
+    "startAt": "2026-12-20T09:00:00Z",
+    "endAt": "2026-12-20T11:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa"
+  },
+  {
+    "id": "espooevents:agp6u4jp5e",
+    "version": "2026-08-18T08:22:04.739506Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Yleisurheilun kilpastartti Kannusillassa",
+    "text": "Alueellinen kilparyhmä harjoittelee kerran viikossa sunnuntaisin. Pääset tutustumaan tavoitteelliseen harrastamiseen ja osallistumaan seuran kilpailuihin.\n76€",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.652649,
+        60.20613
+      ]
+    },
+    "address": "Kannusillanmäen väestösuoja / Yleisurheilun harjoitusalue, Kannusillankatu 4, Espoo",
+    "startAt": "2026-12-20T10:30:00Z",
+    "endAt": "2026-12-20T12:00:00Z",
+    "url": "https://espoontapiot.fi/"
+  },
+  {
+    "id": "espooevents:agq4ketafe",
+    "version": "2026-11-13T06:33:29.310077Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Let’s Cook Together - englanninkielinen ruoanlaittotyöpaja (Huom! Ennakkoilmoittautuminen)",
+    "text": "Tervetuloa mukaan Let's cook together-englanninkieliseen ruoanlaittotyöpajaan su 20.12. klo 14-16.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.652107,
+        60.150066
+      ]
+    },
+    "address": "Lippulaivan kirjasto, Espoonlahdenkatu 8, Espoo",
+    "startAt": "2026-12-20T12:00:00Z",
+    "endAt": "2026-12-20T14:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa",
+    "authority": "Satsang Europe"
+  },
+  {
+    "id": "espooevents:agpmxd3jge",
+    "version": "2026-09-07T11:02:41.698603Z",
+    "kind": "event",
+    "category": "theatre",
+    "title": "Tove Jansson: KUUSI – TALVINEN TARINA MUUMILAAKSOSSA",
+    "text": "Tämä talvinen tarina Muumilaaksossa muistuttaa meitä tärkeistä perusasioista; yhdessä olosta, jakamisen tärkeydestä ja antamisen ilosta.\n18 € + toimitusmaksu alk. 1,50 €",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.755314,
+        60.185146
+      ]
+    },
+    "address": "Teatteri Hevosenkenkä, Juhannusmäki 2, Espoo",
+    "startAt": "2026-12-20T13:00:00Z",
+    "endAt": "2026-12-20T13:40:00Z",
+    "url": "https://hevosenkenka.fi/naytelmat/kuusi/",
+    "authority": "Teatteri Hevosenkenkä"
+  },
+  {
+    "id": "espooevents:agqd2z43ny",
+    "version": "2026-08-26T09:29:55.321687Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Telinevoimistelu",
+    "text": "Telinevoimistelua 7-12 vuotiaille Tuulimäen Telinvoimistelu salissa.\n290 EUR + jäsenmaksu 20 EUR",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.805578,
+        60.173576
+      ]
+    },
+    "address": "Tuulimäen telinevoimistelusali, Itätuulenkuja 9, Espoo",
+    "startAt": "2026-12-20T16:00:00Z",
+    "endAt": "2026-12-20T17:30:00Z",
+    "url": "https://esboif.fi/fi/voimistelu/telinevoimistelu/"
+  },
+  {
+    "id": "espooevents:agq4lhxtx4",
+    "version": "2026-11-10T13:21:31.083456Z",
+    "kind": "event",
+    "category": "kids",
+    "title": "Välkky Hiirisuon asukaspuistossa",
+    "text": "Tule kurkkaamaan, mitä Välkystä löytyy!",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.738466,
+        60.30256
+      ]
+    },
+    "address": "Hiirisuon asukaspuisto, Pohjoisentie 1, Espoo",
+    "startAt": "2026-12-21T11:00:00Z",
+    "endAt": "2026-12-21T12:00:00Z",
+    "url": "http://espoo.fi/kirjastoauto"
+  },
+  {
+    "id": "espooevents:agqdq7i5de",
+    "version": "2026-08-25T10:35:18.711116Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Minecraft seikkailijat -peliharrastusryhmä 3.-6. luokkalaisille",
+    "text": "Minecraft-peliharrastusryhmissä hyppäät Minecraftin villiin ja arvaamattomaan erämaailmaan.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.804646,
+        60.178085
+      ]
+    },
+    "address": "Tapiolan kirjasto, Espoon kulttuurikeskus, Kulttuuriaukio 2, Espoo",
+    "startAt": "2026-12-21T12:30:00Z",
+    "endAt": "2026-12-21T13:30:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa",
+    "authority": "Espoon harrastuspolku | Xroc"
+  },
+  {
+    "id": "espooevents:agqdrawsdq",
+    "version": "2026-08-25T10:41:32.725910Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Minecraft seikkailijat -peliharrastusryhmä 3.-6. luokkalaisille",
+    "text": "Minecraft-peliharrastusryhmissä hyppäät Minecraftin villiin ja arvaamattomaan erämaailmaan.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.804646,
+        60.178085
+      ]
+    },
+    "address": "Tapiolan kirjasto, Espoon kulttuurikeskus, Kulttuuriaukio 2, Espoo",
+    "startAt": "2026-12-21T13:30:00Z",
+    "endAt": "2026-12-21T14:30:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa",
+    "authority": "Espoon harrastuspolku | Xroc"
+  },
+  {
+    "id": "espooevents:agqyraltyq",
+    "version": "2026-11-23T10:26:12.545967Z",
+    "kind": "event",
+    "category": "concert",
+    "title": "Haukun meriseikkailu - musiikkiteatteriesitys",
+    "text": "Haukku Hippeläinen on viettämässä leppoisaa vapaapäivää rannalla, kun hänen onkeensa tarttuu merkillinen kaveri…",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.657864,
+        60.203636
+      ]
+    },
+    "address": "Entressen kirjasto, Siltakatu 11, Espoo",
+    "startAt": "2026-12-21T16:00:00Z",
+    "endAt": "2026-12-21T16:30:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa"
+  },
+  {
+    "id": "espooevents:agrdbe4veq",
+    "version": "2026-12-10T14:57:55.906185Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Espoon Vasemmistonuorten järjestämä puurojuhla",
+    "text": "Tervetuloa Espoon Vasemmistonuorten puurojuhlaan tiistaina 22.12. klo 14-17!",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.652107,
+        60.150066
+      ]
+    },
+    "address": "Lippulaivan kirjasto, Espoonlahdenkatu 8, Espoo",
+    "startAt": "2026-12-22T12:00:00Z",
+    "endAt": "2026-12-22T15:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa",
+    "authority": "Espoon Vasemmistonuoret"
+  },
+  {
+    "id": "espooevents:agqibhb5ru",
+    "version": "2026-12-16T11:41:15.141207Z",
+    "kind": "event",
+    "category": "theatre",
+    "title": "The Joulukalenteri -juhlanäytös – Screening with Trio Saletti / LISÄNÄYTÖS (LOPPUUNMYYTY)",
+    "text": "The Joulukalenterin alkuperäiset näyttelijät palaavat kulttiklassikon pariin! Legendaarista tv-ohjelmaa juhlitaan joulukuussa Sellosalin juhlanäytöksessä.\n29,50 € + tilausmaksu (alk. 1,50 € + 0,65% tilauksesta), lippu.fi",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.80856,
+        60.217834
+      ]
+    },
+    "address": "Sellosali, Soittoniekanaukio 1 A, Espoo",
+    "startAt": "2026-12-22T16:00:00Z",
+    "endAt": "2026-12-22T18:30:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa",
+    "authority": "Sellosali"
+  },
+  {
+    "id": "espooevents:agq6q56jqu",
+    "version": "2026-11-19T10:17:34.565671Z",
+    "kind": "event",
+    "category": "sport",
+    "title": "Kynttiläuinnit Espoonlahden uimahallissa",
+    "text": "Tervetuloa uimaan kynttilänvalossa!\nUimahallin sisäänpääsymaksu",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.658989,
+        60.1463
+      ]
+    },
+    "address": "Espoonlahden uimahalli, Espoonlahdenkuja 4, Espoo",
+    "startAt": "2026-12-23T04:00:00Z",
+    "endAt": "2026-12-23T07:00:00Z",
+    "url": "https://www.espoo.fi/fi/tapahtumat-espoossa"
+  },
+  {
+    "id": "espooevents:agqwpdbcke",
+    "version": "2026-11-24T12:37:03.181810Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Opastus: Entisajan joulunviettoa",
+    "text": "Opastuksella kerrotaan vanhoista jouluperinteistä, niiden taustoista ja alkuperästä.\nOsallistuminen museon pääsylipulla. 6 € / 3 €. Alle 18-v. vapaa pääsy. Keskiviikkoisin vapaa pääsy. Kaikukorttikohde. Museokorttikohde.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.680546,
+        60.2213
+      ]
+    },
+    "address": "Talomuseo Glims, Glimsintie 1, Espoo",
+    "startAt": "2026-12-23T12:00:00Z",
+    "endAt": "2026-12-23T12:30:00Z",
+    "url": "https://www.espoo.fi/fi/talomuseo-glims",
+    "authority": "Talomuseo Glims"
+  },
+  {
+    "id": "espooevents:agqfzhc4n4",
+    "version": "2026-09-01T10:55:46.296683Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Järvenperän Yleisurheilukoulu",
+    "text": "Yleisurheilukoulussa opitaan eri lajien taitoja leikkien ja monipuolisten harjoitteiden kautta.\n225 € + jäsenmaksu 24 € + lisenssi 8€",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.709347,
+        60.24483
+      ]
+    },
+    "address": "Karamzinin koulun liikuntasali, Kulloonmäentie 20, Espoo",
+    "startAt": "2026-12-23T15:00:00Z",
+    "endAt": "2026-12-23T16:00:00Z",
+    "url": "https://espoontapiot.fi/yleisurheilukoulu-6-12-vuotiaille/"
+  }
+]

@@ -1,0 +1,7 @@
+now: "2026-12-18T18:00:00+09:00"
+responses:
+  # The three pages the API returned on 2026-12-18 for the next 60 days (278 events),
+  # with contact_list and entry_list emptied (organisers' phone numbers and e-mail).
+  https://eventapp.city.kawasaki.jp/data/api/v1/events?format=JSON&from=2026-12-18&to=2027-02-16&page=1: 20261218_events_p1.json
+  https://eventapp.city.kawasaki.jp/data/api/v1/events?format=JSON&from=2026-12-18&to=2027-02-16&page=2: 20261218_events_p2.json
+  https://eventapp.city.kawasaki.jp/data/api/v1/events?format=JSON&from=2026-12-18&to=2027-02-16&page=3: 20261218_events_p3.json

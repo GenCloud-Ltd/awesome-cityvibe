@@ -1,0 +1,66 @@
+# Events in Kawasaki (Japan) from the city's event open data API.
+id: kawasaki-jp-events
+version: 1.0.0
+name:
+  en: Events in Kawasaki (City of Kawasaki)
+  ja: 川崎市のイベント情報
+  bg: Събития в Кавасаки (град Кавасаки)
+description:
+  en: >-
+    Events, classes, concerts, festivals, sport and family activities in Kawasaki from the city's
+    event open data (the Kawasaki event app). One pin per venue, with its next date.
+  ja: >-
+    川崎市のイベント情報のオープンデータから、川崎市内のイベント、講座、コンサート、祭り、スポーツ、
+    子ども向けの催しを表示します。会場ごとに次回の開催日を1つのピンで示します。
+  bg: >-
+    Събития, курсове, концерти, празници, спорт и занимания за деца в Кавасаки от отворените данни
+    на града (приложението за събития на Кавасаки). Един пин за място, с най-близката дата.
+region: jp-kawasaki
+maintainer: GenCloud-Ltd
+official: true
+timeZone: Asia/Tokyo
+homepage: https://eventapp.city.kawasaki.jp/data/api/v1/reference.html
+licence:
+  name: CC-BY-2.1-JP
+  url: https://creativecommons.org/licenses/by/2.1/jp/
+  attribution: 川崎市のイベント情報のオープンデータ（川崎市、CC BY 2.1 JP）を改変して利用
+  publicApi: false
+hosts: [eventapp.city.kawasaki.jp]
+schedule: { everyMinutes: 180 }
+produces: { kind: event, categories: [concert, festival, food, sport, kids, other] }
+adapter: json
+config:
+  kind: event
+  lang: ja
+  # Events held in the next 60 days; 100 per page, ~3 pages.
+  feeds:
+    - url: https://eventapp.city.kawasaki.jp/data/api/v1/events?format=JSON&from={yyyy-MM-dd}&to={yyyy-MM-dd+60}&page=1
+      category: other
+  items: event_data
+  pageParam: page
+  pageCount: total_pages
+  maxPages: 10
+  # One record holds every date (up to ~150, past ones too): a pin per venue with its next date.
+  sessions: date_list
+  # Kawasaki and its neighbours (some events are in Yokohama or Tokyo); 0,0 means "no position".
+  bbox: [138.9, 35.1, 140.1, 35.95]
+  link: https://eventapp.city.kawasaki.jp/
+  properties:
+    # The API has no event id: when and by whom the record was created, plus its link.
+    id: [created_date, organizer, open_url|rel_list.0.rel_url]
+    version: upd_date
+    title: title
+    text: [content, cost_ext]
+    startAt: [session.date, session.time_from]
+    endAt: [session.date, session.time_to]
+    lat: place_lat
+    lng: place_lon
+    address: place_adr
+    url: open_url|rel_list.0.rel_url
+    authority: organizer
+  categories:
+    - { path: type1, split: ',', values: [音楽], category: concert }
+    - { path: type1, split: ',', values: [祭り], category: festival }
+    - { path: type1, split: ',', values: [スポーツ], category: sport }
+    - { path: type1, split: ',', values: [食], category: food }
+    - { path: type1, split: ',', values: [子ども・子育て, 小学生向け], category: kids }

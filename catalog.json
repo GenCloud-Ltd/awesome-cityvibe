@@ -1,6 +1,6 @@
 {
   "version": "0.2.0",
-  "generatedAt": "2026-12-18T12:59:00.073Z",
+  "generatedAt": "2026-12-18T14:48:00.714Z",
   "sources": [
     {
       "id": "api-bg-roadworks",
@@ -65,6 +65,156 @@
         ]
       },
       "path": "sources/bg/api-bg-roadworks"
+    },
+    {
+      "id": "diba-es-activities",
+      "version": "1.0.0",
+      "name": {
+        "en": "Activities in the province of Barcelona (Diputació de Barcelona)",
+        "ca": "Agenda d'activitats de la província de Barcelona (Diputació de Barcelona)",
+        "es": "Agenda de actividades de la provincia de Barcelona (Diputació de Barcelona)",
+        "bg": "Събития в провинция Барселона (Diputació de Barcelona)"
+      },
+      "description": {
+        "en": "Concerts, shows, fairs, popular festivals, food and wine, sport and family activities in the province of Barcelona, from the tourism agenda the Diputació de Barcelona publishes as open data. Only activities that are not over; standing offers that run for months are left out.",
+        "ca": "Concerts, espectacles, fires, festes populars, gastronomia, esport i activitats en família a la província de Barcelona, de l'agenda turística que la Diputació de Barcelona publica en dades obertes.",
+        "es": "Conciertos, espectáculos, ferias, fiestas populares, gastronomía, deporte y actividades en familia en la provincia de Barcelona, de la agenda turística que la Diputació de Barcelona publica en datos abiertos.",
+        "bg": "Концерти, представления, панаири, празници, храна и вино, спорт и семейни занимания в провинция Барселона от туристическата програма, която Diputació de Barcelona публикува като отворени данни."
+      },
+      "region": "es-barcelona",
+      "maintainer": "GenCloud-Ltd",
+      "official": true,
+      "timeZone": "Europe/Madrid",
+      "homepage": "https://dadesobertes.diba.cat/datasets/turisme-agenda-dactivitats",
+      "licence": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Diputació de Barcelona – Turisme, agenda d'activitats (CC BY 4.0)",
+        "publicApi": false
+      },
+      "hosts": [
+        "do.diba.cat"
+      ],
+      "schedule": {
+        "everyMinutes": 360
+      },
+      "produces": {
+        "kind": "event",
+        "categories": [
+          "concert",
+          "festival",
+          "food",
+          "sport",
+          "theatre",
+          "exhibition",
+          "kids",
+          "other"
+        ]
+      },
+      "adapter": "json",
+      "config": {
+        "kind": "event",
+        "lang": "ca",
+        "feeds": [
+          {
+            "url": "https://do.diba.cat/api/dataset/actesturisme_ca/camp-data_fi-greaterequal/date:now/format/json",
+            "category": "other"
+          }
+        ],
+        "items": "elements",
+        "maxDays": 92,
+        "link": "https://www.barcelonaesmoltmes.cat/",
+        "properties": {
+          "id": "acte_id",
+          "title": "titol",
+          "text": "descripcio",
+          "startAt": "data_inici",
+          "endAt": "data_fi",
+          "latlng": "grup_adreca.localitzacio",
+          "address": [
+            "grup_adreca.adreca_nom",
+            "grup_adreca.adreca"
+          ],
+          "url": "acte_url",
+          "authority": "acte_organitzadors"
+        },
+        "categories": [
+          {
+            "path": "categoria.*",
+            "values": [
+              "concert"
+            ],
+            "category": "concert"
+          },
+          {
+            "path": "categoria.*",
+            "values": [
+              "espectacle"
+            ],
+            "category": "theatre"
+          },
+          {
+            "path": "categoria.*",
+            "values": [
+              "esport",
+              "nautic",
+              "cicloturisme",
+              "senderisme"
+            ],
+            "category": "sport"
+          },
+          {
+            "path": "categoria.*",
+            "values": [
+              "fires",
+              "festes_populars",
+              "festa_popular",
+              "festes_destiu",
+              "carnaval",
+              "pessebres_vivents"
+            ],
+            "category": "festival"
+          },
+          {
+            "path": "categoria.*",
+            "values": [
+              "gastronomia",
+              "gastronomia_i_enoturisme",
+              "enoturisme",
+              "foodie",
+              "verema"
+            ],
+            "category": "food"
+          },
+          {
+            "path": "categoria.*",
+            "values": [
+              "museus_i_monuments",
+              "artes",
+              "modernisme"
+            ],
+            "category": "exhibition"
+          },
+          {
+            "path": "categoria.*",
+            "values": [
+              "infantil",
+              "en_familia",
+              "familiar"
+            ],
+            "category": "kids"
+          }
+        ],
+        "skip": [
+          {
+            "path": "categoria.*",
+            "values": [
+              "000no_mostrar"
+            ]
+          }
+        ]
+      },
+      "path": "sources/es/diba-es-activities"
     },
     {
       "id": "fintraffic-fi-roads",
@@ -169,6 +319,501 @@
         ]
       },
       "path": "sources/fi/fintraffic-fi-roads"
+    },
+    {
+      "id": "linkedevents-fi-espoo",
+      "version": "1.0.0",
+      "name": {
+        "en": "Events in Espoo (City of Espoo, Linked Events)",
+        "fi": "Tapahtumat Espoossa (Espoon kaupunki, Linked Events)",
+        "sv": "Evenemang i Esbo (Esbo stad, Linked Events)",
+        "bg": "Събития в Еспоо (град Еспоо, Linked Events)"
+      },
+      "description": {
+        "en": "Concerts, theatre, exhibitions, sport, children's and other events in Espoo from the City of Espoo's open event API (Linked Events). The next 7 days; each date of a recurring event is its own pin.",
+        "fi": "Konsertit, teatteri, näyttelyt, liikunta, lasten ja muut tapahtumat Espoossa Espoon kaupungin avoimesta tapahtumarajapinnasta (Linked Events). Seuraavat 7 päivää.",
+        "sv": "Konserter, teater, utställningar, idrott, barn- och andra evenemang i Esbo från Esbo stads öppna evenemangsgränssnitt (Linked Events). De kommande 7 dagarna.",
+        "bg": "Концерти, театър, изложби, спорт, детски и други събития в Еспоо от отворения API за събития на град Еспоо (Linked Events). Следващите 7 дни."
+      },
+      "region": "fi-espoo",
+      "maintainer": "GenCloud-Ltd",
+      "official": true,
+      "timeZone": "Europe/Helsinki",
+      "homepage": "https://api.espoo.fi/events/v1/",
+      "licence": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "City of Espoo (Espoon kaupungin toimialat), Linked Events, CC BY 4.0",
+        "publicApi": false
+      },
+      "hosts": [
+        "api.espoo.fi",
+        "espooevents.prod.espoon-voltti.fi"
+      ],
+      "schedule": {
+        "everyMinutes": 60
+      },
+      "produces": {
+        "kind": "event",
+        "categories": [
+          "concert",
+          "theatre",
+          "exhibition",
+          "sport",
+          "food",
+          "conference",
+          "kids",
+          "other"
+        ]
+      },
+      "adapter": "json",
+      "config": {
+        "kind": "event",
+        "lang": "fi",
+        "feeds": [
+          {
+            "url": "https://api.espoo.fi/events/v1/event/?start=now&end={yyyy-MM-dd+7}&super_event_type=none&include=location&page_size=100&sort=start_time",
+            "category": "other"
+          }
+        ],
+        "items": "data",
+        "next": "meta.next",
+        "maxPages": 15,
+        "html": true,
+        "maxDays": 183,
+        "bbox": [
+          19,
+          59.5,
+          31.6,
+          70.1
+        ],
+        "properties": {
+          "id": "id",
+          "version": "last_modified_time",
+          "title": "name.fi|name.en|name.sv",
+          "text": [
+            "short_description.fi|short_description.en|short_description.sv",
+            "offers.0.price.fi|offers.0.price.en"
+          ],
+          "startAt": "start_time",
+          "endAt": "end_time",
+          "position": "location.position",
+          "address": [
+            "location.name.fi|location.name.en",
+            "location.street_address.fi|location.street_address.en",
+            "location.address_locality.fi"
+          ],
+          "url": "info_url.fi|info_url.en|info_url.sv",
+          "authority": "provider.fi|provider.en|provider.sv"
+        },
+        "link": "https://www.espoo.fi/fi/tapahtumat-espoossa",
+        "skip": [
+          {
+            "path": "event_status",
+            "values": [
+              "EventCancelled",
+              "EventPostponed"
+            ]
+          },
+          {
+            "path": "deleted",
+            "values": [
+              "true"
+            ]
+          },
+          {
+            "path": "location.id",
+            "values": [
+              "espooevents:espoo"
+            ]
+          }
+        ],
+        "categories": [
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p11185",
+              "yso:p27962",
+              "yso:p1808"
+            ],
+            "category": "concert"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p2625",
+              "yso:p2315",
+              "yso:p1278",
+              "yso:p2850",
+              "yso:p5007"
+            ],
+            "category": "theatre"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p5121",
+              "yso:p6889"
+            ],
+            "category": "exhibition"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p965",
+              "yso:p916"
+            ],
+            "category": "sport"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p3670"
+            ],
+            "category": "food"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p15875"
+            ],
+            "category": "conference"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p4354",
+              "yso:p13050"
+            ],
+            "category": "kids"
+          }
+        ]
+      },
+      "path": "sources/fi/linkedevents-fi-espoo"
+    },
+    {
+      "id": "linkedevents-fi-helsinki",
+      "version": "1.0.0",
+      "name": {
+        "en": "Events in Helsinki and Vantaa (City of Helsinki, Linked Events)",
+        "fi": "Tapahtumat Helsingissä ja Vantaalla (Helsingin kaupunki, Linked Events)",
+        "sv": "Evenemang i Helsingfors och Vanda (Helsingfors stad, Linked Events)",
+        "bg": "Събития в Хелзинки и Вантаа (град Хелзинки, Linked Events)"
+      },
+      "description": {
+        "en": "Concerts, theatre, exhibitions, sport, children's and other events in Helsinki and Vantaa from the City of Helsinki's open Linked Events API – the events on tapahtumat.hel.fi. The next 7 days; each date of a recurring event is its own pin.",
+        "fi": "Konsertit, teatteri, näyttelyt, liikunta, lasten ja muut tapahtumat Helsingissä ja Vantaalla Helsingin kaupungin avoimesta Linked Events -rajapinnasta (tapahtumat.hel.fi). Seuraavat 7 päivää.",
+        "sv": "Konserter, teater, utställningar, idrott, barn- och andra evenemang i Helsingfors och Vanda från Helsingfors stads öppna Linked Events-gränssnitt (tapahtumat.hel.fi). De kommande 7 dagarna.",
+        "bg": "Концерти, театър, изложби, спорт, детски и други събития в Хелзинки и Вантаа от отворения Linked Events API на град Хелзинки (tapahtumat.hel.fi). Следващите 7 дни."
+      },
+      "region": "fi-helsinki",
+      "maintainer": "GenCloud-Ltd",
+      "official": true,
+      "timeZone": "Europe/Helsinki",
+      "homepage": "https://api.hel.fi/linkedevents/v1/",
+      "licence": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "City of Helsinki, Linked Events (api.hel.fi), CC BY 4.0",
+        "publicApi": false
+      },
+      "hosts": [
+        "api.hel.fi"
+      ],
+      "schedule": {
+        "everyMinutes": 60
+      },
+      "produces": {
+        "kind": "event",
+        "categories": [
+          "concert",
+          "theatre",
+          "exhibition",
+          "sport",
+          "food",
+          "conference",
+          "kids",
+          "other"
+        ]
+      },
+      "adapter": "json",
+      "config": {
+        "kind": "event",
+        "lang": "fi",
+        "feeds": [
+          {
+            "url": "https://api.hel.fi/linkedevents/v1/event/?start=now&end={yyyy-MM-dd+7}&super_event_type=none&include=location&page_size=100&sort=start_time",
+            "category": "other"
+          }
+        ],
+        "items": "data",
+        "next": "meta.next",
+        "maxPages": 15,
+        "html": true,
+        "maxDays": 183,
+        "bbox": [
+          19,
+          59.5,
+          31.6,
+          70.1
+        ],
+        "properties": {
+          "id": "id",
+          "version": "last_modified_time",
+          "title": "name.fi|name.en|name.sv",
+          "text": [
+            "short_description.fi|short_description.en|short_description.sv",
+            "offers.0.price.fi|offers.0.price.en"
+          ],
+          "startAt": "start_time",
+          "endAt": "end_time",
+          "position": "location.position",
+          "address": [
+            "location.name.fi|location.name.en",
+            "location.street_address.fi|location.street_address.en",
+            "location.address_locality.fi"
+          ],
+          "authority": "provider.fi|provider.en|provider.sv"
+        },
+        "linkTemplate": "https://tapahtumat.hel.fi/fi/events/{id}",
+        "skip": [
+          {
+            "path": "event_status",
+            "values": [
+              "EventCancelled",
+              "EventPostponed"
+            ]
+          },
+          {
+            "path": "deleted",
+            "values": [
+              "true"
+            ]
+          },
+          {
+            "path": "location.id",
+            "values": [
+              "helsinki:internet"
+            ]
+          },
+          {
+            "path": "data_source",
+            "values": [
+              "espoo_le"
+            ]
+          }
+        ],
+        "categories": [
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p11185",
+              "yso:p27962",
+              "yso:p1808"
+            ],
+            "category": "concert"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p2625",
+              "yso:p2315",
+              "yso:p1278",
+              "yso:p2850",
+              "yso:p5007"
+            ],
+            "category": "theatre"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p5121",
+              "yso:p6889"
+            ],
+            "category": "exhibition"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p965",
+              "yso:p916"
+            ],
+            "category": "sport"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p3670"
+            ],
+            "category": "food"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p15875"
+            ],
+            "category": "conference"
+          },
+          {
+            "path": "keywords.*.@id",
+            "split": "/",
+            "values": [
+              "yso:p4354",
+              "yso:p13050"
+            ],
+            "category": "kids"
+          }
+        ]
+      },
+      "path": "sources/fi/linkedevents-fi-helsinki"
+    },
+    {
+      "id": "kawasaki-jp-events",
+      "version": "1.0.0",
+      "name": {
+        "en": "Events in Kawasaki (City of Kawasaki)",
+        "ja": "川崎市のイベント情報",
+        "bg": "Събития в Кавасаки (град Кавасаки)"
+      },
+      "description": {
+        "en": "Events, classes, concerts, festivals, sport and family activities in Kawasaki from the city's event open data (the Kawasaki event app). One pin per venue, with its next date.",
+        "ja": "川崎市のイベント情報のオープンデータから、川崎市内のイベント、講座、コンサート、祭り、スポーツ、 子ども向けの催しを表示します。会場ごとに次回の開催日を1つのピンで示します。",
+        "bg": "Събития, курсове, концерти, празници, спорт и занимания за деца в Кавасаки от отворените данни на града (приложението за събития на Кавасаки). Един пин за място, с най-близката дата."
+      },
+      "region": "jp-kawasaki",
+      "maintainer": "GenCloud-Ltd",
+      "official": true,
+      "timeZone": "Asia/Tokyo",
+      "homepage": "https://eventapp.city.kawasaki.jp/data/api/v1/reference.html",
+      "licence": {
+        "name": "CC-BY-2.1-JP",
+        "url": "https://creativecommons.org/licenses/by/2.1/jp/",
+        "attribution": "川崎市のイベント情報のオープンデータ（川崎市、CC BY 2.1 JP）を改変して利用",
+        "publicApi": false
+      },
+      "hosts": [
+        "eventapp.city.kawasaki.jp"
+      ],
+      "schedule": {
+        "everyMinutes": 180
+      },
+      "produces": {
+        "kind": "event",
+        "categories": [
+          "concert",
+          "festival",
+          "food",
+          "sport",
+          "kids",
+          "other"
+        ]
+      },
+      "adapter": "json",
+      "config": {
+        "kind": "event",
+        "lang": "ja",
+        "feeds": [
+          {
+            "url": "https://eventapp.city.kawasaki.jp/data/api/v1/events?format=JSON&from={yyyy-MM-dd}&to={yyyy-MM-dd+60}&page=1",
+            "category": "other"
+          }
+        ],
+        "items": "event_data",
+        "pageParam": "page",
+        "pageCount": "total_pages",
+        "maxPages": 10,
+        "sessions": "date_list",
+        "bbox": [
+          138.9,
+          35.1,
+          140.1,
+          35.95
+        ],
+        "link": "https://eventapp.city.kawasaki.jp/",
+        "properties": {
+          "id": [
+            "created_date",
+            "organizer",
+            "open_url|rel_list.0.rel_url"
+          ],
+          "version": "upd_date",
+          "title": "title",
+          "text": [
+            "content",
+            "cost_ext"
+          ],
+          "startAt": [
+            "session.date",
+            "session.time_from"
+          ],
+          "endAt": [
+            "session.date",
+            "session.time_to"
+          ],
+          "lat": "place_lat",
+          "lng": "place_lon",
+          "address": "place_adr",
+          "url": "open_url|rel_list.0.rel_url",
+          "authority": "organizer"
+        },
+        "categories": [
+          {
+            "path": "type1",
+            "split": ",",
+            "values": [
+              "音楽"
+            ],
+            "category": "concert"
+          },
+          {
+            "path": "type1",
+            "split": ",",
+            "values": [
+              "祭り"
+            ],
+            "category": "festival"
+          },
+          {
+            "path": "type1",
+            "split": ",",
+            "values": [
+              "スポーツ"
+            ],
+            "category": "sport"
+          },
+          {
+            "path": "type1",
+            "split": ",",
+            "values": [
+              "食"
+            ],
+            "category": "food"
+          },
+          {
+            "path": "type1",
+            "split": ",",
+            "values": [
+              "子ども・子育て",
+              "小学生向け"
+            ],
+            "category": "kids"
+          }
+        ]
+      },
+      "path": "sources/jp/kawasaki-jp-events"
     }
   ]
 }

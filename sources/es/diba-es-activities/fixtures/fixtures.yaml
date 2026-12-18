@@ -1,0 +1,4 @@
+now: "2026-12-18T16:00:00+01:00"
+responses:
+  # 60 of the 316 records the API returned on 2026-12-18 (phone and e-mail fields emptied).
+  https://do.diba.cat/api/dataset/actesturisme_ca/camp-data_fi-greaterequal/date:now/format/json: 20261218_actesturisme_ca.json

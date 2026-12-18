@@ -44,7 +44,7 @@ licence:
 hosts: [TODO.example]         # every host the source reads, nothing else
 schedule: { everyMinutes: 15 } # minimum 5; not more often than the publisher updates
 produces: { kind: incident, categories: [TODO] }
-adapter: TODO                 # a built-in adapter (adapters/), e.g. datex2 or geojson
+adapter: TODO                 # a built-in adapter (adapters/), e.g. datex2, geojson or json
 config: {}
 `,
 );

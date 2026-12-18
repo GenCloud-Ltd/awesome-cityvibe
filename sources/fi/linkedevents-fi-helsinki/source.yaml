@@ -1,0 +1,81 @@
+# Events in Helsinki (and Vantaa) from the City of Helsinki's Linked Events API.
+id: linkedevents-fi-helsinki
+version: 1.0.0
+name:
+  en: Events in Helsinki and Vantaa (City of Helsinki, Linked Events)
+  fi: Tapahtumat Helsingissä ja Vantaalla (Helsingin kaupunki, Linked Events)
+  sv: Evenemang i Helsingfors och Vanda (Helsingfors stad, Linked Events)
+  bg: Събития в Хелзинки и Вантаа (град Хелзинки, Linked Events)
+description:
+  en: >-
+    Concerts, theatre, exhibitions, sport, children's and other events in Helsinki and Vantaa from
+    the City of Helsinki's open Linked Events API – the events on tapahtumat.hel.fi. The next 7 days;
+    each date of a recurring event is its own pin.
+  fi: >-
+    Konsertit, teatteri, näyttelyt, liikunta, lasten ja muut tapahtumat Helsingissä ja Vantaalla
+    Helsingin kaupungin avoimesta Linked Events -rajapinnasta (tapahtumat.hel.fi). Seuraavat 7 päivää.
+  sv: >-
+    Konserter, teater, utställningar, idrott, barn- och andra evenemang i Helsingfors och Vanda från
+    Helsingfors stads öppna Linked Events-gränssnitt (tapahtumat.hel.fi). De kommande 7 dagarna.
+  bg: >-
+    Концерти, театър, изложби, спорт, детски и други събития в Хелзинки и Вантаа от отворения
+    Linked Events API на град Хелзинки (tapahtumat.hel.fi). Следващите 7 дни.
+region: fi-helsinki
+maintainer: GenCloud-Ltd
+official: true
+timeZone: Europe/Helsinki
+homepage: https://api.hel.fi/linkedevents/v1/
+licence:
+  name: CC-BY-4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  attribution: City of Helsinki, Linked Events (api.hel.fi), CC BY 4.0
+  publicApi: false
+hosts: [api.hel.fi]
+# The data is updated hourly; ~6 pages of ~0.9 MB for a week.
+schedule: { everyMinutes: 60 }
+produces: { kind: event, categories: [concert, theatre, exhibition, sport, food, conference, kids, other] }
+adapter: json
+config:
+  kind: event
+  lang: fi
+  # Events (and single dates of recurring ones; super_event_type=none leaves out their parents)
+  # that are on now or start within 7 days.
+  feeds:
+    - url: https://api.hel.fi/linkedevents/v1/event/?start=now&end={yyyy-MM-dd+7}&super_event_type=none&include=location&page_size=100&sort=start_time
+      category: other
+  items: data
+  next: meta.next
+  maxPages: 15
+  html: true
+  # Permanent displays and season-long courses (e.g. 2001–2050) are not events on a map.
+  maxDays: 183
+  bbox: [19.0, 59.5, 31.6, 70.1]
+  properties:
+    id: id
+    version: last_modified_time
+    title: name.fi|name.en|name.sv
+    # The short description, then the price as the organiser wrote it ("10 €", "Vapaa pääsy" or a link).
+    text: [short_description.fi|short_description.en|short_description.sv, offers.0.price.fi|offers.0.price.en]
+    startAt: start_time
+    endAt: end_time
+    position: location.position
+    address: [location.name.fi|location.name.en, location.street_address.fi|location.street_address.en, location.address_locality.fi]
+    authority: provider.fi|provider.en|provider.sv
+  # Every event has a page on the city's event site.
+  linkTemplate: https://tapahtumat.hel.fi/fi/events/{id}
+  skip:
+    - { path: event_status, values: [EventCancelled, EventPostponed] }
+    - { path: deleted, values: ['true'] }
+    # Online events sit on a made-up city-centre point.
+    - { path: location.id, values: ['helsinki:internet'] }
+    # Espoo's events copied into Helsinki's API: they come from the Espoo source.
+    - { path: data_source, values: [espoo_le] }
+  # YSO keywords (finto.fi/yso), the first rule that matches. `@id` is the keyword's API URL.
+  categories:
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p11185', 'yso:p27962', 'yso:p1808'], category: concert }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p2625', 'yso:p2315', 'yso:p1278', 'yso:p2850', 'yso:p5007'], category: theatre }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p5121', 'yso:p6889'], category: exhibition }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p965', 'yso:p916'], category: sport }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p3670'], category: food }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p15875'], category: conference }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p4354', 'yso:p13050'], category: kids }

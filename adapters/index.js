@@ -4,8 +4,10 @@
 
 const datex2 = require('./datex2');
 const geojson = require('./geojson');
+const json = require('./json');
 
 module.exports = Object.freeze({
   [datex2.name]: datex2,
   [geojson.name]: geojson,
+  [json.name]: json,
 });

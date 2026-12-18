@@ -1,0 +1,570 @@
+[
+  {
+    "id": "helsinki:agp4y4xmoy",
+    "version": "2026-09-01T10:44:15.033658Z",
+    "kind": "event",
+    "category": "sport",
+    "title": "Kuntosaliopastus",
+    "text": "Kuntosaliohjaus Itäkeskuksen palvelutalon kuntosalin laitteisiin.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.087526,
+        60.208004
+      ]
+    },
+    "address": "Itäkeskuksen palvelukeskus, Voikukantie 6, Helsinki",
+    "startAt": "2026-08-12T12:00:00Z",
+    "endAt": "2026-12-30T13:45:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agp4y4xmoy",
+    "authority": "Itäkeskuksen palvelutalo"
+  },
+  {
+    "id": "helsinki:agpwbb7fje",
+    "version": "2026-07-14T12:09:06.679954Z",
+    "kind": "event",
+    "category": "theatre",
+    "title": "Viidakon villit naiset",
+    "text": "Kristian Smedsin uusi ”alkuperäissarja” heilauttaa katsojat liaanilla viihdeteollisuuden viidakkoon!\n21-58€",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.943838,
+        60.172485
+      ]
+    },
+    "address": "Suomen Kansallisteatteri, Läntinen Teatterikuja 1, Helsinki",
+    "startAt": "2026-09-14T15:30:00Z",
+    "endAt": "2026-12-19T19:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agpwbb7fje",
+    "authority": "Kansallisteatteri"
+  },
+  {
+    "id": "helsinki:agqt5kegva",
+    "version": "2026-10-15T10:45:58.694298Z",
+    "kind": "event",
+    "category": "concert",
+    "title": "Antti Tolvi: Sävellys uruille ja tauolle",
+    "text": "Pysähtymään kutsuva teos koostuu äänestä, valosta ja matalataajuudella värähtelevistä sängyistä.\n20/12/0",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.930195,
+        60.170155
+      ]
+    },
+    "address": "Helsingin taidemuseo HAM, Eteläinen Rautatiekatu 8, Helsinki",
+    "startAt": "2026-09-25T08:00:00Z",
+    "endAt": "2027-01-10T15:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agqt5kegva"
+  },
+  {
+    "id": "kulke:68731",
+    "version": "2026-11-17T11:15:39.965308Z",
+    "kind": "event",
+    "category": "kids",
+    "title": "Lastenkirjafestarit!",
+    "text": "Tekisikö mieli astua satuun, kurkistaa Pikkiriikkiseen kotiin, ratsastaa Puluboilla tai rakentaa melkein oikeaa asfalttia?",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.93472,
+        60.167854
+      ]
+    },
+    "address": "Annantalo, Annankatu 30, Helsinki",
+    "startAt": "2026-10-06T21:00:00Z",
+    "endAt": "2027-02-27T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:68731"
+  },
+  {
+    "id": "helsinki:agqt5irxpq",
+    "version": "2026-10-15T10:57:29.358835Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Leena Luostarinen: Sopeutumaton",
+    "text": "Lepäävät kissapedot, viittaukset eri kulttuureihin sekä henkilökohtaiset viestit ovat läsnä taiteilijan suurikokoisissa ja värikkäissä teoksissa.\n20/12/0",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.930195,
+        60.170155
+      ]
+    },
+    "address": "Helsingin taidemuseo HAM, Eteläinen Rautatiekatu 8, Helsinki",
+    "startAt": "2026-10-09T08:00:00Z",
+    "endAt": "2027-04-04T14:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agqt5irxpq"
+  },
+  {
+    "id": "helsinki:agolh55p6a",
+    "version": "2026-10-28T07:49:46.422903Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Vuoren toisella puolen",
+    "text": "Vuoren toisella puolen tuo yhteen nykytaiteilijoita, jotka työskentelevät Afrikan mantereella ja afropohjoismaisessa diasporassa.\n0-22€",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.936186,
+        60.17033
+      ]
+    },
+    "address": "Amos Rex, Mannerheimintie 22-24, Helsinki",
+    "startAt": "2026-10-14T08:00:00Z",
+    "endAt": "2027-03-21T15:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agolh55p6a",
+    "authority": "Amos Rex"
+  },
+  {
+    "id": "hkm:agrihuqn2i",
+    "version": "2026-12-17T11:45:11.197355Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Yhteinen kylä",
+    "text": "Ohtâsâš sijdâ • Õhttsaž sijdd • Oktasaš siida\nVapaa pääsy",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.95398,
+        60.16886
+      ]
+    },
+    "address": "Helsingin kaupunginmuseo, Aleksanterinkatu 16, Helsinki",
+    "startAt": "2026-11-05T22:00:00Z",
+    "endAt": "2027-03-25T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/hkm:agrihuqn2i"
+  },
+  {
+    "id": "kulke:70191",
+    "version": "2026-12-01T07:13:44.457263Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Kahvilan vitriininäyttely: \"Kaikenlaista\" Raimo Ketolaisen valokuvia",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.876202,
+        60.23885
+      ]
+    },
+    "address": "Kanneltalo, Klaneettitie 5, Helsinki",
+    "startAt": "2026-11-30T22:00:00Z",
+    "endAt": "2026-12-31T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:70191"
+  },
+  {
+    "id": "kulke:70076",
+    "version": "2026-12-02T09:13:54.945636Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Kanneltalon joulukalenteri",
+    "text": "Joulukuussa Kanneltalossa tapahtuu lähes joka päivä jotain kivaa! Vuoden pimeimpään aikaan Kanneltalo täyttyy musiikista, liikunnasta, työpajoista, näyttelyistä, yhteislaulusta ja kohtaamisista. Koko joulukuun ajan löydät lähes joka päivälle ohjelmaa kaikenikäisille. Kanneltalon palvelut ovat yhdessä suunnitelleet mukavaa puuhaa. Tule mukaan yhteen tapahtumaan tai poikkea meillä useammankin kerran.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.876202,
+        60.23885
+      ]
+    },
+    "address": "Kanneltalo, Klaneettitie 5, Helsinki",
+    "startAt": "2026-11-30T22:00:00Z",
+    "endAt": "2026-12-24T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:70076"
+  },
+  {
+    "id": "kulke:68516",
+    "version": "2026-11-12T10:14:43.445922Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Näyttely: Äitimyytin murtajat",
+    "text": "Intiimi ja yhteisöllinen Äitimyytin murtajat -näyttely valtaa tilaa sateenkaarivanhemmuudelle ja normivastarintaan nousevalle hoivalle.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.960388,
+        60.18354
+      ]
+    },
+    "address": "Caisa, Kaikukatu 4, Helsinki, Helsinki",
+    "startAt": "2026-12-02T22:00:00Z",
+    "endAt": "2026-12-19T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:68516"
+  },
+  {
+    "id": "kulke:70163",
+    "version": "2026-11-26T11:13:23.052274Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Kulttuurien välissä -näyttely",
+    "text": "Kulttuurien välissä -näyttely juhlistaa kaksikulttuurisia nuoria.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.07989,
+        60.212097
+      ]
+    },
+    "address": "Stoa, Turunlinnantie 1, Helsinki",
+    "startAt": "2026-12-03T22:00:00Z",
+    "endAt": "2027-01-24T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:70163"
+  },
+  {
+    "id": "kulke:70116",
+    "version": "2026-12-07T13:13:46.036943Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Aurora Esplanadis -revontulisimulaatio",
+    "text": "Aurora Esplanadis avaa Espan lavan talvikauden valotaideinstallaatiosarjan.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.950264,
+        60.167736
+      ]
+    },
+    "address": "Espan lava, Kappeliesplanadi, Helsinki",
+    "startAt": "2026-12-03T22:00:00Z",
+    "endAt": "2027-01-10T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:70116"
+  },
+  {
+    "id": "kulke:69600",
+    "version": "2026-12-04T12:14:07.751214Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Ikikallion tarinoita",
+    "text": "Tiesitkö, että Vuosaaressakin on joskus tallustanut mammutti? Koko perheen näyttely kurkistaa esihistorialliseen aikaan.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.143353,
+        60.20885
+      ]
+    },
+    "address": "Vuotalo, Mosaiikkitori 2, Helsinki",
+    "startAt": "2026-12-04T22:00:00Z",
+    "endAt": "2027-01-30T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:69600"
+  },
+  {
+    "id": "kulke:68730",
+    "version": "2026-10-16T00:18:51.544108Z",
+    "kind": "event",
+    "category": "kids",
+    "title": "Spektri",
+    "text": "Yhteisöllinen valotaideteos Annantalon julkisivussa.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.93472,
+        60.167854
+      ]
+    },
+    "address": "Annantalo, Annankatu 30, Helsinki",
+    "startAt": "2026-12-09T22:00:00Z",
+    "endAt": "2027-02-27T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:68730"
+  },
+  {
+    "id": "kulke:69883",
+    "version": "2026-11-03T14:14:47.993234Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Common grounds – Jaettu maaperä – Moving scape, mutated land | Kuratoinut Clément Beraud",
+    "text": "Common grounds -näyttely kutsuu taiteilijoita keskittymään Itä-Helsinkiin: kokemaan sen tarinoita, ääniä ja maisemia erilaisten linssien läpi.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.07989,
+        60.212097
+      ]
+    },
+    "address": "Stoa, Turunlinnantie 1, Helsinki",
+    "startAt": "2026-12-10T22:00:00Z",
+    "endAt": "2027-01-31T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:69883"
+  },
+  {
+    "id": "helsinki:agq3dbbf6y",
+    "version": "2026-11-11T12:45:42.788426Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Tuomaan Markkinat joulusauna 2026",
+    "text": "Koe aidon suomalaisen puulämmitteisen joulusaunan tunnelma Helsingin Senaatintorilla, Tuomaan Markkinoiden yhteydessä!\n10€",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.95246,
+        60.16954
+      ]
+    },
+    "address": "Senaatintori, Senaatintori, Helsinki",
+    "startAt": "2026-11-27T05:00:00Z",
+    "endAt": "2026-12-22T10:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agq3dbbf6y",
+    "authority": "saunat.fi"
+  },
+  {
+    "id": "helsinki:agqnqh3hyi",
+    "version": "2026-11-02T09:00:23.601152Z",
+    "kind": "event",
+    "category": "food",
+    "title": "Tuomaan Markkinat 2026",
+    "text": "Tuomaan Markkinat on Helsingin vanhin ja kaunein ulkoilmassa järjestettävä joulutori.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.95246,
+        60.16954
+      ]
+    },
+    "address": "Senaatintori, Senaatintori, Helsinki",
+    "startAt": "2026-11-27T09:00:00Z",
+    "endAt": "2026-12-22T17:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agqnqh3hyi"
+  },
+  {
+    "id": "helsinki:agq46pbqma",
+    "version": "2026-11-13T07:23:47.818016Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Mediabox: Heli Valkama – Uutos/Ekstrakti",
+    "text": "Forum Boxin Mediaboxissa on esillä Heli Valkaman videoteos Uutos/Ekstrakti (2026).",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.92455,
+        60.161625
+      ]
+    },
+    "address": "Forum Box, Ruoholahdenranta 3 a, Helsinki",
+    "startAt": "2026-11-27T10:00:00Z",
+    "endAt": "2026-12-20T15:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agq46pbqma",
+    "authority": "Forum Box"
+  },
+  {
+    "id": "helsinki:agrddsaoae",
+    "version": "2026-12-01T13:25:24.357767Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Taidenäyttely: Hanna Vuorivirta - Uusi suhde mutaan (2021)",
+    "text": "Tämä croquis-maalaussarja syntyi keväällä 2021 reaktiona lähiluonnon nopealle ja tyrmistyttävälle muutokselle.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.95356,
+        60.18372
+      ]
+    },
+    "address": "Kallion kirjasto, Viides linja 11, Helsinki",
+    "startAt": "2026-11-30T22:00:00Z",
+    "endAt": "2026-12-30T22:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrddsaoae"
+  },
+  {
+    "id": "helsinki:agrdn3r6z4",
+    "version": "2026-12-02T13:25:13.092680Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Valon muisti – Maritta Neroninin reliefimaalauksia",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.076054,
+        60.260307
+      ]
+    },
+    "address": "Jakomäen kirjasto, Jakomäenpolku 3, Helsinki",
+    "startAt": "2026-12-01T07:00:00Z",
+    "endAt": "2026-12-31T18:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrdn3r6z4"
+  },
+  {
+    "id": "helsinki:agrcywyjbe",
+    "version": "2026-11-30T12:30:07.194206Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Taidenäyttely: Kukkien kertomaa",
+    "text": "Joulukuun näyttelyssä esillä Sirpa Uusiheimalan kukka-aiheisia sekatekniikkatöitä.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.94135,
+        60.249065
+      ]
+    },
+    "address": "Paloheinän kirjasto, Paloheinäntie 22, Helsinki",
+    "startAt": "2026-12-01T11:00:00Z",
+    "endAt": "2026-12-31T11:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrcywyjbe"
+  },
+  {
+    "id": "helsinki:agrbpzkpiy",
+    "version": "2026-11-27T07:40:55.555131Z",
+    "kind": "event",
+    "category": "kids",
+    "title": "Ysäricorner",
+    "text": "Keväällä 2025 muutaman viikon ihastuttanut erittäin hyvä ellei täydellinen Ysäricorner tekee paluun Museo Leikin Pop Up -tilaan.\n15€",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.796572,
+        60.178833
+      ]
+    },
+    "address": "Museo Leikki, Ahertajantie 3, Espoo",
+    "startAt": "2026-12-02T14:00:00Z",
+    "endAt": "2027-04-11T14:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrbpzkpiy",
+    "authority": "Museo Leikki"
+  },
+  {
+    "id": "helsinki:agrdn3utwa",
+    "version": "2026-12-09T11:28:46.673442Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "4 yksityisnäyttelyä",
+    "text": "Neljä yksityisnäyttelyä Galleria Huudossa.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.902737,
+        60.162575
+      ]
+    },
+    "address": "Galleria Huuto, Itämerentalo, Tallberginkatu 2 A, Helsinki",
+    "startAt": "2026-12-04T10:00:00Z",
+    "endAt": "2027-01-03T16:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrdn3utwa",
+    "authority": "Galleria Huuto"
+  },
+  {
+    "id": "helsinki:agrapeuqei",
+    "version": "2026-11-23T08:42:55.405700Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Mörkrets anatomier – Konstnärlig forskning mellan vetande och utforskande",
+    "text": "Utställningen Mörkrets anatomier presenterar konstnärlig forskning vid Aalto-universitetet.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.938158,
+        60.17397
+      ]
+    },
+    "address": "Keskustakirjasto Oodi, Töölönlahdenkatu 4, Helsinki",
+    "startAt": "2026-12-08T06:00:00Z",
+    "endAt": "2027-01-03T14:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrapeuqei",
+    "authority": "Aalto universitet"
+  },
+  {
+    "id": "kulke:70074",
+    "version": "2026-12-08T14:20:28.564107Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Petra Kallio ja Taru Salonen: Spero – Toivon",
+    "text": "Näyttelyn avajaiset ke 16.12. klo 17 alkaen, tervetuloa!",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.01497,
+        60.250507
+      ]
+    },
+    "address": "Malmitalo, Ala-Malmin tori 1, Helsinki",
+    "startAt": "2026-12-16T22:00:00Z",
+    "endAt": "2027-01-16T21:59:59Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/kulke:70074"
+  },
+  {
+    "id": "helsinki:agq2yyy6jy",
+    "version": "2026-11-06T06:25:17.740901Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Mari Paikkari: Before Us",
+    "text": "Monipuolisia keramiikkateoksia esittelevä yksityisnäyttely tarkastelee taiteen ja muotoilun suhdetta historiaan ja sukupolvelta toiselle siirtyvään osaamiseen.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.953547,
+        60.172073
+      ]
+    },
+    "address": "Galleria GAo ShAn, Snellmaninkatu 15, Helsinki",
+    "startAt": "2026-12-18T10:00:00Z",
+    "endAt": "2026-12-18T16:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agq2yyy6jy",
+    "authority": "Galleria GAo ShAn"
+  },
+  {
+    "id": "helsinki:agp76j3ndm",
+    "version": "2026-08-14T07:23:21.767272Z",
+    "kind": "event",
+    "category": "other",
+    "title": "Arabiankielisten ryhmä",
+    "text": "arabiankielinen ryhmä -Kaunista aikaa eläkeläisille ja työttömille",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.06405,
+        60.22481
+      ]
+    },
+    "address": "Myllypuron seniorikeskus/Palvelukeskus, Myllymatkantie 4, Helsinki",
+    "startAt": "2026-12-18T13:00:00Z",
+    "endAt": "2026-12-18T15:30:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agp76j3ndm"
+  },
+  {
+    "id": "helsinki:agrfxeskwq",
+    "version": "2026-12-10T07:24:47.649305Z",
+    "kind": "event",
+    "category": "exhibition",
+    "title": "Satu Söderholm: Purkutalkoot",
+    "text": "Näyttelyssä on esillä Satu Söderholmin teoksia, jotka on rakennettu arkisista, kierrätetyistä ja löydetyistä materiaaleista arte poveran hengessä.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.803263,
+        60.177185
+      ]
+    },
+    "address": "Art Space Mari, Kulttuuriaukio, Espoo",
+    "startAt": "2026-12-18T15:00:00Z",
+    "endAt": "2027-01-17T16:00:00Z",
+    "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrfxeskwq",
+    "authority": "Art Space Mari"
+  }
+]

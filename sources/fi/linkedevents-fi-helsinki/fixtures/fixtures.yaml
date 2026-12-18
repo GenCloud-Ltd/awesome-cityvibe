@@ -1,0 +1,6 @@
+now: "2026-12-18T17:00:00+02:00"
+responses:
+  # Pages 1 and 2 of the 6 the API returned on 2026-12-18 (531 events), 30 events kept on each, only
+  # the fields the source reads; page 2's `meta.next` set to null so the run ends there.
+  https://api.hel.fi/linkedevents/v1/event/?start=now&end=2026-12-25&super_event_type=none&include=location&page_size=100&sort=start_time: 20261218_event_p1.json
+  https://api.hel.fi/linkedevents/v1/event/?end=2026-12-25&include=location&page=2&page_size=100&sort=start_time&start=now&super_event_type=none: 20261218_event_p2.json

@@ -1,0 +1,70 @@
+# Tourism activities in the province of Barcelona, from the Diputació de Barcelona open data API.
+id: diba-es-activities
+version: 1.0.0
+name:
+  en: Activities in the province of Barcelona (Diputació de Barcelona)
+  ca: Agenda d'activitats de la província de Barcelona (Diputació de Barcelona)
+  es: Agenda de actividades de la provincia de Barcelona (Diputació de Barcelona)
+  bg: Събития в провинция Барселона (Diputació de Barcelona)
+description:
+  en: >-
+    Concerts, shows, fairs, popular festivals, food and wine, sport and family activities in the
+    province of Barcelona, from the tourism agenda the Diputació de Barcelona publishes as open data.
+    Only activities that are not over; standing offers that run for months are left out.
+  ca: >-
+    Concerts, espectacles, fires, festes populars, gastronomia, esport i activitats en família a la
+    província de Barcelona, de l'agenda turística que la Diputació de Barcelona publica en dades obertes.
+  es: >-
+    Conciertos, espectáculos, ferias, fiestas populares, gastronomía, deporte y actividades en familia
+    en la provincia de Barcelona, de la agenda turística que la Diputació de Barcelona publica en datos abiertos.
+  bg: >-
+    Концерти, представления, панаири, празници, храна и вино, спорт и семейни занимания в провинция
+    Барселона от туристическата програма, която Diputació de Barcelona публикува като отворени данни.
+region: es-barcelona
+maintainer: GenCloud-Ltd
+official: true
+timeZone: Europe/Madrid
+homepage: https://dadesobertes.diba.cat/datasets/turisme-agenda-dactivitats
+licence:
+  name: CC-BY-4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  attribution: Diputació de Barcelona – Turisme, agenda d'activitats (CC BY 4.0)
+  publicApi: false
+hosts: [do.diba.cat]
+# Updated once a day; the API caches answers for 12 h, robots.txt asks for 10 s between requests.
+schedule: { everyMinutes: 360 }
+produces: { kind: event, categories: [concert, festival, food, sport, theatre, exhibition, kids, other] }
+adapter: json
+config:
+  kind: event
+  lang: ca
+  # The API filters server-side: activities whose last day is today or later (one page, up to 1000).
+  feeds:
+    - url: https://do.diba.cat/api/dataset/actesturisme_ca/camp-data_fi-greaterequal/date:now/format/json
+      category: other
+  items: elements
+  # Visits and offers valid for years are not events on a map.
+  maxDays: 92
+  link: https://www.barcelonaesmoltmes.cat/
+  properties:
+    id: acte_id
+    title: titol
+    text: descripcio
+    # Dates only: 00:00:00 to 23:59:59, local time.
+    startAt: data_inici
+    endAt: data_fi
+    latlng: grup_adreca.localitzacio
+    address: [grup_adreca.adreca_nom, grup_adreca.adreca]
+    url: acte_url
+    authority: acte_organitzadors
+  categories:
+    - { path: 'categoria.*', values: [concert], category: concert }
+    - { path: 'categoria.*', values: [espectacle], category: theatre }
+    - { path: 'categoria.*', values: [esport, nautic, cicloturisme, senderisme], category: sport }
+    - { path: 'categoria.*', values: [fires, festes_populars, festa_popular, festes_destiu, carnaval, pessebres_vivents], category: festival }
+    - { path: 'categoria.*', values: [gastronomia, gastronomia_i_enoturisme, enoturisme, foodie, verema], category: food }
+    - { path: 'categoria.*', values: [museus_i_monuments, artes, modernisme], category: exhibition }
+    - { path: 'categoria.*', values: [infantil, en_familia, familiar], category: kids }
+  skip:
+    # The publisher's own "do not show" flag.
+    - { path: 'categoria.*', values: [000no_mostrar] }

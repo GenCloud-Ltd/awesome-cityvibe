@@ -1,0 +1,77 @@
+# Events in Espoo from the City of Espoo's Linked Events API.
+id: linkedevents-fi-espoo
+version: 1.0.0
+name:
+  en: Events in Espoo (City of Espoo, Linked Events)
+  fi: Tapahtumat Espoossa (Espoon kaupunki, Linked Events)
+  sv: Evenemang i Esbo (Esbo stad, Linked Events)
+  bg: Събития в Еспоо (град Еспоо, Linked Events)
+description:
+  en: >-
+    Concerts, theatre, exhibitions, sport, children's and other events in Espoo from the City of
+    Espoo's open event API (Linked Events). The next 7 days; each date of a recurring event is its
+    own pin.
+  fi: >-
+    Konsertit, teatteri, näyttelyt, liikunta, lasten ja muut tapahtumat Espoossa Espoon kaupungin
+    avoimesta tapahtumarajapinnasta (Linked Events). Seuraavat 7 päivää.
+  sv: >-
+    Konserter, teater, utställningar, idrott, barn- och andra evenemang i Esbo från Esbo stads öppna
+    evenemangsgränssnitt (Linked Events). De kommande 7 dagarna.
+  bg: >-
+    Концерти, театър, изложби, спорт, детски и други събития в Еспоо от отворения API за събития на
+    град Еспоо (Linked Events). Следващите 7 дни.
+region: fi-espoo
+maintainer: GenCloud-Ltd
+official: true
+timeZone: Europe/Helsinki
+homepage: https://api.espoo.fi/events/v1/
+licence:
+  name: CC-BY-4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  attribution: City of Espoo (Espoon kaupungin toimialat), Linked Events, CC BY 4.0
+  publicApi: false
+# The API's next-page links point to espooevents.prod.espoon-voltti.fi (the same service).
+hosts: [api.espoo.fi, espooevents.prod.espoon-voltti.fi]
+schedule: { everyMinutes: 60 }
+produces: { kind: event, categories: [concert, theatre, exhibition, sport, food, conference, kids, other] }
+adapter: json
+config:
+  kind: event
+  lang: fi
+  feeds:
+    - url: https://api.espoo.fi/events/v1/event/?start=now&end={yyyy-MM-dd+7}&super_event_type=none&include=location&page_size=100&sort=start_time
+      category: other
+  items: data
+  next: meta.next
+  maxPages: 15
+  html: true
+  # Permanent displays and season-long courses (e.g. 2001–2050) are not events on a map.
+  maxDays: 183
+  bbox: [19.0, 59.5, 31.6, 70.1]
+  properties:
+    id: id
+    version: last_modified_time
+    title: name.fi|name.en|name.sv
+    # The short description, then the price as the organiser wrote it ("10 €", "Vapaa pääsy" or a link).
+    text: [short_description.fi|short_description.en|short_description.sv, offers.0.price.fi|offers.0.price.en]
+    startAt: start_time
+    endAt: end_time
+    position: location.position
+    address: [location.name.fi|location.name.en, location.street_address.fi|location.street_address.en, location.address_locality.fi]
+    url: info_url.fi|info_url.en|info_url.sv
+    authority: provider.fi|provider.en|provider.sv
+  link: https://www.espoo.fi/fi/tapahtumat-espoossa
+  skip:
+    - { path: event_status, values: [EventCancelled, EventPostponed] }
+    - { path: deleted, values: ['true'] }
+    # "Espoo / Espoon kaupunki": the city's centre point, not a venue.
+    - { path: location.id, values: ['espooevents:espoo'] }
+  # YSO keywords (finto.fi/yso), the first rule that matches. `@id` is the keyword's API URL.
+  categories:
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p11185', 'yso:p27962', 'yso:p1808'], category: concert }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p2625', 'yso:p2315', 'yso:p1278', 'yso:p2850', 'yso:p5007'], category: theatre }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p5121', 'yso:p6889'], category: exhibition }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p965', 'yso:p916'], category: sport }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p3670'], category: food }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p15875'], category: conference }
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p4354', 'yso:p13050'], category: kids }

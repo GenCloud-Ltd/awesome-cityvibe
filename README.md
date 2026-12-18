@@ -18,10 +18,15 @@ Everything here is Apache-2.0. The CityVibe server itself is not part of this re
 | :--- | :--- | :--- | :---: | :--- |
 | [Road works and closures (АПИ)](sources/bg/api-bg-roadworks) – `api-bg-roadworks` | bg | incident / road_block | yes | active |
 | [Road works and traffic announcements (Fintraffic)](sources/fi/fintraffic-fi-roads) – `fintraffic-fi-roads` | fi | incident / road_block, accident, other | yes | active |
+| [Events in Helsinki and Vantaa (Linked Events)](sources/fi/linkedevents-fi-helsinki) – `linkedevents-fi-helsinki` | fi-helsinki | event | yes | active |
+| [Events in Espoo (Linked Events)](sources/fi/linkedevents-fi-espoo) – `linkedevents-fi-espoo` | fi-espoo | event | yes | active |
+| [Activities in the province of Barcelona (Diputació de Barcelona)](sources/es/diba-es-activities) – `diba-es-activities` | es-barcelona | event | yes | active |
+| [Events in Kawasaki (City of Kawasaki)](sources/jp/kawasaki-jp-events) – `kawasaki-jp-events` | jp-kawasaki | event | yes | active |
 
 Researched but not possible yet (the blocker and what would unblock it):
 [Romania – official road traffic information](research/ro-road-traffic.md),
-[Greece – official road traffic information](research/gr-road-traffic.md).
+[Greece – official road traffic information](research/gr-road-traffic.md),
+[event APIs – Taiwan, Seoul, publiq (Flanders), OpenAgenda, Amsterdam, Chile](research/event-apis.md).
 
 *Official* means the publisher is the authority itself; its records reach the map directly. Other
 sources go through a moderation queue first. The machine-readable list is

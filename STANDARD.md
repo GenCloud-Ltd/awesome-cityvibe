@@ -39,7 +39,7 @@ licence:
 hosts: [datasheet.api.bg]       # the only hosts the source may read (exact names)
 schedule: { everyMinutes: 15 }  # minimum 5
 produces: { kind: incident, categories: [road_block] }
-adapter: datex2                 # datex2 | geojson, or `plugin: plugin.js` (code plugin, phase 2) – exactly one
+adapter: datex2                 # datex2 | geojson | json, or `plugin: plugin.js` (code plugin, phase 2) – exactly one
 config: { … }                   # the adapter's settings
 ```
 
@@ -126,7 +126,7 @@ global `fetch`, never read files or the environment, and keep no state between r
 ```yaml
 config:
   feeds:                                  # read in order; all must succeed
-    - url: https://host/files/{yyyyMMdd}_roadworks_r01.xml   # {…} = date pattern (yyyy MM dd HH mm ss) in the time zone
+    - url: https://host/files/{yyyyMMdd}_roadworks_r01.xml   # {…} = date pattern (yyyy MM dd HH mm ss) in the time zone, {yyyyMMdd+7} = 7 days on
       category: road_block                # in produces.categories (or config.category for all)
       link: https://host/?c=r01           # optional item url (or config.link for all)
   fallbackDays: 1                         # 0–7: a dated URL that is 404/410 is tried for earlier days
@@ -186,6 +186,69 @@ Geometry: `Point`, `MultiPoint`, `LineString`, `MultiLineString` and a `Geometry
 points between, up to `maxPoints`, so the pin (the first position) is the start of the first line.
 Duplicates and 0,0 are dropped. Skipped: ended (`endAt` before now), not started (with
 `startedOnly`), skip rules, polygons and other geometry types, no coordinates, no id, no title.
+
+### `json` – a JSON API (list of records, with paging)
+
+Made for event APIs; works for any list of records with a place.
+
+```yaml
+config:
+  feeds:                                  # read in order; all pages of all feeds must succeed
+    - url: https://host/events?start=now&end={yyyy-MM-dd+7}   # date pattern, optional ±days
+      category: other
+  items: data                             # dot path to the list (omit: the answer is the list)
+  next: meta.next                         # paging by a next-page URL in the answer, or …
+  pageParam: page                         # … by a page-number query parameter
+  pageCount: total_pages                  #     (optional) the number of pages in the answer
+  maxPages: 10                            # 1–50 (default 10); more pages fail the run
+  sessions: date_list                     # optional: a list of dates/venues inside each record
+  properties:
+    id: id                                # required; or a list of paths joined with "|" (first required)
+    version: last_modified_time
+    title: name.fi|name.en                # required; "a|b" = the first path that has a value
+    text: [short_description.fi, offers.0.price.fi]   # path or list (lines)
+    startAt: start_time                   # or [date, time] – two fields joined with a space
+    endAt: end_time
+    position: location.position           # a GeoJSON Point or [lng, lat], or …
+    lat: place_lat                        # … lat + lng (numbers or numeric texts), or …
+    lng: place_lon
+    latlng: grup_adreca.localitzacio      # … one "lat,lng" text
+    address: [location.name.fi, location.street_address.fi]   # joined with ", "
+    url: info_url.fi                      # the record's own link (http/https)
+    authority: provider.fi
+  linkTemplate: https://host/events/{id}  # optional: the record's page when it has no own url
+  html: true                              # take markup out of title, text and address
+  bbox: [19.0, 59.5, 31.6, 70.1]          # optional: positions outside count as missing
+  defaultHours: 24                        # a record without an end is over this long after its start
+  withinDays: 60                          # optional: leave out records starting later
+  maxDays: 183                            # optional: leave out records lasting longer (standing offers)
+  categories:                             # as in geojson; split: "," cuts "a,b" label lists
+    - { path: 'keywords.*.@id', split: /, values: ['yso:p11185'], category: concert }
+  skip:
+    - { path: event_status, values: [EventCancelled] }
+  lang: fi
+  kind: event
+  link: https://host/                     # the last fallback link
+```
+
+Paths as in `geojson`, plus alternatives `a|b`. With `sessions`, paths starting with `session.`
+read the session, the others the record.
+
+Dates: ISO 8601, `2026/12/20 19:30`, `2026.12.20`, `20261220` and epoch seconds/milliseconds; a
+value without an offset is read in the source's time zone; a date alone is the start of that day,
+and as `endAt` its last second.
+
+Place: `position` / `lat`+`lng` / `latlng`; 0,0, out-of-range and out-of-`bbox` positions count as
+missing. A record without a position but with an `address` becomes an address-only item (the core
+geocodes it); with neither it is left out. Coordinates are never made up.
+
+One item per record. A record with `sessions` gives **one item per venue**: its next session that is
+not over (id `<record id>@<lng,lat>`), so a weekly class is one pin that moves on from date to date
+instead of dozens on the same spot. Duplicate ids are dropped (the first wins).
+
+Skipped: ended (`endAt`, or `defaultHours` after a start without an end, before now), too long
+(`maxDays`), too far ahead (`withinDays`), skip rules, no position or address, no id, no title.
+A failed page (HTTP error, not JSON, no list at `items`) fails the run.
 
 ## 6. Code plugins (phase 2)
 

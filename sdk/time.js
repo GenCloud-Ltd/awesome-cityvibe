@@ -143,23 +143,32 @@ function formatInZone(date, timeZone, pattern, dayOffset = 0) {
 
 const PLACEHOLDER_RE = /\{([^{}]*)\}/g;
 
-/** Placeholders in a URL template that are not date patterns. */
+/** A placeholder's pattern and its own day offset: `yyyy-MM-dd+60` → ['yyyy-MM-dd', 60]. */
+const OFFSET_RE = /([+-]\d{1,3})$/;
+function splitOffset(inner) {
+  const m = OFFSET_RE.exec(inner);
+  return m ? [inner.slice(0, -m[1].length), Number(m[1])] : [inner, 0];
+}
+
+/** Placeholders in a URL template that are not date patterns (an optional +N / -N days is fine). */
 function unknownPlaceholders(template) {
   const bad = [];
   for (const m of template.matchAll(PLACEHOLDER_RE)) {
-    if (!m[1] || m[1].replace(DATE_TOKENS, '').replace(/[-_.:T]/g, '') !== '') bad.push(m[0]);
+    const [pattern] = splitOffset(m[1]);
+    if (!pattern || pattern.replace(DATE_TOKENS, '').replace(/[-_.:T]/g, '') !== '') bad.push(m[0]);
   }
   return bad;
 }
 
 /**
  * Fills `{yyyyMMdd}`-style placeholders in a URL template with the date in `timeZone`.
- * `dayOffset` -1 gives yesterday's date.
+ * `dayOffset` -1 gives yesterday's date; a placeholder may add its own, `{yyyy-MM-dd+60}`.
  */
 function expandDateTemplate(template, date, timeZone, dayOffset = 0) {
-  return template.replace(PLACEHOLDER_RE, (_, pattern) =>
-    formatInZone(date, timeZone, pattern, dayOffset),
-  );
+  return template.replace(PLACEHOLDER_RE, (_, inner) => {
+    const [pattern, own] = splitOffset(inner);
+    return formatInZone(date, timeZone, pattern, dayOffset + own);
+  });
 }
 
 /** True when the template contains a date placeholder. */
