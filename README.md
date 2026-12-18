@@ -19,7 +19,8 @@ Everything here is Apache-2.0. The CityVibe server itself is not part of this re
 | [Road works and closures (АПИ)](sources/bg/api-bg-roadworks) – `api-bg-roadworks` | bg | incident / road_block | yes | active |
 
 Researched but not possible yet (the blocker and what would unblock it):
-[Romania – official road traffic information](research/ro-road-traffic.md).
+[Romania – official road traffic information](research/ro-road-traffic.md),
+[Greece – official road traffic information](research/gr-road-traffic.md).
 
 *Official* means the publisher is the authority itself; its records reach the map directly. Other
 sources go through a moderation queue first. The machine-readable list is
