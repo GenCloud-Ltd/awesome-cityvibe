@@ -40,3 +40,29 @@ test('api-bg-roadworks on its fixtures', async () => {
     assert.match(it.authority, /^ОПУ /);
   }
 });
+
+test('fintraffic-fi-roads on its fixtures', async () => {
+  const dir = path.join(ROOT, 'sources', 'fi', 'fintraffic-fi-roads');
+  const { items, calls } = await testing.runOnFixtures(dir);
+  assert.deepEqual(calls, [
+    'https://tie.digitraffic.fi/api/traffic-message/v2/roadworks',
+    'https://tie.digitraffic.fi/api/traffic-message/v2/traffic-announcements',
+  ]);
+  assert.equal(items.length, 78);
+  assert.equal(new Set(items.map((i) => i.id)).size, items.length);
+  const now = Date.parse('2026-12-18T13:10:00+02:00');
+  for (const it of items) {
+    assert.match(it.id, /^GUID\d+$/);
+    if (it.endAt) assert.ok(Date.parse(it.endAt) >= now, `${it.id} ended`);
+    if (it.startAt) assert.ok(Date.parse(it.startAt) <= now, `${it.id} not started`);
+    const pts = it.geometry.type === 'Point' ? [it.geometry.coordinates] : it.geometry.coordinates;
+    assert.ok(pts.length <= 25);
+    for (const [lng, lat] of pts) {
+      // Finland's bounding box
+      assert.ok(lng > 19 && lng < 31.6 && lat > 59.6 && lat < 70.2, `${it.id} outside Finland: ${lat},${lng}`);
+    }
+    assert.equal(it.url, 'https://liikennetilanne.fintraffic.fi/');
+    assert.ok(it.authority, `${it.id} has no sender`);
+  }
+  assert.ok(items.some((i) => i.category === 'accident'));
+});

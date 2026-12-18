@@ -39,7 +39,7 @@ licence:
 hosts: [datasheet.api.bg]       # the only hosts the source may read (exact names)
 schedule: { everyMinutes: 15 }  # minimum 5
 produces: { kind: incident, categories: [road_block] }
-adapter: datex2                 # or `plugin: plugin.js` (code plugin, phase 2) – exactly one
+adapter: datex2                 # datex2 | geojson, or `plugin: plugin.js` (code plugin, phase 2) – exactly one
 config: { … }                   # the adapter's settings
 ```
 
@@ -143,6 +143,49 @@ coordinate under `groupOfLocations` (`pointCoordinates`, `locationForDisplay`; s
 one `Point` are accepted) → `Point` or `MultiPoint`; `overallSeverity` highest/high → high,
 medium → medium, low/lowest → low. Skipped: ended, suspended, `informationStatus` test, no
 coordinates. Offsets like `+0200` are parsed.
+
+DATEX II feeds whose places are only AlertC location codes (no `latitude`/`longitude`) give no
+items: the adapter does not resolve location tables. Use the publisher's GeoJSON form instead when
+it has one (see `geojson`).
+
+### `geojson` – GeoJSON FeatureCollection
+
+```yaml
+config:
+  feeds:                                  # read in order; all must succeed
+    - url: https://host/api/roadworks     # {…} = date pattern, as in datex2
+      category: road_block                # in produces.categories (or config.category for all)
+      link: https://host/map              # optional item url (or config.link for all)
+  properties:                             # dot paths into feature.properties
+    id: situationId                       # required; falls back to feature.id
+    version: version
+    title: announcements.0.title          # required; a path or a list of paths (joined with a space)
+    text: [announcements.0.location.description, announcements.0.features.*]   # path or list (lines)
+    startAt: announcements.0.timeAndDuration.startTime
+    endAt: announcements.0.timeAndDuration.endTime
+    authority: announcements.0.sender
+    url: properties.link                  # optional own link of the record (http/https only)
+  categories:                             # optional; the first rule that matches sets the category
+    - { path: trafficAnnouncementType, values: [accident report], category: accident }
+  skip:                                   # optional; a feature matching any rule is left out
+    - { path: trafficAnnouncementType, values: [ended, retracted] }
+  startedOnly: true                       # optional; leave out records whose start is still ahead
+  maxPoints: 25                           # 1–100 (default 25) points kept of a line
+  lang: fi                                # the item's lang
+  kind: incident                          # optional, must equal produces.kind
+```
+
+Paths: `a.b`, `a.0.b` (array index), `a.*.b` (every element). A value that is an object becomes
+its scalar values joined (`{name: Speed limit, quantity: 50, unit: km/h}` → `Speed limit 50 km/h`);
+several values of one path are joined with `, `. Rules compare the text of each value at `path`
+with `values`.
+
+One item per feature: `id` from `properties.id` (de-duplicated across feeds, the first wins).
+Geometry: `Point`, `MultiPoint`, `LineString`, `MultiLineString` and a `GeometryCollection` of them
+→ `Point` or `MultiPoint` `[lng, lat]`; a line keeps its first and last point and evenly spaced
+points between, up to `maxPoints`, so the pin (the first position) is the start of the first line.
+Duplicates and 0,0 are dropped. Skipped: ended (`endAt` before now), not started (with
+`startedOnly`), skip rules, polygons and other geometry types, no coordinates, no id, no title.
 
 ## 6. Code plugins (phase 2)
 

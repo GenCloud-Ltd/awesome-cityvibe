@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generatedAt": "2026-12-17T13:31:47.393Z",
+  "generatedAt": "2026-12-18T12:13:05.284Z",
   "sources": [
     {
       "id": "api-bg-roadworks",
@@ -65,6 +65,110 @@
         ]
       },
       "path": "sources/bg/api-bg-roadworks"
+    },
+    {
+      "id": "fintraffic-fi-roads",
+      "version": "1.0.0",
+      "name": {
+        "en": "Road works and traffic announcements (Fintraffic)",
+        "fi": "Tietyöt ja liikennetiedotteet (Fintraffic)",
+        "bg": "Ремонти и пътни съобщения във Финландия (Fintraffic)"
+      },
+      "description": {
+        "en": "Road works, closed roads, accidents and other traffic announcements on Finland's roads, from Fintraffic's Road Traffic Management Centre through the open Digitraffic API. Only records that are in force now and have a mapped place on the road.",
+        "fi": "Tietyöt, suljetut tiet, onnettomuudet ja muut liikennetiedotteet Suomen teillä Fintrafficin Tieliikennekeskukselta avoimen Digitraffic-rajapinnan kautta.",
+        "bg": "Ремонти, затворени пътища, произшествия и други пътни съобщения във Финландия от центъра за управление на трафика на Fintraffic, през отворения API Digitraffic."
+      },
+      "region": "fi",
+      "maintainer": "GenCloud-Ltd",
+      "official": true,
+      "timeZone": "Europe/Helsinki",
+      "homepage": "https://www.digitraffic.fi/en/road-traffic/",
+      "licence": {
+        "name": "CC-BY-4.0",
+        "url": "https://www.digitraffic.fi/en/terms-of-service/",
+        "attribution": "Fintraffic / digitraffic.fi, CC BY 4.0",
+        "publicApi": false
+      },
+      "hosts": [
+        "tie.digitraffic.fi"
+      ],
+      "schedule": {
+        "everyMinutes": 10
+      },
+      "produces": {
+        "kind": "incident",
+        "categories": [
+          "road_block",
+          "accident",
+          "other"
+        ]
+      },
+      "adapter": "geojson",
+      "config": {
+        "kind": "incident",
+        "lang": "fi",
+        "startedOnly": true,
+        "maxPoints": 25,
+        "link": "https://liikennetilanne.fintraffic.fi/",
+        "feeds": [
+          {
+            "url": "https://tie.digitraffic.fi/api/traffic-message/v2/roadworks",
+            "category": "road_block"
+          },
+          {
+            "url": "https://tie.digitraffic.fi/api/traffic-message/v2/traffic-announcements",
+            "category": "other"
+          }
+        ],
+        "properties": {
+          "id": "situationId",
+          "version": "version",
+          "title": "announcements.0.title",
+          "text": [
+            "announcements.0.location.description",
+            "announcements.0.features.*"
+          ],
+          "startAt": "announcements.0.timeAndDuration.startTime",
+          "endAt": "announcements.0.timeAndDuration.endTime",
+          "authority": "announcements.0.sender"
+        },
+        "categories": [
+          {
+            "path": "trafficAnnouncementType",
+            "values": [
+              "preliminary accident report",
+              "accident report"
+            ],
+            "category": "accident"
+          },
+          {
+            "path": "announcements.0.features.*.name",
+            "values": [
+              "Onnettomuus"
+            ],
+            "category": "accident"
+          },
+          {
+            "path": "announcements.0.features.*.name",
+            "values": [
+              "Tie on suljettu liikenteeltä"
+            ],
+            "category": "road_block"
+          }
+        ],
+        "skip": [
+          {
+            "path": "trafficAnnouncementType",
+            "values": [
+              "ended",
+              "retracted",
+              "unconfirmed observation"
+            ]
+          }
+        ]
+      },
+      "path": "sources/fi/fintraffic-fi-roads"
     }
   ]
 }

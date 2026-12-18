@@ -1,0 +1,5436 @@
+[
+  {
+    "id": "GUID50475012",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 110, Salo. Tietyö.",
+    "text": "Tie 110 välillä Helsinki - Salo, Salo. Tarkempi paikka: Välillä Salo-Hämeentien liittymä - Myllymäen risteyssilta.\nNopeusrajoitus 50 km/h, Ajokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          23.121197,
+          60.394308
+        ],
+        [
+          23.119491,
+          60.394241
+        ],
+        [
+          23.116504,
+          60.393966
+        ],
+        [
+          23.112668,
+          60.393329
+        ],
+        [
+          23.111376,
+          60.393093
+        ],
+        [
+          23.110393,
+          60.39295
+        ],
+        [
+          23.109737,
+          60.392859
+        ],
+        [
+          23.130827,
+          60.393692
+        ],
+        [
+          23.128949,
+          60.393956
+        ],
+        [
+          23.128108,
+          60.394054
+        ],
+        [
+          23.127105,
+          60.394144
+        ],
+        [
+          23.125624,
+          60.394272
+        ],
+        [
+          23.124959,
+          60.394314
+        ],
+        [
+          23.123633,
+          60.394346
+        ],
+        [
+          23.121705,
+          60.394335
+        ],
+        [
+          23.121228,
+          60.394319
+        ],
+        [
+          23.130951,
+          60.393576
+        ],
+        [
+          23.129252,
+          60.393856
+        ],
+        [
+          23.128007,
+          60.394018
+        ],
+        [
+          23.127022,
+          60.3941
+        ],
+        [
+          23.125166,
+          60.394214
+        ],
+        [
+          23.124309,
+          60.394246
+        ],
+        [
+          23.122874,
+          60.394275
+        ],
+        [
+          23.121449,
+          60.394282
+        ],
+        [
+          23.121228,
+          60.394299
+        ]
+      ]
+    },
+    "startAt": "2026-12-18T11:00:00Z",
+    "endAt": "2026-12-18T13:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474999",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Veturitie, Helsinki. Tietyö.",
+    "text": "Veturitie, Helsinki. Tarkempi paikka: Pasilankadun eteläinen liittymä.\nToinen ajorata on suljettu liikenteeltä, Tapahtumapaikalla on käytössä kiertotie, Kiertotien kuvaus Pasilankatu - Firdonkatu",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.929898,
+        60.195201
+      ]
+    },
+    "startAt": "2026-12-16T22:00:00Z",
+    "endAt": "2027-01-04T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474973",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 2, Pori. Tietyö.",
+    "text": "Tie 2 välillä Pori - Mäntyluoto, Pori. Tarkempi paikka: Laanin liittymä. Laanin rampit.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        21.743266,
+        61.491533
+      ]
+    },
+    "startAt": "2026-12-17T22:00:00Z",
+    "endAt": "2026-12-23T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474969",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 55, Mäntsälä. Tietyö.",
+    "text": "Tie 55 välillä Porvoo - Mäntsälä, Mäntsälä. Tarkempi paikka: Paikasta Hänninmäentie 3,8 km, vaikutusalue 2,4 km, suuntaan Onkimaan tienhaara.\nLiikenne pysäytetään ajoittain",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          25.458407,
+          60.552632
+        ],
+        [
+          25.457547,
+          60.553385
+        ],
+        [
+          25.456351,
+          60.554334
+        ],
+        [
+          25.455364,
+          60.555025
+        ],
+        [
+          25.454025,
+          60.555885
+        ],
+        [
+          25.452445,
+          60.556898
+        ],
+        [
+          25.451548,
+          60.557554
+        ],
+        [
+          25.451024,
+          60.558012
+        ],
+        [
+          25.450528,
+          60.558514
+        ],
+        [
+          25.450059,
+          60.559084
+        ],
+        [
+          25.449603,
+          60.55972
+        ],
+        [
+          25.449149,
+          60.560402
+        ],
+        [
+          25.448796,
+          60.560925
+        ],
+        [
+          25.447965,
+          60.561897
+        ],
+        [
+          25.446804,
+          60.562867
+        ],
+        [
+          25.445367,
+          60.563759
+        ],
+        [
+          25.444582,
+          60.564179
+        ],
+        [
+          25.443051,
+          60.564984
+        ],
+        [
+          25.442073,
+          60.565547
+        ],
+        [
+          25.441396,
+          60.565983
+        ],
+        [
+          25.440141,
+          60.566895
+        ],
+        [
+          25.438851,
+          60.568052
+        ],
+        [
+          25.437971,
+          60.569024
+        ],
+        [
+          25.437095,
+          60.570221
+        ],
+        [
+          25.436181,
+          60.571379
+        ]
+      ]
+    },
+    "startAt": "2026-12-18T08:00:00Z",
+    "endAt": "2026-12-18T13:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474942",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 11479, eli Rusutjärventie, Tuusula. Tietyö.",
+    "text": "Tie 11479, eli Rusutjärventie, Tuusula. Tarkempi paikka: Paikasta Tuusula 3,6 km, suuntaan Vetikko.\nAjokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.954955,
+        60.43322
+      ]
+    },
+    "startAt": "2026-12-15T22:00:00Z",
+    "endAt": "2026-12-23T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474852",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 3171, Hollola. Tietyö.",
+    "text": "Tie 3171 välillä Koski - Putula, Hollola. Tarkempi paikka: Paikasta Torpantie, suuntaan Palomaantie.\nAjokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.156955,
+        61.022176
+      ]
+    },
+    "startAt": "2026-12-14T22:00:00Z",
+    "endAt": "2026-12-18T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474564",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 4, Toivakka. Tietyö.",
+    "text": "Tie 4 välillä Lahti - Jyväskylä, Toivakka. Tarkempi paikka: Paikasta Rutaranta 9,2 km, suuntaan Viisarimäki.\nAjokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        26.051818,
+        62.052167
+      ]
+    },
+    "startAt": "2026-12-08T22:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474558",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 9, Jämsä. Tietyö.",
+    "text": "Tie 9 välillä Tampere - Jyväskylä, Jämsä. Tarkempi paikka: Paikasta Valkeejärvi 2,2 km, suuntaan Eväjärven liittymä.\nNopeusrajoitus 60 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.876628,
+        61.767191
+      ]
+    },
+    "startAt": "2026-12-12T22:00:00Z",
+    "endAt": "2026-12-23T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474521",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 13739, eli Pyhällöntie, Lempäälä. Tietyö.",
+    "text": "Tie 13739, eli Pyhällöntie, Lempäälä. Tarkempi paikka: Paikasta Rikala 1,6 km, vaikutusalue 900 m, suuntaan kunnanraja Lempäälä-Akaa.\nAjokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          23.766544,
+          61.259681
+        ],
+        [
+          23.766889,
+          61.259562
+        ],
+        [
+          23.767482,
+          61.259434
+        ],
+        [
+          23.768184,
+          61.259341
+        ],
+        [
+          23.768779,
+          61.259325
+        ],
+        [
+          23.769494,
+          61.259309
+        ],
+        [
+          23.769969,
+          61.259251
+        ],
+        [
+          23.770196,
+          61.259197
+        ],
+        [
+          23.770531,
+          61.259038
+        ],
+        [
+          23.771076,
+          61.258703
+        ],
+        [
+          23.771873,
+          61.258294
+        ],
+        [
+          23.772828,
+          61.257917
+        ],
+        [
+          23.773157,
+          61.257793
+        ],
+        [
+          23.773306,
+          61.257703
+        ],
+        [
+          23.773662,
+          61.25742
+        ],
+        [
+          23.773971,
+          61.257229
+        ],
+        [
+          23.774632,
+          61.256936
+        ],
+        [
+          23.775219,
+          61.256626
+        ],
+        [
+          23.775407,
+          61.256494
+        ],
+        [
+          23.775812,
+          61.256071
+        ],
+        [
+          23.776235,
+          61.255528
+        ],
+        [
+          23.776411,
+          61.25537
+        ],
+        [
+          23.776711,
+          61.255215
+        ],
+        [
+          23.777476,
+          61.254923
+        ],
+        [
+          23.778174,
+          61.254649
+        ]
+      ]
+    },
+    "startAt": "2026-12-10T22:00:00Z",
+    "endAt": "2027-01-29T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474411",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 1, eli Turunväylä, Espoo. Tietyö.",
+    "text": "Tie 1, eli Turunväylä, Espoo. Tarkempi paikka: Kehä III:n liittymä.\nAjokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.646614,
+        60.219839
+      ]
+    },
+    "startAt": "2026-12-03T22:00:00Z",
+    "endAt": "2026-12-23T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474325",
+    "version": "5",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 8, Maalahti. Tietyö.",
+    "text": "Tie 8 välillä Pori - Vaasa, Maalahti. Tarkempi paikka: Paikasta Pörtom 8,5 km, suuntaan Kolnebacken.\nNopeusrajoitus 50 km/h, Liikenne ohjataan vuorotellen tapahtumapaikan ohi",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        21.666638,
+        62.784716
+      ]
+    },
+    "startAt": "2026-12-01T22:00:00Z",
+    "endAt": "2027-01-29T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474270",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 813, Raahe. Tietyö.",
+    "text": "Tie 813 välillä Pattijoki - Liminka, Raahe. Tarkempi paikka: Paikasta Olkijoki 1,9 km, vaikutusalue 2,3 km, suuntaan Kotiranta.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.606952,
+          64.710555
+        ],
+        [
+          24.605325,
+          64.709239
+        ],
+        [
+          24.604115,
+          64.70857
+        ],
+        [
+          24.602271,
+          64.707886
+        ],
+        [
+          24.600972,
+          64.707556
+        ],
+        [
+          24.59943,
+          64.707252
+        ],
+        [
+          24.598179,
+          64.706865
+        ],
+        [
+          24.597181,
+          64.70636
+        ],
+        [
+          24.596527,
+          64.705782
+        ],
+        [
+          24.596207,
+          64.705188
+        ],
+        [
+          24.596059,
+          64.704551
+        ],
+        [
+          24.595667,
+          64.703952
+        ],
+        [
+          24.594914,
+          64.703313
+        ],
+        [
+          24.593636,
+          64.702437
+        ],
+        [
+          24.592446,
+          64.701785
+        ],
+        [
+          24.590907,
+          64.701081
+        ],
+        [
+          24.590191,
+          64.7006
+        ],
+        [
+          24.589569,
+          64.70017
+        ],
+        [
+          24.588617,
+          64.699673
+        ],
+        [
+          24.587179,
+          64.699142
+        ],
+        [
+          24.58572,
+          64.698652
+        ],
+        [
+          24.584562,
+          64.698206
+        ],
+        [
+          24.582724,
+          64.697224
+        ],
+        [
+          24.580047,
+          64.695762
+        ],
+        [
+          24.578306,
+          64.694806
+        ]
+      ]
+    },
+    "startAt": "2026-12-02T22:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474173",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 19745, eli Perunkajärventie, Rovaniemi. Tietyö.",
+    "text": "Tie 19745, eli Perunkajärventie, Rovaniemi. Tarkempi paikka: Paikasta Perunkajärven tienhaara, vaikutusalue 400 m, suuntaan Mustikkamaa.\nAjokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          26.046602,
+          66.589852
+        ],
+        [
+          26.046487,
+          66.58993
+        ],
+        [
+          26.046318,
+          66.590058
+        ],
+        [
+          26.046257,
+          66.590126
+        ],
+        [
+          26.04624,
+          66.590145
+        ],
+        [
+          26.046124,
+          66.590295
+        ],
+        [
+          26.046002,
+          66.590479
+        ],
+        [
+          26.045912,
+          66.590705
+        ],
+        [
+          26.045702,
+          66.591109
+        ],
+        [
+          26.045577,
+          66.591309
+        ],
+        [
+          26.045487,
+          66.591454
+        ],
+        [
+          26.045413,
+          66.591567
+        ],
+        [
+          26.045359,
+          66.591654
+        ],
+        [
+          26.04533,
+          66.591688
+        ],
+        [
+          26.045268,
+          66.591739
+        ],
+        [
+          26.045171,
+          66.591799
+        ],
+        [
+          26.04498,
+          66.591918
+        ],
+        [
+          26.044945,
+          66.591937
+        ],
+        [
+          26.04468,
+          66.592059
+        ],
+        [
+          26.044416,
+          66.592175
+        ],
+        [
+          26.044357,
+          66.592198
+        ],
+        [
+          26.044047,
+          66.592302
+        ],
+        [
+          26.043598,
+          66.59243
+        ],
+        [
+          26.04315,
+          66.592547
+        ],
+        [
+          26.042823,
+          66.592625
+        ]
+      ]
+    },
+    "startAt": "2026-11-26T22:00:00Z",
+    "endAt": "2027-06-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474144",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 9267, eli Taivalkoskentie, Keminmaa. Tietyö.",
+    "text": "Tie 9267, eli Taivalkoskentie, Keminmaa. Tarkempi paikka: Paikasta Taivalkoski, vaikutusalue 300 m, suuntaan Länsikoski.\nNopeusrajoitus 30 km/h, Ajokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.715724,
+          65.930629
+        ],
+        [
+          24.71534,
+          65.930714
+        ],
+        [
+          24.713653,
+          65.931108
+        ],
+        [
+          24.713627,
+          65.931115
+        ],
+        [
+          24.713213,
+          65.931217
+        ],
+        [
+          24.71319,
+          65.931223
+        ],
+        [
+          24.712817,
+          65.931317
+        ],
+        [
+          24.710967,
+          65.931847
+        ],
+        [
+          24.710626,
+          65.931945
+        ]
+      ]
+    },
+    "startAt": "2026-11-30T22:00:00Z",
+    "endAt": "2026-12-18T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474091",
+    "version": "5",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 18781, eli Haukijärvi, Pudasjärvi. Tietyö.",
+    "text": "Tie 18781, eli Haukijärvi, Pudasjärvi. Tarkempi paikka: Paikasta Puhos 3,4 km, suuntaan kääntöpaikka.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        27.829312,
+        65.299014
+      ]
+    },
+    "startAt": "2026-11-29T22:00:00Z",
+    "endAt": "2026-12-18T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474081",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 9, Liperi. Tietyö.",
+    "text": "Tie 9 välillä Kuopio - Joensuu, Liperi. Tarkempi paikka: Paikasta Ahonkylä, rautatien ylikulkusilta 400 m, vaikutusalue 2,1 km, suuntaan Lappala.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          29.156854,
+          62.659546
+        ],
+        [
+          29.15644,
+          62.65976
+        ],
+        [
+          29.18291,
+          62.646463
+        ],
+        [
+          29.181565,
+          62.646743
+        ],
+        [
+          29.181093,
+          62.646843
+        ],
+        [
+          29.180514,
+          62.64696
+        ],
+        [
+          29.176879,
+          62.647724
+        ],
+        [
+          29.174768,
+          62.648262
+        ],
+        [
+          29.173117,
+          62.648822
+        ],
+        [
+          29.171837,
+          62.649344
+        ],
+        [
+          29.170837,
+          62.649821
+        ],
+        [
+          29.168857,
+          62.651016
+        ],
+        [
+          29.16796,
+          62.651746
+        ],
+        [
+          29.167425,
+          62.652232
+        ],
+        [
+          29.166721,
+          62.652898
+        ],
+        [
+          29.166287,
+          62.653289
+        ],
+        [
+          29.165538,
+          62.653959
+        ],
+        [
+          29.164509,
+          62.654779
+        ],
+        [
+          29.163567,
+          62.655501
+        ],
+        [
+          29.162962,
+          62.655922
+        ],
+        [
+          29.162308,
+          62.656375
+        ],
+        [
+          29.16171,
+          62.656772
+        ],
+        [
+          29.160002,
+          62.657851
+        ],
+        [
+          29.159103,
+          62.658369
+        ],
+        [
+          29.156871,
+          62.659538
+        ]
+      ]
+    },
+    "startAt": "2026-11-24T22:00:00Z",
+    "endAt": "2026-12-24T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50473823",
+    "version": "11",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 45, eli Tuusulanväylä, Vantaa. Tietyö.",
+    "text": "Tie 45, eli Tuusulanväylä, Vantaa. Tarkempi paikka: Paikasta Kehä III:n liittymä 500 m, vaikutusalue 500 m, suuntaan Ilmakehän liittymä.\nNopeusrajoitus 50 km/h, Ajokaistoja suljettu liikenteeltä, Tapahtumapaikalla on käytössä kiertotie, Nopeusrajoitus 50 km/h, Ajokaistoja suljettu liikenteeltä, Tapahtumapaikalla on käytössä kiertotie",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.982589,
+          60.292171
+        ],
+        [
+          24.98289,
+          60.292724
+        ],
+        [
+          24.983328,
+          60.293499
+        ],
+        [
+          24.983873,
+          60.294287
+        ],
+        [
+          24.983995,
+          60.294463
+        ],
+        [
+          24.984166,
+          60.294711
+        ],
+        [
+          24.984174,
+          60.294721
+        ],
+        [
+          24.984528,
+          60.295153
+        ],
+        [
+          24.984539,
+          60.295166
+        ],
+        [
+          24.985118,
+          60.295842
+        ],
+        [
+          24.985431,
+          60.296179
+        ],
+        [
+          24.982478,
+          60.292527
+        ],
+        [
+          24.982646,
+          60.292834
+        ],
+        [
+          24.982759,
+          60.293042
+        ],
+        [
+          24.983077,
+          60.293627
+        ],
+        [
+          24.983078,
+          60.29363
+        ],
+        [
+          24.98343,
+          60.294183
+        ],
+        [
+          24.983647,
+          60.294488
+        ],
+        [
+          24.983672,
+          60.294523
+        ],
+        [
+          24.983753,
+          60.294633
+        ],
+        [
+          24.98402,
+          60.294998
+        ],
+        [
+          24.98403,
+          60.295011
+        ],
+        [
+          24.984429,
+          60.295505
+        ],
+        [
+          24.984862,
+          60.295979
+        ],
+        [
+          24.98512,
+          60.296241
+        ]
+      ]
+    },
+    "startAt": "2026-11-29T22:00:00Z",
+    "endAt": "2028-09-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50473752",
+    "version": "4",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 5, Kuopio. Tietyö.",
+    "text": "Tie 5 välillä Kuopio - Iisalmi, Kuopio. Tarkempi paikka: Paikasta Kallan sillat 1,2 km, suuntaan Sorsasalon liittymä.\nAjokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        27.687726,
+        62.956024
+      ]
+    },
+    "startAt": "2026-11-19T22:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50473499",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 58, Keuruu. Tietyö.",
+    "text": "Tie 58 välillä Keuruu - Lestijärvi, Keuruu. Tarkempi paikka: Paikasta Könttäri 1,1 km, vaikutusalue 1,2 km, suuntaan Lihjamo.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.713218,
+          62.29558
+        ],
+        [
+          24.713748,
+          62.296006
+        ],
+        [
+          24.71415,
+          62.296336
+        ],
+        [
+          24.714801,
+          62.296844
+        ],
+        [
+          24.715539,
+          62.297413
+        ],
+        [
+          24.716145,
+          62.29793
+        ],
+        [
+          24.716496,
+          62.298217
+        ],
+        [
+          24.716792,
+          62.298445
+        ],
+        [
+          24.716995,
+          62.298603
+        ],
+        [
+          24.718387,
+          62.2997
+        ],
+        [
+          24.718397,
+          62.299708
+        ],
+        [
+          24.718954,
+          62.300172
+        ],
+        [
+          24.719544,
+          62.300652
+        ],
+        [
+          24.720252,
+          62.301204
+        ],
+        [
+          24.720603,
+          62.301501
+        ],
+        [
+          24.720897,
+          62.301728
+        ],
+        [
+          24.721162,
+          62.301947
+        ],
+        [
+          24.721448,
+          62.302198
+        ],
+        [
+          24.72176,
+          62.302467
+        ],
+        [
+          24.722262,
+          62.302877
+        ],
+        [
+          24.723291,
+          62.303705
+        ],
+        [
+          24.723654,
+          62.303986
+        ],
+        [
+          24.723995,
+          62.304247
+        ],
+        [
+          24.724566,
+          62.30471
+        ],
+        [
+          24.724765,
+          62.304879
+        ]
+      ]
+    },
+    "startAt": "2026-11-11T22:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50473276",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 18081, Kannus. Tietyö.",
+    "text": "Tie 18081 välillä Kannus - Riutta, Kannus. Tarkempi paikka: Paikasta Annala 10,2 km, suuntaan Lepistö.\nNopeusrajoitus 50 km/h, Liikenne pysäytetään ajoittain",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.104157,
+        63.870506
+      ]
+    },
+    "startAt": "2026-11-08T22:00:00Z",
+    "endAt": "2027-02-25T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50473275",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 775, Kannus. Tietyö.",
+    "text": "Tie 775 välillä Himanka - Viitasaari, Kannus. Tarkempi paikka: Paikasta Parsiala 9,2 km, suuntaan Riutta.\nAjoneuvon suurin sallittu korkeus 8 m, Ajoneuvon suurin sallittu leveys 10 m, Nopeusrajoitus 50 km/h, Liikenne pysäytetään ajoittain",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        24.089089,
+        63.863198
+      ]
+    },
+    "startAt": "2026-11-10T22:00:00Z",
+    "endAt": "2027-02-25T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50473125",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 371, Kouvola. Tietyö.",
+    "text": "Tie 371 välillä Hamina - Keltakangas, Kouvola. Tarkempi paikka: Paikasta Liikkala 3,2 km, vaikutusalue 100 m, suuntaan Alaportti.\nNopeusrajoitus 50 km/h, Liikenne pysäytetään ajoittain, Ajokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          26.978742,
+          60.731701
+        ],
+        [
+          26.978626,
+          60.731751
+        ],
+        [
+          26.978612,
+          60.731758
+        ],
+        [
+          26.978586,
+          60.731771
+        ],
+        [
+          26.978435,
+          60.731849
+        ],
+        [
+          26.978425,
+          60.731855
+        ],
+        [
+          26.978183,
+          60.73199
+        ],
+        [
+          26.978169,
+          60.731998
+        ],
+        [
+          26.978145,
+          60.732011
+        ],
+        [
+          26.977991,
+          60.732088
+        ],
+        [
+          26.977962,
+          60.732101
+        ],
+        [
+          26.977769,
+          60.732184
+        ],
+        [
+          26.977763,
+          60.732186
+        ],
+        [
+          26.977596,
+          60.732256
+        ]
+      ]
+    },
+    "startAt": "2026-11-08T22:00:00Z",
+    "endAt": "2026-12-18T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50472816",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 15684, Joensuu. Tietyö.",
+    "text": "Tie 15684 välillä Lotokka - Kostamo, Joensuu. Tarkempi paikka: Paikasta Ohvanan tienhaara, vaikutusalue 100 m, suuntaan kunnanraja Joensuu-Tohmajärvi.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          29.960187,
+          62.400378
+        ],
+        [
+          29.960196,
+          62.400262
+        ],
+        [
+          29.960196,
+          62.400258
+        ],
+        [
+          29.960206,
+          62.400169
+        ],
+        [
+          29.960206,
+          62.400151
+        ],
+        [
+          29.960206,
+          62.400134
+        ],
+        [
+          29.960203,
+          62.400098
+        ],
+        [
+          29.960193,
+          62.400044
+        ],
+        [
+          29.960191,
+          62.400036
+        ],
+        [
+          29.960167,
+          62.399945
+        ],
+        [
+          29.960141,
+          62.399856
+        ],
+        [
+          29.960137,
+          62.399841
+        ],
+        [
+          29.960118,
+          62.399788
+        ]
+      ]
+    },
+    "startAt": "2026-11-01T22:00:00Z",
+    "endAt": "2027-10-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50472767",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 15, Kotka. Tietyö.",
+    "text": "Tie 15 välillä Kotka - Kouvola, Kotka. Tarkempi paikka: Paikasta Paimenportti 2,7 km, suuntaan Kyminlinnan liittymä. Korelan risteyssilta.\nAjoneuvon suurin sallittu korkeus 4.4 m, Nopeusrajoitus 30 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        26.899366,
+        60.495274
+      ]
+    },
+    "startAt": "2026-11-08T22:00:00Z",
+    "endAt": "2027-05-31T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50472673",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 12519, Laitila. Tietyö.",
+    "text": "Tie 12519 välillä Karjalan kirkonkylä - Laitila, Laitila. Tarkempi paikka: Paikasta Kusnintie 3,2 km, suuntaan Sytkorpi.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        21.77418,
+        60.886213
+      ]
+    },
+    "startAt": "2026-10-25T22:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50472591",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 5761, Kuopio. Tietyö.",
+    "text": "Tie 5761 välillä Pajulahti - Haapaharju, Kuopio. Tarkempi paikka: Paikasta Pajulahti 800 m, vaikutusalue 200 m, suuntaan Sänkimäki.",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          27.859191,
+          63.148448
+        ],
+        [
+          27.85941,
+          63.148625
+        ],
+        [
+          27.859627,
+          63.148817
+        ],
+        [
+          27.85966,
+          63.148849
+        ],
+        [
+          27.859668,
+          63.148857
+        ],
+        [
+          27.859861,
+          63.149073
+        ],
+        [
+          27.859875,
+          63.14909
+        ],
+        [
+          27.86005,
+          63.149309
+        ],
+        [
+          27.860059,
+          63.14932
+        ],
+        [
+          27.860074,
+          63.149341
+        ],
+        [
+          27.860081,
+          63.14935
+        ],
+        [
+          27.86022,
+          63.149556
+        ],
+        [
+          27.860228,
+          63.149571
+        ],
+        [
+          27.860356,
+          63.149815
+        ],
+        [
+          27.86036,
+          63.149823
+        ],
+        [
+          27.860444,
+          63.149998
+        ],
+        [
+          27.86049,
+          63.150122
+        ],
+        [
+          27.860494,
+          63.150134
+        ]
+      ]
+    },
+    "startAt": "2026-10-26T22:00:00Z",
+    "endAt": "2027-03-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50472206",
+    "version": "9",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 50, eli Kehä III, Vantaa. Tietyö.",
+    "text": "Tie 50, eli Kehä III, Vantaa. Tarkempi paikka: Paikasta Lahdentien liittymä 500 m, vaikutusalue 300 m, suuntaan Porvoonväylän liittymä.\nAjokaista suljettu liikenteeltä, Ajokaista suljettu liikenteeltä, Nopeusrajoitus 50 km/h, Ajokaistoja suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          25.100143,
+          60.269841
+        ],
+        [
+          25.100478,
+          60.269636
+        ],
+        [
+          25.100484,
+          60.269632
+        ],
+        [
+          25.100858,
+          60.269423
+        ],
+        [
+          25.101059,
+          60.26931
+        ],
+        [
+          25.101072,
+          60.269303
+        ],
+        [
+          25.101751,
+          60.268935
+        ],
+        [
+          25.102091,
+          60.26875
+        ],
+        [
+          25.102527,
+          60.268514
+        ],
+        [
+          25.103127,
+          60.268203
+        ],
+        [
+          25.103141,
+          60.268195
+        ],
+        [
+          25.103814,
+          60.267868
+        ],
+        [
+          25.100475,
+          60.269901
+        ],
+        [
+          25.101356,
+          60.269408
+        ],
+        [
+          25.101361,
+          60.269405
+        ],
+        [
+          25.101972,
+          60.269074
+        ],
+        [
+          25.10198,
+          60.26907
+        ],
+        [
+          25.102325,
+          60.268867
+        ],
+        [
+          25.103275,
+          60.268368
+        ],
+        [
+          25.103352,
+          60.26833
+        ],
+        [
+          25.103364,
+          60.268324
+        ],
+        [
+          25.104247,
+          60.267911
+        ]
+      ]
+    },
+    "startAt": "2026-10-11T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50472044",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 800, Haapavesi. Tietyö.",
+    "text": "Tie 800 välillä Ylivieska - Vaala, Haapavesi. Tarkempi paikka: Paikasta Kytöläntien kiertoliittymä 300 m, suuntaan Kallio.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.366146,
+        64.144397
+      ]
+    },
+    "startAt": "2026-10-11T21:00:00Z",
+    "endAt": "2027-06-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50472037",
+    "version": "5",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 2471, Kokemäki. Tietyö.",
+    "text": "Tie 2471 välillä Sonnila - Kokemäki, Kokemäki. Tarkempi paikka: Paikasta Ronkan-Kokemäen tienhaara 300 m, suuntaan Haapionkadun kiertoliittymä.\nAjokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        22.354952,
+        61.255126
+      ]
+    },
+    "startAt": "2026-10-12T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50472024",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 12871, eli Lattomerentie, Nakkila. Tietyö.",
+    "text": "Tie 12871, eli Lattomerentie, Nakkila. Tarkempi paikka: Paikasta Satoveräjä 2,5 km, suuntaan Lattomeren tienhaara.\nLiikenne ohjataan vuorotellen tapahtumapaikan ohi",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        21.988915,
+        61.35558
+      ]
+    },
+    "startAt": "2026-10-07T21:00:00Z",
+    "endAt": "2027-06-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50471929",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 130, Valkeakoski. Tietyö.",
+    "text": "Tie 130 välillä Hämeenlinna - Tampere, Valkeakoski. Tarkempi paikka: Paikasta Jutikkala 3,6 km, vaikutusalue 3,7 km, suuntaan Taavetinlahti.\nNopeusrajoitus 50 km/h, Ajokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.037032,
+          61.168352
+        ],
+        [
+          24.036512,
+          61.169883
+        ],
+        [
+          24.035938,
+          61.172744
+        ],
+        [
+          24.035697,
+          61.173989
+        ],
+        [
+          24.035458,
+          61.175247
+        ],
+        [
+          24.035433,
+          61.176462
+        ],
+        [
+          24.0357,
+          61.177455
+        ],
+        [
+          24.036757,
+          61.179109
+        ],
+        [
+          24.038087,
+          61.1803
+        ],
+        [
+          24.039708,
+          61.181319
+        ],
+        [
+          24.042215,
+          61.18239
+        ],
+        [
+          24.043675,
+          61.18285
+        ],
+        [
+          24.046248,
+          61.183535
+        ],
+        [
+          24.050099,
+          61.184499
+        ],
+        [
+          24.052268,
+          61.185051
+        ],
+        [
+          24.053844,
+          61.185571
+        ],
+        [
+          24.055324,
+          61.186264
+        ],
+        [
+          24.05626,
+          61.186923
+        ],
+        [
+          24.057175,
+          61.187905
+        ],
+        [
+          24.057659,
+          61.188981
+        ],
+        [
+          24.057798,
+          61.190582
+        ],
+        [
+          24.057864,
+          61.191972
+        ],
+        [
+          24.057889,
+          61.193661
+        ],
+        [
+          24.057586,
+          61.195672
+        ],
+        [
+          24.057187,
+          61.196754
+        ]
+      ]
+    },
+    "startAt": "2026-10-05T21:00:00Z",
+    "endAt": "2027-05-28T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50471863",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 18534, eli Rasinperä, Siikalatva. Tietyö.",
+    "text": "Tie 18534, eli Rasinperä, Siikalatva. Tarkempi paikka: Paikasta Keihäskoski 2,9 km, suuntaan Riviperä.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        26.375617,
+        64.292399
+      ]
+    },
+    "startAt": "2026-10-06T21:00:00Z",
+    "endAt": "2027-10-01T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50471514",
+    "version": "12",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 19513, eli Oulutie, Kemi. Tietyö.",
+    "text": "Tie 19513, eli Oulutie, Kemi. Tarkempi paikka: Paikasta Järppi, vaikutusalue 200 m, suuntaan Ouluntie.\nLiikenne pysäytetään ajoittain, Liikenne pysäytetään ajoittain, Ajokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.646852,
+          65.711146
+        ],
+        [
+          24.64689,
+          65.711193
+        ],
+        [
+          24.646935,
+          65.71128
+        ],
+        [
+          24.646963,
+          65.71139
+        ],
+        [
+          24.646963,
+          65.711395
+        ],
+        [
+          24.646966,
+          65.711485
+        ],
+        [
+          24.646954,
+          65.711593
+        ],
+        [
+          24.646926,
+          65.711665
+        ],
+        [
+          24.646904,
+          65.711699
+        ],
+        [
+          24.646882,
+          65.711727
+        ],
+        [
+          24.646867,
+          65.711744
+        ],
+        [
+          24.646814,
+          65.711793
+        ],
+        [
+          24.64677,
+          65.711827
+        ],
+        [
+          24.646681,
+          65.711889
+        ],
+        [
+          24.646603,
+          65.711933
+        ],
+        [
+          24.646428,
+          65.712013
+        ],
+        [
+          24.646418,
+          65.712017
+        ],
+        [
+          24.64617,
+          65.712118
+        ],
+        [
+          24.645931,
+          65.712202
+        ],
+        [
+          24.645694,
+          65.712299
+        ],
+        [
+          24.645494,
+          65.71238
+        ],
+        [
+          24.645451,
+          65.712401
+        ],
+        [
+          24.645396,
+          65.712429
+        ],
+        [
+          24.645118,
+          65.712591
+        ],
+        [
+          24.644995,
+          65.71267
+        ]
+      ]
+    },
+    "startAt": "2026-09-27T21:00:00Z",
+    "endAt": "2027-11-15T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50471384",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 676, Närpiö. Tietyö.",
+    "text": "Tie 676 välillä Närpiö - Kaskinen, Närpiö. Tarkempi paikka: Paikasta Närpiön keskusta 1,5 km, suuntaan Bäckby.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        21.317407,
+        62.464096
+      ]
+    },
+    "startAt": "2026-09-24T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50470600",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 58, Haapajärvi. Tietyö.",
+    "text": "Tie 58 välillä Lestijärvi - Kärsämäki, Haapajärvi. Tarkempi paikka: Paikasta Haapajärven kuormausalue 10,0 km, suuntaan Settijärvi.\nAjokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.415753,
+        63.83735
+      ]
+    },
+    "startAt": "2026-09-14T21:00:00Z",
+    "endAt": "2027-03-31T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50470589",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 58, Haapajärvi. Tietyö.",
+    "text": "Tie 58 välillä Lestijärvi - Kärsämäki, Haapajärvi. Tarkempi paikka: Paikasta Haapajärven kuormausalue 3,6 km, vaikutusalue 2,9 km, suuntaan Settijärvi.\nPaikalla tilapäinen liikennevalo-ohjaus, Nopeusrajoitus 50 km/h, Liikenne ohjataan vuorotellen tapahtumapaikan ohi, Ajokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          25.365923,
+          63.785718
+        ],
+        [
+          25.367842,
+          63.787215
+        ],
+        [
+          25.369033,
+          63.788096
+        ],
+        [
+          25.370812,
+          63.78916
+        ],
+        [
+          25.377464,
+          63.793159
+        ],
+        [
+          25.379454,
+          63.794356
+        ],
+        [
+          25.38103,
+          63.79531
+        ],
+        [
+          25.381501,
+          63.795585
+        ],
+        [
+          25.383047,
+          63.796499
+        ],
+        [
+          25.383581,
+          63.79682
+        ],
+        [
+          25.384869,
+          63.797596
+        ],
+        [
+          25.386443,
+          63.798549
+        ],
+        [
+          25.38785,
+          63.799394
+        ],
+        [
+          25.389015,
+          63.800068
+        ],
+        [
+          25.390631,
+          63.801036
+        ],
+        [
+          25.391979,
+          63.80191
+        ],
+        [
+          25.392357,
+          63.802229
+        ],
+        [
+          25.392852,
+          63.802786
+        ],
+        [
+          25.393168,
+          63.803427
+        ],
+        [
+          25.393284,
+          63.803903
+        ],
+        [
+          25.393275,
+          63.804684
+        ],
+        [
+          25.393275,
+          63.805451
+        ],
+        [
+          25.393433,
+          63.805941
+        ],
+        [
+          25.393723,
+          63.806422
+        ],
+        [
+          25.394841,
+          63.808282
+        ]
+      ]
+    },
+    "startAt": "2026-09-14T21:00:00Z",
+    "endAt": "2027-03-31T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50470293",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 67, Närpiö. Tietyö.",
+    "text": "Tie 67 välillä Kaskinen - Seinäjoki, Närpiö. Tarkempi paikka: Paikasta Ståbacka 2,0 km, vaikutusalue 2,6 km, suuntaan Kitinkangas.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          21.399228,
+          62.40726
+        ],
+        [
+          21.402833,
+          62.408146
+        ],
+        [
+          21.405035,
+          62.408682
+        ],
+        [
+          21.406608,
+          62.409071
+        ],
+        [
+          21.408999,
+          62.409651
+        ],
+        [
+          21.410742,
+          62.410046
+        ],
+        [
+          21.413493,
+          62.410623
+        ],
+        [
+          21.414256,
+          62.410761
+        ],
+        [
+          21.416656,
+          62.411227
+        ],
+        [
+          21.417595,
+          62.411405
+        ],
+        [
+          21.420979,
+          62.412049
+        ],
+        [
+          21.422592,
+          62.412387
+        ],
+        [
+          21.424857,
+          62.412886
+        ],
+        [
+          21.426348,
+          62.413234
+        ],
+        [
+          21.429035,
+          62.413887
+        ],
+        [
+          21.431243,
+          62.414428
+        ],
+        [
+          21.432489,
+          62.414734
+        ],
+        [
+          21.433891,
+          62.415074
+        ],
+        [
+          21.435994,
+          62.415586
+        ],
+        [
+          21.437517,
+          62.415961
+        ],
+        [
+          21.43812,
+          62.416111
+        ],
+        [
+          21.439604,
+          62.416472
+        ],
+        [
+          21.442159,
+          62.417075
+        ],
+        [
+          21.444045,
+          62.417508
+        ],
+        [
+          21.445171,
+          62.417765
+        ]
+      ]
+    },
+    "startAt": "2026-09-08T21:00:00Z",
+    "endAt": "2028-02-29T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50469888",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 2956, Hollola. Tietyö.",
+    "text": "Tie 2956 välillä Lahti - Hollola, Hollola. Tarkempi paikka: Paikasta Pyhäniemi 800 m, vaikutusalue 3,9 km, suuntaan Messiläntie.\nNopeusrajoitus 50 km/h, Ajokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          25.523956,
+          61.029487
+        ],
+        [
+          25.524675,
+          61.028975
+        ],
+        [
+          25.526766,
+          61.027082
+        ],
+        [
+          25.529278,
+          61.025622
+        ],
+        [
+          25.530659,
+          61.024973
+        ],
+        [
+          25.532764,
+          61.024525
+        ],
+        [
+          25.537571,
+          61.023785
+        ],
+        [
+          25.540053,
+          61.023197
+        ],
+        [
+          25.543232,
+          61.022406
+        ],
+        [
+          25.496983,
+          61.044208
+        ],
+        [
+          25.49858,
+          61.042952
+        ],
+        [
+          25.500065,
+          61.041787
+        ],
+        [
+          25.502003,
+          61.04025
+        ],
+        [
+          25.503867,
+          61.038779
+        ],
+        [
+          25.506127,
+          61.036989
+        ],
+        [
+          25.510688,
+          61.033386
+        ],
+        [
+          25.511712,
+          61.032299
+        ],
+        [
+          25.512378,
+          61.031508
+        ],
+        [
+          25.513249,
+          61.031023
+        ],
+        [
+          25.516044,
+          61.030283
+        ],
+        [
+          25.517827,
+          61.029929
+        ],
+        [
+          25.519709,
+          61.02993
+        ],
+        [
+          25.521482,
+          61.029987
+        ],
+        [
+          25.522833,
+          61.029842
+        ],
+        [
+          25.523614,
+          61.029624
+        ]
+      ]
+    },
+    "startAt": "2026-09-06T21:00:00Z",
+    "endAt": "2027-09-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50469839",
+    "version": "9",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 13003, eli Metsäkulmanraitti, Pori. Tietyö.",
+    "text": "Tie 13003, eli Metsäkulmanraitti, Pori. Tarkempi paikka: Paikasta Mooskeri 2,3 km, vaikutusalue 300 m, suuntaan Kyläsaari.\nNopeusrajoitus 40 km/h, Tapahtumapaikalla on käytössä kiertotie, Kiertotien kuvaus Purolantie (viitta Enäjärvi)- Enäjärventie-Pihlavantie (Ajosuunta kohti Kyläsaarta) Keskutie- Mörtintie-Kyläsaarentie-Pihlavantie-Enäjärventie-Purolantie_Metsäkulmanraitti Teiden ja katujen yleiset nopeusrajoitukset, Nopeusrajoitus 40 km/h, Tie on suljettu liikenteeltä, Tapahtumapaikalla on käytössä kiertotie, Kiertotien kuvaus Purolantie (viitta Enäjärvi)- Enäjärventie-Pihlavantie (Ajosuunta kohti Kyläsaarta) Keskutie- Mörtintie-Kyläsaarentie-Pihlavantie-Enäjärventie-Purolantie_Metsäkulmanraitti Teiden ja katujen yleiset nopeusrajoitukset",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          21.653217,
+          61.533634
+        ],
+        [
+          21.653369,
+          61.53362
+        ],
+        [
+          21.654076,
+          61.533571
+        ],
+        [
+          21.654109,
+          61.533569
+        ],
+        [
+          21.654631,
+          61.533537
+        ],
+        [
+          21.654642,
+          61.533536
+        ],
+        [
+          21.65524,
+          61.533509
+        ],
+        [
+          21.655272,
+          61.533508
+        ],
+        [
+          21.655759,
+          61.533495
+        ],
+        [
+          21.655771,
+          61.533495
+        ],
+        [
+          21.65605,
+          61.533485
+        ],
+        [
+          21.656296,
+          61.533477
+        ],
+        [
+          21.656574,
+          61.533484
+        ],
+        [
+          21.656823,
+          61.53349
+        ],
+        [
+          21.65684,
+          61.533491
+        ],
+        [
+          21.65744,
+          61.533505
+        ],
+        [
+          21.657783,
+          61.533502
+        ],
+        [
+          21.657933,
+          61.533505
+        ]
+      ]
+    },
+    "startAt": "2026-08-30T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50469694",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 19729, eli Taipaleentie, Rovaniemi. Tietyö.",
+    "text": "Tie 19729, eli Taipaleentie, Rovaniemi. Tarkempi paikka: Paikasta Kivitaipale, vaikutusalue 700 m, suuntaan Kivitaipaleen pohjoinen tienhaara.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          25.928143,
+          66.321627
+        ],
+        [
+          25.928257,
+          66.321665
+        ],
+        [
+          25.928599,
+          66.321808
+        ],
+        [
+          25.928766,
+          66.321898
+        ],
+        [
+          25.929038,
+          66.322065
+        ],
+        [
+          25.92919,
+          66.322198
+        ],
+        [
+          25.929227,
+          66.322249
+        ],
+        [
+          25.929262,
+          66.322356
+        ],
+        [
+          25.929276,
+          66.322498
+        ],
+        [
+          25.929258,
+          66.322696
+        ],
+        [
+          25.9292,
+          66.323136
+        ],
+        [
+          25.929121,
+          66.323533
+        ],
+        [
+          25.929054,
+          66.323864
+        ],
+        [
+          25.928937,
+          66.32427
+        ],
+        [
+          25.928874,
+          66.324503
+        ],
+        [
+          25.928715,
+          66.325126
+        ],
+        [
+          25.928622,
+          66.325451
+        ],
+        [
+          25.928541,
+          66.325692
+        ],
+        [
+          25.92846,
+          66.325801
+        ],
+        [
+          25.928408,
+          66.325851
+        ],
+        [
+          25.928285,
+          66.325935
+        ],
+        [
+          25.927846,
+          66.326137
+        ],
+        [
+          25.927187,
+          66.326463
+        ],
+        [
+          25.926184,
+          66.326966
+        ],
+        [
+          25.925387,
+          66.327366
+        ]
+      ]
+    },
+    "startAt": "2026-09-06T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50469553",
+    "version": "21",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 11443, eli Nopontie, Hyvinkää. Tietyö.",
+    "text": "Tie 11443, eli Nopontie, Hyvinkää. Tarkempi paikka: Paikasta Nopontien tasoristeys 2,7 km, vaikutusalue 100 m, suuntaan Tervamäki.\nTie on suljettu liikenteeltä, Tapahtumapaikalla on käytössä kiertotie",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.796644,
+          60.589988
+        ],
+        [
+          24.796734,
+          60.589993
+        ],
+        [
+          24.796763,
+          60.589994
+        ],
+        [
+          24.796982,
+          60.59
+        ],
+        [
+          24.797014,
+          60.590001
+        ],
+        [
+          24.797669,
+          60.590024
+        ],
+        [
+          24.797695,
+          60.590025
+        ],
+        [
+          24.79835,
+          60.590046
+        ],
+        [
+          24.798365,
+          60.590047
+        ],
+        [
+          24.79851,
+          60.590051
+        ],
+        [
+          24.798547,
+          60.590052
+        ],
+        [
+          24.798583,
+          60.590052
+        ],
+        [
+          24.79862,
+          60.590051
+        ],
+        [
+          24.798656,
+          60.59005
+        ],
+        [
+          24.798679,
+          60.590048
+        ],
+        [
+          24.798811,
+          60.590038
+        ]
+      ]
+    },
+    "startAt": "2026-09-04T21:00:00Z",
+    "endAt": "2027-06-29T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50469511",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 43505, Nokia. Tietyö.",
+    "text": "Tie 43505 välillä Öljytie - Kalkuntie, Nokia. Tarkempi paikka: Öljytie.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        23.532357,
+        61.502163
+      ]
+    },
+    "startAt": "2026-08-25T21:00:00Z",
+    "endAt": "2027-03-31T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50469234",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 28, Sievi. Tietyö.",
+    "text": "Tie 28 välillä Kokkola - Kajaani, Sievi. Tarkempi paikka: Välillä Jyrinki - Sievi.",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.437332,
+          63.92123
+        ],
+        [
+          24.442141,
+          63.920771
+        ],
+        [
+          24.455455,
+          63.919261
+        ],
+        [
+          24.458802,
+          63.918835
+        ],
+        [
+          24.461931,
+          63.918335
+        ],
+        [
+          24.464769,
+          63.917871
+        ],
+        [
+          24.467059,
+          63.917494
+        ],
+        [
+          24.470691,
+          63.9169
+        ],
+        [
+          24.474835,
+          63.916222
+        ],
+        [
+          24.477472,
+          63.915667
+        ],
+        [
+          24.480614,
+          63.914759
+        ],
+        [
+          24.483213,
+          63.914018
+        ],
+        [
+          24.487463,
+          63.913076
+        ],
+        [
+          24.490983,
+          63.912334
+        ],
+        [
+          24.496043,
+          63.911256
+        ],
+        [
+          24.499706,
+          63.910428
+        ],
+        [
+          24.502065,
+          63.909844
+        ],
+        [
+          24.505105,
+          63.909028
+        ],
+        [
+          24.509764,
+          63.907648
+        ],
+        [
+          24.512124,
+          63.906877
+        ],
+        [
+          24.512879,
+          63.906592
+        ],
+        [
+          24.513932,
+          63.906214
+        ],
+        [
+          24.512302,
+          63.906849
+        ],
+        [
+          24.513289,
+          63.906523
+        ],
+        [
+          24.514493,
+          63.906199
+        ]
+      ]
+    },
+    "startAt": "2026-08-18T21:00:00Z",
+    "endAt": "2027-06-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50468419",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 27, Haapajärvi. Tietyö.",
+    "text": "Tie 27 välillä Kalajoki - Iisalmi, Haapajärvi. Tarkempi paikka: Paikasta Haarapuhto 700 m, suuntaan Välipuhto.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.361014,
+        63.744443
+      ]
+    },
+    "startAt": "2026-08-04T21:00:00Z",
+    "endAt": "2027-03-31T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50467973",
+    "version": "41",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 11227, Kirkkonummi. Tietyö.",
+    "text": "Tie 11227 välillä Pikkala - Kirkkonummi, Kirkkonummi. Tarkempi paikka: Paikasta Vuohimäki 900 m, vaikutusalue 1,2 km, suuntaan Volsintie.\nNopeusrajoitus 40 km/h, Nopeusrajoitus 40 km/h, Nopeusrajoitus 30 km/h, Nopeusrajoitus 30 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.384706,
+          60.12195
+        ],
+        [
+          24.386622,
+          60.122104
+        ],
+        [
+          24.387318,
+          60.122226
+        ],
+        [
+          24.388541,
+          60.122543
+        ],
+        [
+          24.38915,
+          60.122649
+        ],
+        [
+          24.38979,
+          60.122713
+        ],
+        [
+          24.390396,
+          60.122724
+        ],
+        [
+          24.391397,
+          60.122671
+        ],
+        [
+          24.391959,
+          60.122712
+        ],
+        [
+          24.394044,
+          60.122988
+        ],
+        [
+          24.395165,
+          60.123106
+        ],
+        [
+          24.395761,
+          60.123244
+        ],
+        [
+          24.396437,
+          60.123557
+        ],
+        [
+          24.397057,
+          60.123768
+        ],
+        [
+          24.3977,
+          60.12388
+        ],
+        [
+          24.398427,
+          60.123943
+        ],
+        [
+          24.399177,
+          60.123963
+        ],
+        [
+          24.399755,
+          60.123904
+        ],
+        [
+          24.400549,
+          60.123725
+        ],
+        [
+          24.401074,
+          60.12371
+        ],
+        [
+          24.401975,
+          60.123847
+        ],
+        [
+          24.402896,
+          60.123906
+        ],
+        [
+          24.40409,
+          60.123891
+        ],
+        [
+          24.404748,
+          60.123893
+        ],
+        [
+          24.405439,
+          60.123994
+        ]
+      ]
+    },
+    "startAt": "2026-08-03T21:00:00Z",
+    "endAt": "2027-08-31T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50467677",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 16059, eli Jylhä, Pielavesi. Tietyö.",
+    "text": "Tie 16059, eli Jylhä, Pielavesi. Tarkempi paikka: Paikasta Länsi-Säviä, suuntaan Lehtomäki.\nNopeusrajoitus 50 km/h, Ajokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          26.520059,
+          63.20758
+        ],
+        [
+          26.520052,
+          63.207588
+        ],
+        [
+          26.520045,
+          63.207595
+        ],
+        [
+          26.519968,
+          63.207678
+        ],
+        [
+          26.519963,
+          63.207684
+        ],
+        [
+          26.519935,
+          63.207717
+        ],
+        [
+          26.519922,
+          63.207733
+        ],
+        [
+          26.519919,
+          63.207737
+        ],
+        [
+          26.519836,
+          63.207823
+        ]
+      ]
+    },
+    "startAt": "2026-07-22T21:00:00Z",
+    "endAt": "2027-03-31T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Tampere"
+  },
+  {
+    "id": "GUID50467648",
+    "version": "5",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 8155, eli Poikkimaantie, Oulu. Tietyö.",
+    "text": "Tie 8155, eli Poikkimaantie, Oulu. Tarkempi paikka: Paikasta Limingantien ramppi 1,5 km, suuntaan Jääsalontie.\nNopeusrajoitus 30 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.441614,
+        64.984874
+      ]
+    },
+    "startAt": "2026-08-02T21:00:00Z",
+    "endAt": "2027-11-13T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50467630",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 16245, eli Käärmelahti, Kuopio. Tietyö.",
+    "text": "Tie 16245, eli Käärmelahti, Kuopio. Tarkempi paikka: Paikasta Petäjämäki 2,1 km, suuntaan Käärmelahti.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        27.430471,
+        63.103655
+      ]
+    },
+    "startAt": "2026-07-20T21:00:00Z",
+    "endAt": "2027-07-21T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Tampere"
+  },
+  {
+    "id": "GUID50467315",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 7, eli Porvoonväylä, Vantaa. Tietyö.",
+    "text": "Tie 7, eli Porvoonväylä, Vantaa. Tarkempi paikka: Paikasta Jakomäen liittymä 600 m, vaikutusalue 2,4 km, suuntaan Östersundomin liittymä.\nNopeusrajoitus 50 km/h, Liikenne pysäytetään ajoittain, Ajokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          25.090893,
+          60.254257
+        ],
+        [
+          25.09484,
+          60.25419
+        ],
+        [
+          25.098621,
+          60.25387
+        ],
+        [
+          25.103321,
+          60.253598
+        ],
+        [
+          25.105388,
+          60.253625
+        ],
+        [
+          25.107761,
+          60.253769
+        ],
+        [
+          25.110664,
+          60.254116
+        ],
+        [
+          25.112971,
+          60.25452
+        ],
+        [
+          25.115695,
+          60.255182
+        ],
+        [
+          25.119613,
+          60.256181
+        ],
+        [
+          25.124024,
+          60.257103
+        ],
+        [
+          25.127659,
+          60.257728
+        ],
+        [
+          25.094109,
+          60.25438
+        ],
+        [
+          25.098701,
+          60.254027
+        ],
+        [
+          25.101985,
+          60.253794
+        ],
+        [
+          25.105203,
+          60.253779
+        ],
+        [
+          25.10755,
+          60.253905
+        ],
+        [
+          25.110526,
+          60.254256
+        ],
+        [
+          25.112176,
+          60.254538
+        ],
+        [
+          25.114147,
+          60.254956
+        ],
+        [
+          25.116146,
+          60.255469
+        ],
+        [
+          25.12073,
+          60.256587
+        ],
+        [
+          25.125948,
+          60.257602
+        ],
+        [
+          25.128512,
+          60.258011
+        ],
+        [
+          25.131023,
+          60.25836
+        ]
+      ]
+    },
+    "startAt": "2026-07-19T21:00:00Z",
+    "endAt": "2029-05-31T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Helsinki"
+  },
+  {
+    "id": "GUID50466967",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 12624, eli Putkitehtaantie, Loimaa. Tietyö.",
+    "text": "Tie 12624, eli Putkitehtaantie, Loimaa. Tarkempi paikka: Paikasta Metsämaa 3,2 km, vaikutusalue 100 m, suuntaan Kuljunkulma.\nNopeusrajoitus 50 km/h, Liikenne ohjataan vuorotellen tapahtumapaikan ohi",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          23.141537,
+          60.913465
+        ],
+        [
+          23.141545,
+          60.913456
+        ],
+        [
+          23.141558,
+          60.91344
+        ],
+        [
+          23.142055,
+          60.912861
+        ],
+        [
+          23.142058,
+          60.912856
+        ],
+        [
+          23.142263,
+          60.91262
+        ]
+      ]
+    },
+    "startAt": "2026-07-12T21:00:00Z",
+    "endAt": "2027-04-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Turku"
+  },
+  {
+    "id": "GUID50466953",
+    "version": "54",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 40, eli Turun kehätie, Raisio. Tietyö.",
+    "text": "Tie 40, eli Turun kehätie, Raisio. Tarkempi paikka: Paikasta Raisionkaari 600 m, vaikutusalue 800 m, suuntaan Raisiontie.\nTapahtumapaikalla on käytössä kiertotie, Kiertotien kuvaus Kiertotie Naantalin suuntaan: E18 Turun kehätie-E8 Rauman valtatie-E63 Suikkilantie-185 Naantalintie Kiertotie Helsingin suuntaan: E18 Turun kehätie- Raisionkaari-192 Kustavintie-E8 Rauman valtatie-E18 Turun kehätie, Nopeusrajoitus 50 km/h, Liikenne pysäytetään ajoittain, Nopeusrajoitus 30 km/h, Ajokaista suljettu liikenteeltä, Nopeusrajoitus 30 km/h, Ajokaista suljettu liikenteeltä, Tie on suljettu liikenteeltä, Tapahtumapaikalla on käytössä kiertotie, Nopeusrajoitus 50 km/h, Liikenne ohjataan kaksisuuntaisena toiselle ajoradalle, Ajokaista suljettu liikenteeltä, Ajokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          22.162192,
+          60.48002
+        ],
+        [
+          22.162695,
+          60.480454
+        ],
+        [
+          22.163597,
+          60.481206
+        ],
+        [
+          22.164193,
+          60.48172
+        ],
+        [
+          22.164702,
+          60.482164
+        ],
+        [
+          22.166076,
+          60.483316
+        ],
+        [
+          22.167211,
+          60.484263
+        ],
+        [
+          22.167304,
+          60.484344
+        ],
+        [
+          22.168083,
+          60.484962
+        ],
+        [
+          22.168749,
+          60.485494
+        ],
+        [
+          22.169101,
+          60.485758
+        ],
+        [
+          22.169203,
+          60.485833
+        ],
+        [
+          22.162034,
+          60.480138
+        ],
+        [
+          22.163049,
+          60.480984
+        ],
+        [
+          22.163562,
+          60.481406
+        ],
+        [
+          22.163824,
+          60.481645
+        ],
+        [
+          22.164955,
+          60.482608
+        ],
+        [
+          22.165594,
+          60.483151
+        ],
+        [
+          22.16636,
+          60.483786
+        ],
+        [
+          22.16679,
+          60.484156
+        ],
+        [
+          22.167403,
+          60.484677
+        ],
+        [
+          22.167814,
+          60.485017
+        ],
+        [
+          22.168574,
+          60.485642
+        ],
+        [
+          22.168921,
+          60.485922
+        ],
+        [
+          22.169125,
+          60.486061
+        ]
+      ]
+    },
+    "startAt": "2026-07-12T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50466615",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 8, Pori. Tietyö.",
+    "text": "Tie 8 välillä Pori - Vaasa, Pori. Tarkempi paikka: Paikasta Luotsimäen liittymä 1,8 km, suuntaan Hyvelä.",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        21.797993,
+        61.520602
+      ]
+    },
+    "startAt": "2026-05-07T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Turku"
+  },
+  {
+    "id": "GUID50466088",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 27, Kalajoki. Tietyö.",
+    "text": "Tie 27 välillä Kalajoki - Iisalmi, Kalajoki. Tarkempi paikka: Paikasta Tokonen 4,4 km, vaikutusalue 700 m, suuntaan Lastikka.\nNopeusrajoitus 80 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.015843,
+          64.205416
+        ],
+        [
+          24.016317,
+          64.205097
+        ],
+        [
+          24.016356,
+          64.20507
+        ],
+        [
+          24.016398,
+          64.205034
+        ],
+        [
+          24.016671,
+          64.204865
+        ],
+        [
+          24.017496,
+          64.204376
+        ],
+        [
+          24.017788,
+          64.204218
+        ],
+        [
+          24.01806,
+          64.204075
+        ],
+        [
+          24.018654,
+          64.20377
+        ],
+        [
+          24.018999,
+          64.203604
+        ],
+        [
+          24.019322,
+          64.203447
+        ],
+        [
+          24.019654,
+          64.203292
+        ],
+        [
+          24.020369,
+          64.202973
+        ],
+        [
+          24.021054,
+          64.202696
+        ],
+        [
+          24.021092,
+          64.202679
+        ],
+        [
+          24.021133,
+          64.202657
+        ],
+        [
+          24.021412,
+          64.202551
+        ],
+        [
+          24.022303,
+          64.202204
+        ],
+        [
+          24.023083,
+          64.201921
+        ],
+        [
+          24.023463,
+          64.201792
+        ],
+        [
+          24.024881,
+          64.201342
+        ],
+        [
+          24.025101,
+          64.201278
+        ],
+        [
+          24.025481,
+          64.201169
+        ],
+        [
+          24.026103,
+          64.200997
+        ],
+        [
+          24.026781,
+          64.200819
+        ]
+      ]
+    },
+    "startAt": "2026-06-16T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Tampere"
+  },
+  {
+    "id": "GUID50465978",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 455, Joroinen. Tietyö.",
+    "text": "Tie 455 välillä Särkimäki - Joroinen, Joroinen. Tarkempi paikka: Paikasta Joroisten kirkonkylä 700 m, vaikutusalue 100 m, suuntaan Pajamäki.",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          27.818645,
+          62.183714
+        ],
+        [
+          27.818507,
+          62.183803
+        ],
+        [
+          27.817975,
+          62.184159
+        ],
+        [
+          27.817939,
+          62.18418
+        ]
+      ]
+    },
+    "startAt": "2026-06-15T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Tampere"
+  },
+  {
+    "id": "GUID50465935",
+    "version": "39",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 104, Raasepori. Tietyö.",
+    "text": "Tie 104 välillä Pohja - Sammatti, Raasepori. Tarkempi paikka: Fiskarsin tunneli.\nPaikalla tilapäinen liikennevalo-ohjaus, Nopeusrajoitus 30 km/h, Liikenne pysäytetään ajoittain, Tapahtumapaikalla on käytössä kiertotie, Ajoneuvon suurin sallittu massa 26 t, Paikalla tilapäinen liikennevalo-ohjaus, Nopeusrajoitus 30 km/h, Liikenne ohjataan vuorotellen tapahtumapaikan ohi, Ajokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        23.536928,
+        60.117282
+      ]
+    },
+    "startAt": "2026-06-10T21:00:00Z",
+    "endAt": "2027-01-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50465687",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 73, Joensuu. Tietyö.",
+    "text": "Tie 73 välillä Joensuu - Lieksa, Joensuu. Tarkempi paikka: Paikasta Jakokoski 7,6 km, vaikutusalue 300 m, suuntaan Kaltimo.\nNopeusrajoitus 80 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          30.084963,
+          62.791773
+        ],
+        [
+          30.085256,
+          62.791941
+        ],
+        [
+          30.085279,
+          62.791955
+        ],
+        [
+          30.085625,
+          62.792173
+        ],
+        [
+          30.085642,
+          62.792184
+        ],
+        [
+          30.086055,
+          62.792446
+        ],
+        [
+          30.086128,
+          62.79249
+        ],
+        [
+          30.086774,
+          62.792851
+        ],
+        [
+          30.086779,
+          62.792853
+        ],
+        [
+          30.087369,
+          62.793165
+        ],
+        [
+          30.08738,
+          62.793171
+        ],
+        [
+          30.087853,
+          62.793411
+        ],
+        [
+          30.087865,
+          62.793417
+        ],
+        [
+          30.088357,
+          62.793648
+        ],
+        [
+          30.088364,
+          62.793652
+        ],
+        [
+          30.088858,
+          62.793873
+        ]
+      ]
+    },
+    "startAt": "2026-06-09T21:00:00Z",
+    "endAt": "2027-10-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Tampere"
+  },
+  {
+    "id": "GUID50465370",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 701, Ilmajoki. Tietyö.",
+    "text": "Tie 701 välillä Huissi - Ilmajoki, Ilmajoki. Tarkempi paikka: Paikasta Ritola 5,7 km, vaikutusalue 300 m, suuntaan Pojanluoma.\nNopeusrajoitus 60 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          22.727268,
+          62.703076
+        ],
+        [
+          22.727433,
+          62.703019
+        ],
+        [
+          22.727523,
+          62.702985
+        ],
+        [
+          22.727707,
+          62.702923
+        ],
+        [
+          22.727731,
+          62.702916
+        ],
+        [
+          22.72793,
+          62.70285
+        ],
+        [
+          22.727942,
+          62.702846
+        ],
+        [
+          22.728129,
+          62.702782
+        ],
+        [
+          22.728734,
+          62.70258
+        ],
+        [
+          22.729319,
+          62.702402
+        ],
+        [
+          22.729962,
+          62.702214
+        ],
+        [
+          22.729972,
+          62.702211
+        ],
+        [
+          22.730331,
+          62.702119
+        ],
+        [
+          22.730598,
+          62.702053
+        ],
+        [
+          22.730737,
+          62.702021
+        ],
+        [
+          22.730789,
+          62.702009
+        ],
+        [
+          22.73097,
+          62.701976
+        ],
+        [
+          22.731123,
+          62.701942
+        ],
+        [
+          22.731325,
+          62.701901
+        ],
+        [
+          22.731335,
+          62.701899
+        ],
+        [
+          22.731546,
+          62.701858
+        ],
+        [
+          22.731769,
+          62.701815
+        ],
+        [
+          22.732002,
+          62.701771
+        ],
+        [
+          22.732259,
+          62.701727
+        ],
+        [
+          22.732297,
+          62.70172
+        ]
+      ]
+    },
+    "startAt": "2026-06-03T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Turku"
+  },
+  {
+    "id": "GUID50465233",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 1322, Nurmijärvi. Tietyö.",
+    "text": "Tie 1322 välillä Siippoo - Perttula, Nurmijärvi. Tarkempi paikka: Paikasta Nummenpää 3,9 km, vaikutusalue 1,2 km, suuntaan Lopentie.\nNopeusrajoitus 30 km/h, Liikenne pysäytetään ajoittain",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.651318,
+          60.449805
+        ],
+        [
+          24.652765,
+          60.449639
+        ],
+        [
+          24.653486,
+          60.449408
+        ],
+        [
+          24.654166,
+          60.449096
+        ],
+        [
+          24.654866,
+          60.448758
+        ],
+        [
+          24.655011,
+          60.448643
+        ],
+        [
+          24.655064,
+          60.448568
+        ],
+        [
+          24.655117,
+          60.448323
+        ],
+        [
+          24.655155,
+          60.448226
+        ],
+        [
+          24.655239,
+          60.448127
+        ],
+        [
+          24.655348,
+          60.448045
+        ],
+        [
+          24.655504,
+          60.447968
+        ],
+        [
+          24.655691,
+          60.447913
+        ],
+        [
+          24.655839,
+          60.44789
+        ],
+        [
+          24.656231,
+          60.447876
+        ],
+        [
+          24.657737,
+          60.447928
+        ],
+        [
+          24.659313,
+          60.447956
+        ],
+        [
+          24.660576,
+          60.44796
+        ],
+        [
+          24.661497,
+          60.447968
+        ],
+        [
+          24.663049,
+          60.448028
+        ],
+        [
+          24.664652,
+          60.448252
+        ],
+        [
+          24.666167,
+          60.448526
+        ],
+        [
+          24.667557,
+          60.448801
+        ],
+        [
+          24.669282,
+          60.44914
+        ],
+        [
+          24.670431,
+          60.449448
+        ]
+      ]
+    },
+    "startAt": "2026-05-31T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Helsinki"
+  },
+  {
+    "id": "GUID50464319",
+    "version": "4",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 14925, eli Simpeleentie, Rautjärvi. Tietyö.",
+    "text": "Tie 14925, eli Simpeleentie, Rautjärvi. Tarkempi paikka: Paikasta Simpele 900 m, vaikutusalue 300 m, suuntaan Simpeleentie.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          29.338996,
+          61.437072
+        ],
+        [
+          29.338947,
+          61.437098
+        ],
+        [
+          29.338684,
+          61.437233
+        ],
+        [
+          29.338588,
+          61.437288
+        ],
+        [
+          29.338515,
+          61.437336
+        ],
+        [
+          29.338454,
+          61.437382
+        ],
+        [
+          29.338334,
+          61.437485
+        ],
+        [
+          29.338247,
+          61.437564
+        ],
+        [
+          29.338225,
+          61.437587
+        ],
+        [
+          29.338196,
+          61.43762
+        ],
+        [
+          29.338105,
+          61.437757
+        ],
+        [
+          29.338099,
+          61.437766
+        ],
+        [
+          29.338039,
+          61.437889
+        ],
+        [
+          29.338035,
+          61.437896
+        ],
+        [
+          29.337916,
+          61.438067
+        ],
+        [
+          29.337736,
+          61.438333
+        ],
+        [
+          29.337722,
+          61.438351
+        ],
+        [
+          29.337462,
+          61.43863
+        ],
+        [
+          29.337454,
+          61.438637
+        ],
+        [
+          29.337168,
+          61.438927
+        ],
+        [
+          29.33703,
+          61.439055
+        ],
+        [
+          29.336842,
+          61.439227
+        ],
+        [
+          29.336831,
+          61.439236
+        ],
+        [
+          29.336537,
+          61.439505
+        ],
+        [
+          29.336302,
+          61.439727
+        ]
+      ]
+    },
+    "startAt": "2026-05-20T21:00:00Z",
+    "endAt": "2027-06-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50464165",
+    "version": "17",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 21, Ylitornio. Tietyö.",
+    "text": "Tie 21 välillä Tornio - Kilpisjärvi, Ylitornio. Tarkempi paikka: Paikasta Aavasaksa 1,0 km, suuntaan Kauliranta.\nAjoneuvon suurin sallittu leveys 4 m, Paikalla tilapäinen liikennevalo-ohjaus, Nopeusrajoitus 30 km/h, Ajokaista suljettu liikenteeltä, Tapahtumapaikalla on käytössä kiertotie, Ajoneuvon suurin sallittu leveys 4 m, Paikalla tilapäinen liikennevalo-ohjaus, Nopeusrajoitus 30 km/h, Ajokaista suljettu liikenteeltä, Tapahtumapaikalla on käytössä kiertotie",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        23.692618,
+        66.386957
+      ]
+    },
+    "startAt": "2026-05-18T21:00:00Z",
+    "endAt": "2027-10-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50463792",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 16353, eli Konnus, Leppävirta. Tietyö.",
+    "text": "Tie 16353, eli Konnus, Leppävirta. Tarkempi paikka: Paikasta Leppäsalo, vaikutusalue 3,3 km, suuntaan tien loppu.\nNopeusrajoitus 50 km/h, Ajokaistoja on kavennettu",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          27.790283,
+          62.50108
+        ],
+        [
+          27.789391,
+          62.502026
+        ],
+        [
+          27.788711,
+          62.502718
+        ],
+        [
+          27.788471,
+          62.503119
+        ],
+        [
+          27.788423,
+          62.504468
+        ],
+        [
+          27.789184,
+          62.504936
+        ],
+        [
+          27.790231,
+          62.506104
+        ],
+        [
+          27.790604,
+          62.507392
+        ],
+        [
+          27.790916,
+          62.509333
+        ],
+        [
+          27.79036,
+          62.510856
+        ],
+        [
+          27.79089,
+          62.511876
+        ],
+        [
+          27.792268,
+          62.513126
+        ],
+        [
+          27.793927,
+          62.514638
+        ],
+        [
+          27.794765,
+          62.515346
+        ],
+        [
+          27.796307,
+          62.516044
+        ],
+        [
+          27.798815,
+          62.516679
+        ],
+        [
+          27.80036,
+          62.517492
+        ],
+        [
+          27.800939,
+          62.518469
+        ],
+        [
+          27.801159,
+          62.518947
+        ],
+        [
+          27.801968,
+          62.52066
+        ],
+        [
+          27.80189,
+          62.522447
+        ],
+        [
+          27.799267,
+          62.52454
+        ],
+        [
+          27.798458,
+          62.525153
+        ],
+        [
+          27.795656,
+          62.52682
+        ],
+        [
+          27.794671,
+          62.527322
+        ]
+      ]
+    },
+    "startAt": "2026-05-10T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Tampere"
+  },
+  {
+    "id": "GUID50463627",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 17167, Närpiö. Tietyö.",
+    "text": "Tie 17167 välillä Finby - Molnmossen, Närpiö. Tarkempi paikka: Paikasta Åkerman 700 m, vaikutusalue 500 m, suuntaan Molnmossen.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          21.373054,
+          62.486318
+        ],
+        [
+          21.37338,
+          62.486329
+        ],
+        [
+          21.373742,
+          62.486357
+        ],
+        [
+          21.374132,
+          62.486375
+        ],
+        [
+          21.374469,
+          62.486388
+        ],
+        [
+          21.374653,
+          62.486398
+        ],
+        [
+          21.375072,
+          62.486428
+        ],
+        [
+          21.375532,
+          62.486465
+        ],
+        [
+          21.375535,
+          62.486466
+        ],
+        [
+          21.37612,
+          62.48652
+        ],
+        [
+          21.37655,
+          62.486591
+        ],
+        [
+          21.376852,
+          62.486646
+        ],
+        [
+          21.37715,
+          62.486712
+        ],
+        [
+          21.377579,
+          62.486837
+        ],
+        [
+          21.378001,
+          62.486979
+        ],
+        [
+          21.378427,
+          62.487138
+        ],
+        [
+          21.378862,
+          62.487346
+        ],
+        [
+          21.379125,
+          62.487498
+        ],
+        [
+          21.379277,
+          62.487593
+        ],
+        [
+          21.379458,
+          62.48772
+        ],
+        [
+          21.379744,
+          62.487979
+        ],
+        [
+          21.379955,
+          62.488212
+        ],
+        [
+          21.380082,
+          62.488376
+        ],
+        [
+          21.380195,
+          62.488535
+        ],
+        [
+          21.38023,
+          62.488589
+        ]
+      ]
+    },
+    "startAt": "2026-05-03T21:00:00Z",
+    "endAt": "2027-11-15T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Turku"
+  },
+  {
+    "id": "GUID50463462",
+    "version": "5",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 642, Äänekoski. Tietyö.",
+    "text": "Tie 642 välillä Kuusa - Äänekoski, Äänekoski. Tarkempi paikka: Paikasta Äänekoski, vaikutusalue 900 m, suuntaan Äänekosken asema.\nLiikenne pysäytetään ajoittain, Tapahtumapaikalla on käytössä kiertotie, Liikenne pysäytetään ajoittain, Tapahtumapaikalla on käytössä kiertotie",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          25.731462,
+          62.601635
+        ],
+        [
+          25.732122,
+          62.601678
+        ],
+        [
+          25.733675,
+          62.601779
+        ],
+        [
+          25.734855,
+          62.601862
+        ],
+        [
+          25.735489,
+          62.601901
+        ],
+        [
+          25.736238,
+          62.601952
+        ],
+        [
+          25.737278,
+          62.602017
+        ],
+        [
+          25.73815,
+          62.602044
+        ],
+        [
+          25.738752,
+          62.60203
+        ],
+        [
+          25.739646,
+          62.601953
+        ],
+        [
+          25.74014,
+          62.601883
+        ],
+        [
+          25.74085,
+          62.601739
+        ],
+        [
+          25.74161,
+          62.601522
+        ],
+        [
+          25.741816,
+          62.601457
+        ],
+        [
+          25.743111,
+          62.60104
+        ],
+        [
+          25.744739,
+          62.600514
+        ],
+        [
+          25.729285,
+          62.601535
+        ],
+        [
+          25.730364,
+          62.601607
+        ],
+        [
+          25.730818,
+          62.601642
+        ],
+        [
+          25.731044,
+          62.601651
+        ],
+        [
+          25.731427,
+          62.601637
+        ],
+        [
+          25.72931,
+          62.601464
+        ],
+        [
+          25.730996,
+          62.601579
+        ],
+        [
+          25.731263,
+          62.601601
+        ],
+        [
+          25.731443,
+          62.601631
+        ]
+      ]
+    },
+    "startAt": "2026-04-26T21:00:00Z",
+    "endAt": "2028-06-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Tampere"
+  },
+  {
+    "id": "GUID50462621",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 130, Nurmijärvi. Tietyö.",
+    "text": "Tie 130 välillä Vantaankoski - Hyvinkää, Nurmijärvi. Tarkempi paikka: Paikasta Hyryläntie 1,8 km, vaikutusalue 2,0 km, suuntaan Karhunkorven liittymä.\nNopeusrajoitus 50 km/h, Liikenne pysäytetään ajoittain",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.833087,
+          60.453254
+        ],
+        [
+          24.832685,
+          60.455027
+        ],
+        [
+          24.832663,
+          60.455138
+        ],
+        [
+          24.832531,
+          60.455971
+        ],
+        [
+          24.832503,
+          60.456463
+        ],
+        [
+          24.8325,
+          60.457064
+        ],
+        [
+          24.832529,
+          60.457504
+        ],
+        [
+          24.832673,
+          60.458313
+        ],
+        [
+          24.832706,
+          60.458449
+        ],
+        [
+          24.83281,
+          60.458864
+        ],
+        [
+          24.832927,
+          60.459255
+        ],
+        [
+          24.833505,
+          60.460767
+        ],
+        [
+          24.833835,
+          60.461519
+        ],
+        [
+          24.834578,
+          60.462909
+        ],
+        [
+          24.83496,
+          60.463516
+        ],
+        [
+          24.835354,
+          60.464114
+        ],
+        [
+          24.835503,
+          60.464338
+        ],
+        [
+          24.835902,
+          60.464931
+        ],
+        [
+          24.83612,
+          60.465262
+        ],
+        [
+          24.836513,
+          60.465835
+        ],
+        [
+          24.836532,
+          60.465863
+        ],
+        [
+          24.83755,
+          60.467341
+        ],
+        [
+          24.837934,
+          60.467882
+        ],
+        [
+          24.839362,
+          60.469941
+        ],
+        [
+          24.839724,
+          60.470476
+        ]
+      ]
+    },
+    "startAt": "2026-04-12T21:00:00Z",
+    "endAt": "2027-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Helsinki"
+  },
+  {
+    "id": "GUID50462560",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 16231, Iisalmi. Tietyö.",
+    "text": "Tie 16231 välillä Matalalahti - Soinlahti, Iisalmi. Tarkempi paikka: Paikasta Matalalahti 1,0 km, vaikutusalue 3,4 km, suuntaan Soinlahti.\nNopeusrajoitus 50 km/h",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          27.289559,
+          63.622225
+        ],
+        [
+          27.286542,
+          63.62386
+        ],
+        [
+          27.284938,
+          63.624505
+        ],
+        [
+          27.282358,
+          63.62508
+        ],
+        [
+          27.278246,
+          63.62577
+        ],
+        [
+          27.275968,
+          63.626165
+        ],
+        [
+          27.273578,
+          63.626534
+        ],
+        [
+          27.270363,
+          63.626793
+        ],
+        [
+          27.268446,
+          63.626905
+        ],
+        [
+          27.264304,
+          63.627166
+        ],
+        [
+          27.261412,
+          63.627355
+        ],
+        [
+          27.258262,
+          63.62755
+        ],
+        [
+          27.256187,
+          63.627671
+        ],
+        [
+          27.254127,
+          63.627811
+        ],
+        [
+          27.250084,
+          63.628069
+        ],
+        [
+          27.246801,
+          63.628281
+        ],
+        [
+          27.245302,
+          63.628365
+        ],
+        [
+          27.243466,
+          63.628389
+        ],
+        [
+          27.241838,
+          63.628291
+        ],
+        [
+          27.237732,
+          63.627895
+        ],
+        [
+          27.234472,
+          63.627569
+        ],
+        [
+          27.231355,
+          63.627265
+        ],
+        [
+          27.23067,
+          63.627209
+        ],
+        [
+          27.226704,
+          63.626966
+        ],
+        [
+          27.225394,
+          63.626893
+        ]
+      ]
+    },
+    "startAt": "2026-04-06T21:00:00Z",
+    "endAt": "2026-12-31T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Tampere"
+  },
+  {
+    "id": "GUID50459335",
+    "version": "16",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 45, Helsinki. Tietyö.",
+    "text": "Tie 45 välillä Helsinki - Tuusula, Helsinki. Tarkempi paikka: Välillä Kumpulantie - Hämeentie.\nToinen ajorata on suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          24.948099,
+          60.198362
+        ],
+        [
+          24.951781,
+          60.196831
+        ],
+        [
+          24.956259,
+          60.194998
+        ],
+        [
+          24.957142,
+          60.194576
+        ],
+        [
+          24.958978,
+          60.193643
+        ],
+        [
+          24.960268,
+          60.192998
+        ],
+        [
+          24.960804,
+          60.192717
+        ],
+        [
+          24.961098,
+          60.192417
+        ],
+        [
+          24.961656,
+          60.191841
+        ],
+        [
+          24.962344,
+          60.191131
+        ],
+        [
+          24.96293,
+          60.190646
+        ],
+        [
+          24.964217,
+          60.189802
+        ],
+        [
+          24.964544,
+          60.189663
+        ],
+        [
+          24.947364,
+          60.198423
+        ],
+        [
+          24.952437,
+          60.196318
+        ],
+        [
+          24.95522,
+          60.195214
+        ],
+        [
+          24.957006,
+          60.194354
+        ],
+        [
+          24.959577,
+          60.193059
+        ],
+        [
+          24.960773,
+          60.192358
+        ],
+        [
+          24.961406,
+          60.191643
+        ],
+        [
+          24.961834,
+          60.191216
+        ],
+        [
+          24.961753,
+          60.19072
+        ],
+        [
+          24.961516,
+          60.190622
+        ],
+        [
+          24.961142,
+          60.189973
+        ],
+        [
+          24.961088,
+          60.189737
+        ]
+      ]
+    },
+    "startAt": "2025-12-14T22:00:00Z",
+    "endAt": "2027-09-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Helsinki"
+  },
+  {
+    "id": "GUID50456253",
+    "version": "34",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 21, Enontekiö. Tietyö.",
+    "text": "Tie 21 välillä Tornio - Kilpisjärvi, Enontekiö. Tarkempi paikka: Paikasta Palojoensuu 3,1 km, vaikutusalue 16,7 km, suuntaan Jatuni.\nNopeusrajoitus 50 km/h, Tapahtumapaikalla on käytössä kiertotie, Nopeusrajoitus 50 km/h, Nopeusrajoitus 50 km/h, Tapahtumapaikalla on käytössä kiertotie",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          23.07639,
+          68.310556
+        ],
+        [
+          23.068814,
+          68.315014
+        ],
+        [
+          23.053826,
+          68.319188
+        ],
+        [
+          23.038899,
+          68.321503
+        ],
+        [
+          23.009513,
+          68.324018
+        ],
+        [
+          22.990889,
+          68.325994
+        ],
+        [
+          22.981984,
+          68.330919
+        ],
+        [
+          22.967036,
+          68.334971
+        ],
+        [
+          22.942822,
+          68.335756
+        ],
+        [
+          22.92097,
+          68.336486
+        ],
+        [
+          22.911271,
+          68.340662
+        ],
+        [
+          22.907302,
+          68.345702
+        ],
+        [
+          22.898438,
+          68.350198
+        ],
+        [
+          22.893406,
+          68.35451
+        ],
+        [
+          22.874059,
+          68.360532
+        ],
+        [
+          22.861143,
+          68.36176
+        ],
+        [
+          22.850003,
+          68.365119
+        ],
+        [
+          22.845759,
+          68.369222
+        ],
+        [
+          22.845494,
+          68.371899
+        ],
+        [
+          22.851265,
+          68.379409
+        ],
+        [
+          22.848291,
+          68.383649
+        ],
+        [
+          22.842201,
+          68.388619
+        ],
+        [
+          22.843127,
+          68.392077
+        ],
+        [
+          22.840329,
+          68.396674
+        ],
+        [
+          22.825903,
+          68.403073
+        ]
+      ]
+    },
+    "startAt": "2025-11-16T22:00:00Z",
+    "endAt": "2028-09-30T20:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50451377",
+    "version": "45",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 103, eli Vuosaaren satamatie, Helsinki. Tietyö.",
+    "text": "Tie 103, eli Vuosaaren satamatie, Helsinki. Tarkempi paikka: Välillä Itäväylän liittymä - Vuosaaren tunnelin eteläpää. Vuosaaren tunneli.\nTie on suljettu liikenteeltä, Nopeusrajoitus 50 km/h, Ajokaista suljettu liikenteeltä, Nopeusrajoitus 50 km/h, Ajokaista suljettu liikenteeltä, Ajokaista suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          25.146355,
+          60.245132
+        ],
+        [
+          25.149507,
+          60.243219
+        ],
+        [
+          25.153276,
+          60.241283
+        ],
+        [
+          25.15592,
+          60.240037
+        ],
+        [
+          25.1587,
+          60.238327
+        ],
+        [
+          25.159796,
+          60.237646
+        ],
+        [
+          25.160835,
+          60.236708
+        ],
+        [
+          25.161524,
+          60.235586
+        ],
+        [
+          25.1617,
+          60.234611
+        ],
+        [
+          25.161512,
+          60.233018
+        ],
+        [
+          25.161421,
+          60.231163
+        ],
+        [
+          25.162104,
+          60.229942
+        ],
+        [
+          25.163316,
+          60.228758
+        ],
+        [
+          25.164401,
+          60.227869
+        ],
+        [
+          25.148124,
+          60.244289
+        ],
+        [
+          25.150143,
+          60.242996
+        ],
+        [
+          25.153353,
+          60.241427
+        ],
+        [
+          25.155962,
+          60.240324
+        ],
+        [
+          25.159001,
+          60.238548
+        ],
+        [
+          25.16113,
+          60.236908
+        ],
+        [
+          25.162111,
+          60.234841
+        ],
+        [
+          25.16177,
+          60.232374
+        ],
+        [
+          25.161938,
+          60.230744
+        ],
+        [
+          25.163816,
+          60.228621
+        ],
+        [
+          25.166333,
+          60.227022
+        ]
+      ]
+    },
+    "startAt": "2026-01-05T22:00:00Z",
+    "endAt": "2027-01-01T21:59:59.999Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50475013",
+    "version": "1",
+    "kind": "incident",
+    "category": "accident",
+    "title": "Tie 20, Taivalkoski. Ensitiedote liikenneonnettomuudesta.",
+    "text": "Tie 20 välillä Oulu - Kuusamo, Taivalkoski. Tarkempi paikka: Välillä Siikakangas - Susiojan silta.\nOnnettomuus",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          28.2557,
+          65.574978
+        ],
+        [
+          28.257877,
+          65.575907
+        ],
+        [
+          28.259696,
+          65.576672
+        ],
+        [
+          28.262027,
+          65.577669
+        ],
+        [
+          28.264507,
+          65.578732
+        ],
+        [
+          28.266645,
+          65.579639
+        ],
+        [
+          28.270264,
+          65.581177
+        ],
+        [
+          28.27318,
+          65.582419
+        ],
+        [
+          28.274976,
+          65.583181
+        ],
+        [
+          28.277467,
+          65.584242
+        ],
+        [
+          28.279234,
+          65.585001
+        ],
+        [
+          28.281597,
+          65.586022
+        ],
+        [
+          28.284751,
+          65.587375
+        ],
+        [
+          28.287273,
+          65.588447
+        ],
+        [
+          28.289621,
+          65.589447
+        ],
+        [
+          28.292207,
+          65.590555
+        ],
+        [
+          28.295518,
+          65.591972
+        ],
+        [
+          28.298244,
+          65.593141
+        ],
+        [
+          28.301032,
+          65.594332
+        ],
+        [
+          28.303382,
+          65.59533
+        ],
+        [
+          28.306146,
+          65.596483
+        ],
+        [
+          28.30835,
+          65.597255
+        ],
+        [
+          28.312004,
+          65.598321
+        ],
+        [
+          28.317919,
+          65.599809
+        ],
+        [
+          28.321655,
+          65.600749
+        ]
+      ]
+    },
+    "startAt": "2026-12-18T11:08:00Z",
+    "endAt": "2026-12-18T11:38:33.893Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474690",
+    "version": "29",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 14112, eli Vappulantie, Hämeenlinna. Liikennetiedote.",
+    "text": "Tie 14112, eli Vappulantie, Hämeenlinna. Tarkempi paikka: Paikasta Juuvinmaan tienhaara 3,9 km, suuntaan Opistontie.\nTie on suljettu liikenteeltä",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.123664,
+        61.193394
+      ]
+    },
+    "startAt": "2026-12-15T06:00:00Z",
+    "endAt": "2026-12-18T14:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474674",
+    "version": "1",
+    "kind": "incident",
+    "category": "other",
+    "title": "Tie 1, eli Helsingintie, Turku. Liikennetiedote.",
+    "text": "Tie 1, eli Helsingintie, Turku. Tarkempi paikka: Välillä Kupittaa - Jaanin liittymä. Kalevanrampista noin 40 metriä suuntaan Helsinki.\nAjokaistoja suljettu liikenteeltä, Ajoneuvon suurin sallittu korkeus 4.1 m",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          22.296527,
+          60.451464
+        ],
+        [
+          22.297917,
+          60.450471
+        ],
+        [
+          22.299035,
+          60.449665
+        ],
+        [
+          22.301358,
+          60.44817
+        ],
+        [
+          22.304737,
+          60.446367
+        ],
+        [
+          22.307493,
+          60.444937
+        ],
+        [
+          22.309663,
+          60.443811
+        ],
+        [
+          22.313029,
+          60.441854
+        ],
+        [
+          22.313947,
+          60.44126
+        ],
+        [
+          22.315719,
+          60.439962
+        ],
+        [
+          22.317818,
+          60.438156
+        ],
+        [
+          22.296329,
+          60.451382
+        ],
+        [
+          22.298726,
+          60.449666
+        ],
+        [
+          22.299623,
+          60.449014
+        ],
+        [
+          22.3016,
+          60.447835
+        ],
+        [
+          22.30357,
+          60.446805
+        ],
+        [
+          22.306623,
+          60.445222
+        ],
+        [
+          22.308566,
+          60.444212
+        ],
+        [
+          22.311613,
+          60.442515
+        ],
+        [
+          22.312807,
+          60.441748
+        ],
+        [
+          22.314198,
+          60.440812
+        ],
+        [
+          22.315612,
+          60.439777
+        ],
+        [
+          22.316622,
+          60.438963
+        ],
+        [
+          22.317509,
+          60.438177
+        ],
+        [
+          22.318738,
+          60.436925
+        ]
+      ]
+    },
+    "startAt": "2026-12-13T22:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50474640",
+    "version": "1",
+    "kind": "incident",
+    "category": "other",
+    "title": "Tie 9452, Kemijärvi. Liikennetiedote.",
+    "text": "Tie 9452 välillä Kervinen - Räisälä, Kemijärvi. Tarkempi paikka: Räisälä lossilaituri.\nLauttaliikenne on keskeytetty",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        27.923466,
+        66.578584
+      ]
+    },
+    "startAt": "2026-12-10T14:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50473659",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 2250, Pöytyä. Liikennetiedote.",
+    "text": "Tie 2250 välillä Tarvasjoki - Pöytyä, Pöytyä. Tarkempi paikka: Paikasta Karhunoja, vaikutusalue 100 m, suuntaan Karhunojantie. Karhunojan silta.\nTie on suljettu liikenteeltä, Tapahtumapaikalla on käytössä kiertotie, Kiertotien kuvaus Kiertotie teiden VT 9 ja MT 2254 kautta",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          22.720628,
+          60.723778
+        ],
+        [
+          22.720629,
+          60.723724
+        ],
+        [
+          22.720629,
+          60.72372
+        ],
+        [
+          22.720625,
+          60.723685
+        ],
+        [
+          22.720612,
+          60.723631
+        ],
+        [
+          22.720601,
+          60.723596
+        ],
+        [
+          22.720598,
+          60.723589
+        ],
+        [
+          22.720556,
+          60.723484
+        ],
+        [
+          22.720501,
+          60.723379
+        ],
+        [
+          22.720493,
+          60.723366
+        ],
+        [
+          22.720374,
+          60.723196
+        ],
+        [
+          22.720367,
+          60.723187
+        ],
+        [
+          22.72026,
+          60.723053
+        ],
+        [
+          22.720252,
+          60.723042
+        ],
+        [
+          22.720138,
+          60.7229
+        ],
+        [
+          22.720014,
+          60.722751
+        ],
+        [
+          22.720002,
+          60.722736
+        ],
+        [
+          22.719995,
+          60.722728
+        ]
+      ]
+    },
+    "startAt": "2026-11-16T06:01:00Z",
+    "endAt": "2026-12-30T22:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50465931",
+    "version": "18",
+    "kind": "incident",
+    "category": "other",
+    "title": "Tie 15147, eli Hirvensalon tie, Mikkeli. Liikennetiedote. Tilanne muuttunut.",
+    "text": "Tie 15147, eli Hirvensalon tie, Mikkeli. Tarkempi paikka: Kuparovirran lossi.\nLautan kantavuus on muuttunut",
+    "lang": "fi",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        27.849869,
+        61.554876
+      ]
+    },
+    "startAt": "2026-12-11T11:30:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus"
+  },
+  {
+    "id": "GUID50465150",
+    "version": "1",
+    "kind": "incident",
+    "category": "other",
+    "title": "Rautatienkatu, Tampere. Liikennetiedote.",
+    "text": "Rautatienkatu, Tampere. Tarkempi paikka: Välillä Vuolteenkatu - Itsenäisyydenkatu.\nLiikennejärjestelyt ovat muuttuneet",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          23.772666,
+          61.494956
+        ],
+        [
+          23.771672,
+          61.498554
+        ]
+      ]
+    },
+    "startAt": "2026-06-01T04:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Tampereen kaupunki"
+  },
+  {
+    "id": "GUID50465148",
+    "version": "1",
+    "kind": "incident",
+    "category": "other",
+    "title": "Itsenäisyydenkatu, Tampere. Liikennetiedote.",
+    "text": "Itsenäisyydenkatu, Tampere. Tarkempi paikka: Välillä Murtokatu - Yliopistonkatu.\nLiikennejärjestelyt ovat muuttuneet",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          23.77585,
+          61.498877
+        ],
+        [
+          23.779568,
+          61.49892
+        ]
+      ]
+    },
+    "startAt": "2026-06-01T03:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Tampereen kaupunki"
+  },
+  {
+    "id": "GUID50465147",
+    "version": "1",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Itsenäisyydenkatu, Tampere. Liikennetiedote.",
+    "text": "Itsenäisyydenkatu, Tampere. Tarkempi paikka: Välillä Rautatienkatu - Murtokatu.\nTie on suljettu liikenteeltä, Liikenne saattaa ruuhkautua",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          23.771694,
+          61.498527
+        ],
+        [
+          23.77585,
+          61.498877
+        ]
+      ]
+    },
+    "startAt": "2026-06-01T03:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Tampereen kaupunki"
+  },
+  {
+    "id": "GUID50459844",
+    "version": "222",
+    "kind": "incident",
+    "category": "road_block",
+    "title": "Tie 103, eli Vuosaaren satamatie, Helsinki. Liikennetiedote. Tilanne jatkuu.",
+    "text": "Tie 103, eli Vuosaaren satamatie, Helsinki. Tarkempi paikka: Välillä Itäväylän liittymä - Vuosaaren tunnelin eteläpää. Vuosaaren maantietunneli.\nTie on suljettu liikenteeltä, Paikalla on kiertotieopastus",
+    "lang": "fi",
+    "geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          25.146355,
+          60.245132
+        ],
+        [
+          25.147882,
+          60.244215
+        ],
+        [
+          25.150709,
+          60.242528
+        ],
+        [
+          25.153719,
+          60.241091
+        ],
+        [
+          25.15592,
+          60.240037
+        ],
+        [
+          25.158201,
+          60.238658
+        ],
+        [
+          25.159796,
+          60.237646
+        ],
+        [
+          25.160835,
+          60.236708
+        ],
+        [
+          25.161552,
+          60.235508
+        ],
+        [
+          25.161701,
+          60.234312
+        ],
+        [
+          25.161509,
+          60.233001
+        ],
+        [
+          25.16136,
+          60.231412
+        ],
+        [
+          25.16187,
+          60.230224
+        ],
+        [
+          25.163316,
+          60.228758
+        ],
+        [
+          25.165443,
+          60.227223
+        ],
+        [
+          25.148143,
+          60.244277
+        ],
+        [
+          25.149766,
+          60.243235
+        ],
+        [
+          25.152051,
+          60.241996
+        ],
+        [
+          25.155169,
+          60.240667
+        ],
+        [
+          25.15697,
+          60.239763
+        ],
+        [
+          25.160895,
+          60.23715
+        ],
+        [
+          25.16214,
+          60.234236
+        ],
+        [
+          25.161725,
+          60.231971
+        ],
+        [
+          25.163258,
+          60.229165
+        ],
+        [
+          25.166334,
+          60.227022
+        ]
+      ]
+    },
+    "startAt": "2026-01-06T04:00:00Z",
+    "endAt": "2026-12-31T22:00:00Z",
+    "url": "https://liikennetilanne.fintraffic.fi/",
+    "authority": "Fintraffic Tieliikennekeskus Helsinki"
+  }
+]

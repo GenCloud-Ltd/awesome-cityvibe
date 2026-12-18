@@ -1,0 +1,11 @@
+# Real responses of https://tie.digitraffic.fi/ recorded on 2026-12-18
+# (roadworks dataUpdatedTime 10:59:51Z, traffic announcements 11:09:01Z).
+# Source: Fintraffic / digitraffic.fi, licence CC BY 4.0 (https://www.digitraffic.fi/en/terms-of-service/).
+# Roadworks is cut to 77 of its 288 features to keep the repository small: every Point feature,
+# every feature that starts later, every feature with several work phases and a spread of line
+# features. The kept features are unchanged; traffic announcements are whole.
+# The run uses a fixed "now"; every URL not listed answers 404.
+now: "2026-12-18T13:10:00+02:00"
+responses:
+  https://tie.digitraffic.fi/api/traffic-message/v2/roadworks: 20261218_roadworks.json
+  https://tie.digitraffic.fi/api/traffic-message/v2/traffic-announcements: 20261218_traffic-announcements.json

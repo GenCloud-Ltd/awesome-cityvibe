@@ -6,7 +6,7 @@ signals. This repository holds:
 - **the standard** for a data source: manifest v1, Item v1, the adapter API ([STANDARD.md](STANDARD.md),
   JSON Schemas in [`schema/`](schema));
 - **adapters** that turn common open-data formats into CityVibe items without code
-  (today: DATEX II; next: GeoJSON, RSS, iCal, JSON-LD events, CAP);
+  (today: DATEX II, GeoJSON; next: RSS, iCal, JSON-LD events, CAP);
 - **sources** – one folder per publisher feed, `sources/<region>/<id>/source.yaml`;
 - **the SDK and tools** to build, test and preview a source.
 
@@ -17,6 +17,7 @@ Everything here is Apache-2.0. The CityVibe server itself is not part of this re
 | Source | Region | Produces | Official | Status |
 | :--- | :--- | :--- | :---: | :--- |
 | [Road works and closures (АПИ)](sources/bg/api-bg-roadworks) – `api-bg-roadworks` | bg | incident / road_block | yes | active |
+| [Road works and traffic announcements (Fintraffic)](sources/fi/fintraffic-fi-roads) – `fintraffic-fi-roads` | fi | incident / road_block, accident, other | yes | active |
 
 Researched but not possible yet (the blocker and what would unblock it):
 [Romania – official road traffic information](research/ro-road-traffic.md),
